@@ -5,3 +5,6 @@ __pycache__/
 
 # API keys (see .env.example)
 .env
+
+# Downloaded paper texts (re-create with: python -m sciences.fetch_corpus)
+corpus/
