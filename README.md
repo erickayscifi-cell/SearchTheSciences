@@ -1,7 +1,18 @@
 # SearchTheSciences
 
-Checking various paper sources: one place to search scientific literature across NASA ADS, OpenAlex,
-arXiv, PubMed, Semantic Scholar, Crossref, CORE and INSPIRE-HEP.
+SearchTheSciences is a personal research tool for exploring the scientific literature in bulk. It
+queries NASA ADS, OpenAlex, arXiv, PubMed, Semantic Scholar, Crossref, CORE and INSPIRE-HEP from one
+place, collects papers and their open data, and runs simple consistency checks, such as spotting values
+that match common random-number generators or numbers that don't add up. Most oddities turn out to be
+honest mistakes, placeholders, or poorly documented simulations. The aim is to support the open-data
+practices that make this kind of checking possible.
+
+## Background
+
+Inspired by recent work showing that cheap, automated checks can catch problems peer review missed:
+
+- [Blacklight: Hundreds of papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data/)
+- [Casey Handmer: re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 
 ## Setup (Windows, Python 3.12)
 
