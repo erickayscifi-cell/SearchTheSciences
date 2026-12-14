@@ -7,6 +7,13 @@ that match common random-number generators or numbers that don't add up. Most od
 honest mistakes, placeholders, or poorly documented simulations. The aim is to support the open-data
 practices that make this kind of checking possible.
 
+## Background
+
+Inspired by recent work showing that cheap, automated checks can catch problems peer review missed:
+
+- [Blacklight: Hundreds of papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data/)
+- [Casey Handmer: re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
+
 ## Setup (Windows, Python 3.12)
 
 ```powershell
