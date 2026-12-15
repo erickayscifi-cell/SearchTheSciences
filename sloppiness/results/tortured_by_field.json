@@ -1,0 +1,182 @@
+{
+ "phrases": {
+  "counterfeit consciousness": 6,
+  "irregular woodland": 8,
+  "bosom malignancy": 37,
+  "colossal information": 23,
+  "flag to commotion": 2,
+  "arbitrary woodland": 3,
+  "profound neural organization": 6,
+  "fake neural organization": 9,
+  "bunch knowledge": 0,
+  "versatile figuring": 30,
+  "inquiry motor": 1,
+  "choice tree calculation": 10,
+  "haze figuring": 6,
+  "cloud figuring": 51,
+  "clamor proportion": 13,
+  "lung malignant growth": 20,
+  "kidney disappointment": 21,
+  "heart assault": 21,
+  "parkinson's ailment": 13,
+  "irritation markers": 0
+ },
+ "by_field": [
+  {
+   "field": "Computer Science",
+   "articles": 2657435,
+   "hits": 99,
+   "per_million": 37.25396858248649
+  },
+  {
+   "field": "Health Professions",
+   "articles": 924822,
+   "hits": 26,
+   "per_million": 28.113518060772776
+  },
+  {
+   "field": "Biochemistry, Genetics and Molecular Biology",
+   "articles": 2457430,
+   "hits": 15,
+   "per_million": 6.103937853774065
+  },
+  {
+   "field": "Decision Sciences",
+   "articles": 655945,
+   "hits": 4,
+   "per_million": 6.098072246910945
+  },
+  {
+   "field": "Pharmacology, Toxicology and Pharmaceutics",
+   "articles": 375072,
+   "hits": 2,
+   "per_million": 5.332309529903592
+  },
+  {
+   "field": "Engineering",
+   "articles": 7023328,
+   "hits": 25,
+   "per_million": 3.559566063268012
+  },
+  {
+   "field": "Medicine",
+   "articles": 13061683,
+   "hits": 46,
+   "per_million": 3.521751370018703
+  },
+  {
+   "field": "Arts and Humanities",
+   "articles": 6449360,
+   "hits": 16,
+   "per_million": 2.4808663185184265
+  },
+  {
+   "field": "Physics and Astronomy",
+   "articles": 1785285,
+   "hits": 4,
+   "per_million": 2.240538625485567
+  },
+  {
+   "field": "Environmental Science",
+   "articles": 2787572,
+   "hits": 6,
+   "per_million": 2.1524107718114545
+  },
+  {
+   "field": "Business, Management and Accounting",
+   "articles": 3349729,
+   "hits": 7,
+   "per_million": 2.0897212879012
+  },
+  {
+   "field": "Nursing",
+   "articles": 502001,
+   "hits": 1,
+   "per_million": 1.9920279043268838
+  },
+  {
+   "field": "Agricultural and Biological Sciences",
+   "articles": 4012029,
+   "hits": 7,
+   "per_million": 1.7447530912662894
+  },
+  {
+   "field": "Immunology and Microbiology",
+   "articles": 779749,
+   "hits": 1,
+   "per_million": 1.282463972380856
+  },
+  {
+   "field": "Neuroscience",
+   "articles": 839176,
+   "hits": 1,
+   "per_million": 1.1916451376111805
+  },
+  {
+   "field": "Social Sciences",
+   "articles": 13132429,
+   "hits": 14,
+   "per_million": 1.0660632545586197
+  },
+  {
+   "field": "Psychology",
+   "articles": 2051242,
+   "hits": 2,
+   "per_million": 0.9750190372467022
+  },
+  {
+   "field": "Materials Science",
+   "articles": 2369949,
+   "hits": 2,
+   "per_million": 0.8439000164138554
+  },
+  {
+   "field": "Chemistry",
+   "articles": 1438726,
+   "hits": 1,
+   "per_million": 0.6950593789227414
+  },
+  {
+   "field": "Economics, Econometrics and Finance",
+   "articles": 2041559,
+   "hits": 1,
+   "per_million": 0.48982174896733327
+  },
+  {
+   "field": "Earth and Planetary Sciences",
+   "articles": 1223460,
+   "hits": 0,
+   "per_million": 0.0
+  },
+  {
+   "field": "Mathematics",
+   "articles": 1133914,
+   "hits": 0,
+   "per_million": 0.0
+  },
+  {
+   "field": "Energy",
+   "articles": 876091,
+   "hits": 0,
+   "per_million": 0.0
+  },
+  {
+   "field": "Dentistry",
+   "articles": 560122,
+   "hits": 0,
+   "per_million": 0.0
+  },
+  {
+   "field": "Chemical Engineering",
+   "articles": 366530,
+   "hits": 0,
+   "per_million": 0.0
+  },
+  {
+   "field": "Veterinary",
+   "articles": 119449,
+   "hits": 0,
+   "per_million": 0.0
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+[
+ {
+  "field": "Dentistry",
+  "n_retracted": 44,
+  "pre_cites_per_yr": 4.392316017316017,
+  "post_cites_per_yr": 4.015873015873014,
+  "post_over_pre": 0.9142951008172145,
+  "control_post_over_pre": 1.3654555115392613,
+  "retained_vs_control": 0.6695898131360873,
+  "pct_still_cited_1plus_per_yr": 52.27272727272727
+ },
+ {
+  "field": "Environmental Science",
+  "n_retracted": 82,
+  "pre_cites_per_yr": 3.2094367015098717,
+  "post_cites_per_yr": 2.350067750677507,
+  "post_over_pre": 0.7322368282172144,
+  "control_post_over_pre": 1.705711795765443,
+  "retained_vs_control": 0.4292851993138858,
+  "pct_still_cited_1plus_per_yr": 57.31707317073171
+ },
+ {
+  "field": "Neuroscience",
+  "n_retracted": 88,
+  "pre_cites_per_yr": 6.4772997835497845,
+  "post_cites_per_yr": 3.675049603174604,
+  "post_over_pre": 0.567373709104529,
+  "control_post_over_pre": 1.3304829113805283,
+  "retained_vs_control": 0.42644193642127565,
+  "pct_still_cited_1plus_per_yr": 57.95454545454545
+ },
+ {
+  "field": "Energy",
+  "n_retracted": 45,
+  "pre_cites_per_yr": 5.888888888888889,
+  "post_cites_per_yr": 3.4563403880070545,
+  "post_over_pre": 0.5869257262653489,
+  "control_post_over_pre": 1.3940647010584792,
+  "retained_vs_control": 0.42101756526774586,
+  "pct_still_cited_1plus_per_yr": 57.77777777777778
+ },
+ {
+  "field": "Agricultural and Biological Sciences",
+  "n_retracted": 102,
+  "pre_cites_per_yr": 4.596195144724556,
+  "post_cites_per_yr": 2.8357181761593515,
+  "post_over_pre": 0.6169707958144784,
+  "control_post_over_pre": 1.6990056982784407,
+  "retained_vs_control": 0.3631363899718755,
+  "pct_still_cited_1plus_per_yr": 54.90196078431372
+ },
+ {
+  "field": "Pharmacology, Toxicology and Pharmaceutics",
+  "n_retracted": 41,
+  "pre_cites_per_yr": 3.262891986062718,
+  "post_cites_per_yr": 1.5659310878823076,
+  "post_over_pre": 0.4799212154650246,
+  "control_post_over_pre": 1.3672211307588602,
+  "retained_vs_control": 0.3510194544745296,
+  "pct_still_cited_1plus_per_yr": 43.90243902439025
+ },
+ {
+  "field": "Social Sciences",
+  "n_retracted": 67,
+  "pre_cites_per_yr": 3.130703624733476,
+  "post_cites_per_yr": 2.0097370291400143,
+  "post_over_pre": 0.6419441985062089,
+  "control_post_over_pre": 1.840512613507412,
+  "retained_vs_control": 0.34878554691503816,
+  "pct_still_cited_1plus_per_yr": 34.32835820895522
+ },
+ {
+  "field": "Materials Science",
+  "n_retracted": 155,
+  "pre_cites_per_yr": 3.941459293394779,
+  "post_cites_per_yr": 1.8103737839221712,
+  "post_over_pre": 0.45931561108751073,
+  "control_post_over_pre": 1.3322381172720712,
+  "retained_vs_control": 0.3447699064698873,
+  "pct_still_cited_1plus_per_yr": 46.45161290322581
+ },
+ {
+  "field": "Medicine",
+  "n_retracted": 765,
+  "pre_cites_per_yr": 5.258646125116711,
+  "post_cites_per_yr": 2.495881315489159,
+  "post_over_pre": 0.4746243151004509,
+  "control_post_over_pre": 1.4645753839619127,
+  "retained_vs_control": 0.32406957012790666,
+  "pct_still_cited_1plus_per_yr": 47.712418300653596
+ },
+ {
+  "field": "Chemistry",
+  "n_retracted": 93,
+  "pre_cites_per_yr": 4.192345110087045,
+  "post_cites_per_yr": 1.0645075951527567,
+  "post_over_pre": 0.253916976584653,
+  "control_post_over_pre": 0.9355700093356529,
+  "retained_vs_control": 0.2714035016630761,
+  "pct_still_cited_1plus_per_yr": 34.40860215053763
+ },
+ {
+  "field": "Immunology and Microbiology",
+  "n_retracted": 83,
+  "pre_cites_per_yr": 5.715060240963854,
+  "post_cites_per_yr": 1.7719066743163125,
+  "post_over_pre": 0.31004164428850844,
+  "control_post_over_pre": 1.1989234223244314,
+  "retained_vs_control": 0.25860003943155135,
+  "pct_still_cited_1plus_per_yr": 53.01204819277108
+ },
+ {
+  "field": "Computer Science",
+  "n_retracted": 62,
+  "pre_cites_per_yr": 3.4277265745007677,
+  "post_cites_per_yr": 1.5853942652329753,
+  "post_over_pre": 0.4625206330711721,
+  "control_post_over_pre": 1.8242104195246232,
+  "retained_vs_control": 0.2535456590537959,
+  "pct_still_cited_1plus_per_yr": 32.25806451612903
+ },
+ {
+  "field": "Physics and Astronomy",
+  "n_retracted": 49,
+  "pre_cites_per_yr": 3.875510204081633,
+  "post_cites_per_yr": 1.0285390346614833,
+  "post_over_pre": 0.26539448498374235,
+  "control_post_over_pre": 1.0526257165523256,
+  "retained_vs_control": 0.2521261648945755,
+  "pct_still_cited_1plus_per_yr": 30.612244897959183
+ },
+ {
+  "field": "Engineering",
+  "n_retracted": 261,
+  "pre_cites_per_yr": 3.833014048531292,
+  "post_cites_per_yr": 1.2399106002554279,
+  "post_over_pre": 0.3234818825489378,
+  "control_post_over_pre": 1.4812707163313474,
+  "retained_vs_control": 0.21838133906414017,
+  "pct_still_cited_1plus_per_yr": 34.099616858237546
+ },
+ {
+  "field": "Biochemistry, Genetics and Molecular Biology",
+  "n_retracted": 550,
+  "pre_cites_per_yr": 6.665086580086585,
+  "post_cites_per_yr": 1.7605952380952365,
+  "post_over_pre": 0.26415189314350435,
+  "control_post_over_pre": 1.4741113534947552,
+  "retained_vs_control": 0.17919398864764538,
+  "pct_still_cited_1plus_per_yr": 49.45454545454545
+ }
+]

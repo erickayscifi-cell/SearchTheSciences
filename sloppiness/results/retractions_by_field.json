@@ -1,0 +1,1735 @@
+{
+ "field": [
+  {
+   "name": "Biochemistry, Genetics and Molecular Biology",
+   "articles": 3603180,
+   "retracted": 8316,
+   "per_10k": 23.07961300850915,
+   "per_10k_excl_hindawi_ieee": 21.273957291211065
+  },
+  {
+   "name": "Computer Science",
+   "articles": 3512004,
+   "retracted": 5745,
+   "per_10k": 16.35818182439428,
+   "per_10k_excl_hindawi_ieee": 11.390836841080475
+  },
+  {
+   "name": "Decision Sciences",
+   "articles": 836884,
+   "retracted": 1101,
+   "per_10k": 13.155945148909526,
+   "per_10k_excl_hindawi_ieee": 9.666306501863005
+  },
+  {
+   "name": "Pharmacology, Toxicology and Pharmaceutics",
+   "articles": 489781,
+   "retracted": 607,
+   "per_10k": 12.393294145750856,
+   "per_10k_excl_hindawi_ieee": 10.242909150743536
+  },
+  {
+   "name": "Neuroscience",
+   "articles": 1213898,
+   "retracted": 1096,
+   "per_10k": 9.02876518455422,
+   "per_10k_excl_hindawi_ieee": 7.912793041396708
+  },
+  {
+   "name": "Immunology and Microbiology",
+   "articles": 1119767,
+   "retracted": 912,
+   "per_10k": 8.144551500446076,
+   "per_10k_excl_hindawi_ieee": 7.397656781006045
+  },
+  {
+   "name": "Energy",
+   "articles": 1022482,
+   "retracted": 797,
+   "per_10k": 7.794758245132922,
+   "per_10k_excl_hindawi_ieee": 7.300134164627891
+  },
+  {
+   "name": "Medicine",
+   "articles": 17887461,
+   "retracted": 13865,
+   "per_10k": 7.751239821012049,
+   "per_10k_excl_hindawi_ieee": 5.940576475339639
+  },
+  {
+   "name": "Chemical Engineering",
+   "articles": 481585,
+   "retracted": 354,
+   "per_10k": 7.350727285941215,
+   "per_10k_excl_hindawi_ieee": 7.084189339545195
+  },
+  {
+   "name": "Chemistry",
+   "articles": 2183687,
+   "retracted": 1544,
+   "per_10k": 7.070610394255221,
+   "per_10k_excl_hindawi_ieee": 6.870912783528561
+  },
+  {
+   "name": "Materials Science",
+   "articles": 3253270,
+   "retracted": 2186,
+   "per_10k": 6.719393102939504,
+   "per_10k_excl_hindawi_ieee": 6.25348641934164
+  },
+  {
+   "name": "Engineering",
+   "articles": 9567077,
+   "retracted": 5520,
+   "per_10k": 5.769787365566306,
+   "per_10k_excl_hindawi_ieee": 4.814218188759971
+  },
+  {
+   "name": "Dentistry",
+   "articles": 715786,
+   "retracted": 386,
+   "per_10k": 5.392673229149494,
+   "per_10k_excl_hindawi_ieee": 4.386575392155622
+  },
+  {
+   "name": "Health Professions",
+   "articles": 1220381,
+   "retracted": 590,
+   "per_10k": 4.834555765781342,
+   "per_10k_excl_hindawi_ieee": 3.0595602622339233
+  },
+  {
+   "name": "Nursing",
+   "articles": 696543,
+   "retracted": 312,
+   "per_10k": 4.479264022465232,
+   "per_10k_excl_hindawi_ieee": 3.237633678297206
+  },
+  {
+   "name": "Environmental Science",
+   "articles": 3675783,
+   "retracted": 1575,
+   "per_10k": 4.2848013606896815,
+   "per_10k_excl_hindawi_ieee": 3.8106021543004527
+  },
+  {
+   "name": "Mathematics",
+   "articles": 1599491,
+   "retracted": 654,
+   "per_10k": 4.08880074973851,
+   "per_10k_excl_hindawi_ieee": 3.303876421016983
+  },
+  {
+   "name": "Agricultural and Biological Sciences",
+   "articles": 5485902,
+   "retracted": 1673,
+   "per_10k": 3.049635228627854,
+   "per_10k_excl_hindawi_ieee": 2.7126255456989723
+  },
+  {
+   "name": "Business, Management and Accounting",
+   "articles": 4258133,
+   "retracted": 1266,
+   "per_10k": 2.973134000276647,
+   "per_10k_excl_hindawi_ieee": 2.125723728891363
+  },
+  {
+   "name": "Physics and Astronomy",
+   "articles": 2701725,
+   "retracted": 730,
+   "per_10k": 2.701977440339043,
+   "per_10k_excl_hindawi_ieee": 2.5272796988419466
+  },
+  {
+   "name": "Economics, Econometrics and Finance",
+   "articles": 2818623,
+   "retracted": 750,
+   "per_10k": 2.66087376708414,
+   "per_10k_excl_hindawi_ieee": 2.178449484137476
+  },
+  {
+   "name": "Psychology",
+   "articles": 2567760,
+   "retracted": 659,
+   "per_10k": 2.5664392310807864,
+   "per_10k_excl_hindawi_ieee": 2.1889957894022167
+  },
+  {
+   "name": "Earth and Planetary Sciences",
+   "articles": 1759970,
+   "retracted": 422,
+   "per_10k": 2.397768143775178,
+   "per_10k_excl_hindawi_ieee": 2.1664336890755003
+  },
+  {
+   "name": "Veterinary",
+   "articles": 167132,
+   "retracted": 30,
+   "per_10k": 1.7949883924083958,
+   "per_10k_excl_hindawi_ieee": 1.7381401899967035
+  },
+  {
+   "name": "Social Sciences",
+   "articles": 17278341,
+   "retracted": 3082,
+   "per_10k": 1.7837360658641939,
+   "per_10k_excl_hindawi_ieee": 1.0784905860695178
+  },
+  {
+   "name": "Arts and Humanities",
+   "articles": 9049224,
+   "retracted": 519,
+   "per_10k": 0.5735298407907684,
+   "per_10k_excl_hindawi_ieee": 0.37919562547544555
+  }
+ ],
+ "subfield": [
+  {
+   "name": "Cancer Research",
+   "articles": 357171,
+   "retracted": 3723,
+   "per_10k": 104.23578622004587,
+   "per_10k_excl_hindawi_ieee": 96.32975719932242
+  },
+  {
+   "name": "Computer Vision and Pattern Recognition",
+   "articles": 565514,
+   "retracted": 1590,
+   "per_10k": 28.116014811304407,
+   "per_10k_excl_hindawi_ieee": 19.764168585995787
+  },
+  {
+   "name": "Cell Biology",
+   "articles": 266684,
+   "retracted": 567,
+   "per_10k": 21.261118027328223,
+   "per_10k_excl_hindawi_ieee": 19.68161865258354
+  },
+  {
+   "name": "Inorganic Chemistry",
+   "articles": 316481,
+   "retracted": 656,
+   "per_10k": 20.727942593710207,
+   "per_10k_excl_hindawi_ieee": 20.568708981247667
+  },
+  {
+   "name": "Health Information Management",
+   "articles": 128611,
+   "retracted": 265,
+   "per_10k": 20.604769420967102,
+   "per_10k_excl_hindawi_ieee": 12.326099927770624
+  },
+  {
+   "name": "Artificial Intelligence",
+   "articles": 581898,
+   "retracted": 1168,
+   "per_10k": 20.07224633870541,
+   "per_10k_excl_hindawi_ieee": 12.57203110195143
+  },
+  {
+   "name": "Anesthesiology and Pain Medicine",
+   "articles": 248010,
+   "retracted": 448,
+   "per_10k": 18.063787750493933,
+   "per_10k_excl_hindawi_ieee": 13.817639574368076
+  },
+  {
+   "name": "Molecular Biology",
+   "articles": 1831523,
+   "retracted": 3238,
+   "per_10k": 17.67927566293189,
+   "per_10k_excl_hindawi_ieee": 16.186590843532368
+  },
+  {
+   "name": "Neurology",
+   "articles": 133091,
+   "retracted": 225,
+   "per_10k": 16.905726157290875,
+   "per_10k_excl_hindawi_ieee": 14.31460316738997
+  },
+  {
+   "name": "Computer Networks and Communications",
+   "articles": 556464,
+   "retracted": 933,
+   "per_10k": 16.766583283015613,
+   "per_10k_excl_hindawi_ieee": 14.61340163867133
+  },
+  {
+   "name": "Information Systems",
+   "articles": 690186,
+   "retracted": 1143,
+   "per_10k": 16.560753188270986,
+   "per_10k_excl_hindawi_ieee": 10.815448841126907
+  },
+  {
+   "name": "Pharmacology",
+   "articles": 162332,
+   "retracted": 252,
+   "per_10k": 15.523741468102408,
+   "per_10k_excl_hindawi_ieee": 13.286561326172663
+  },
+  {
+   "name": "Management Science and Operations Research",
+   "articles": 638148,
+   "retracted": 989,
+   "per_10k": 15.49797225721933,
+   "per_10k_excl_hindawi_ieee": 11.233291274787625
+  },
+  {
+   "name": "Oncology",
+   "articles": 1051162,
+   "retracted": 1512,
+   "per_10k": 14.384081616344579,
+   "per_10k_excl_hindawi_ieee": 11.458174790292427
+  },
+  {
+   "name": "Computer Graphics and Computer-Aided Design",
+   "articles": 131224,
+   "retracted": 180,
+   "per_10k": 13.717002987258429,
+   "per_10k_excl_hindawi_ieee": 5.892609215072164
+  },
+  {
+   "name": "Reproductive Medicine",
+   "articles": 248221,
+   "retracted": 329,
+   "per_10k": 13.254317724930607,
+   "per_10k_excl_hindawi_ieee": 11.36735990032322
+  },
+  {
+   "name": "Drug Discovery",
+   "articles": 76538,
+   "retracted": 101,
+   "per_10k": 13.19605947372547,
+   "per_10k_excl_hindawi_ieee": 7.426661715558856
+  },
+  {
+   "name": "Hepatology",
+   "articles": 302425,
+   "retracted": 396,
+   "per_10k": 13.094155575762585,
+   "per_10k_excl_hindawi_ieee": 10.04750941538134
+  },
+  {
+   "name": "Pharmacology (medical)",
+   "articles": 242526,
+   "retracted": 316,
+   "per_10k": 13.029530854423856,
+   "per_10k_excl_hindawi_ieee": 11.602081744953095
+  },
+  {
+   "name": "Biomaterials",
+   "articles": 311346,
+   "retracted": 405,
+   "per_10k": 13.00803607562005,
+   "per_10k_excl_hindawi_ieee": 12.294486842317559
+  },
+  {
+   "name": "Signal Processing",
+   "articles": 161847,
+   "retracted": 204,
+   "per_10k": 12.604496839607778,
+   "per_10k_excl_hindawi_ieee": 8.650394313807471
+  },
+  {
+   "name": "Rheumatology",
+   "articles": 304671,
+   "retracted": 382,
+   "per_10k": 12.538114884580416,
+   "per_10k_excl_hindawi_ieee": 10.68351332131576
+  },
+  {
+   "name": "Immunology",
+   "articles": 474167,
+   "retracted": 588,
+   "per_10k": 12.4006942701622,
+   "per_10k_excl_hindawi_ieee": 11.038229137535064
+  },
+  {
+   "name": "Pharmaceutical Science",
+   "articles": 122508,
+   "retracted": 145,
+   "per_10k": 11.835961733111308,
+   "per_10k_excl_hindawi_ieee": 10.829791772640007
+  },
+  {
+   "name": "Cellular and Molecular Neuroscience",
+   "articles": 319865,
+   "retracted": 371,
+   "per_10k": 11.598643177590546,
+   "per_10k_excl_hindawi_ieee": 10.759724651724703
+  },
+  {
+   "name": "Critical Care and Intensive Care Medicine",
+   "articles": 200407,
+   "retracted": 232,
+   "per_10k": 11.576441940650776,
+   "per_10k_excl_hindawi_ieee": 6.3657871521373
+  },
+  {
+   "name": "Nephrology",
+   "articles": 303842,
+   "retracted": 346,
+   "per_10k": 11.38749744933222,
+   "per_10k_excl_hindawi_ieee": 8.485869039174219
+  },
+  {
+   "name": "Obstetrics and Gynecology",
+   "articles": 332564,
+   "retracted": 372,
+   "per_10k": 11.18581686532517,
+   "per_10k_excl_hindawi_ieee": 8.218044045090474
+  },
+  {
+   "name": "Fluid Flow and Transfer Processes",
+   "articles": 219878,
+   "retracted": 242,
+   "per_10k": 11.00610338460419,
+   "per_10k_excl_hindawi_ieee": 10.56251085972437
+  },
+  {
+   "name": "Biomedical Engineering",
+   "articles": 530756,
+   "retracted": 584,
+   "per_10k": 11.00317283271409,
+   "per_10k_excl_hindawi_ieee": 8.74402264077291
+  },
+  {
+   "name": "Orthopedics and Sports Medicine",
+   "articles": 483211,
+   "retracted": 515,
+   "per_10k": 10.657869957430606,
+   "per_10k_excl_hindawi_ieee": 7.587631952037851
+  },
+  {
+   "name": "Biochemistry",
+   "articles": 87418,
+   "retracted": 90,
+   "per_10k": 10.295362511153309,
+   "per_10k_excl_hindawi_ieee": 9.530589748300569
+  },
+  {
+   "name": "Complementary and alternative medicine",
+   "articles": 424816,
+   "retracted": 427,
+   "per_10k": 10.051410493013446,
+   "per_10k_excl_hindawi_ieee": 6.338293978145942
+  },
+  {
+   "name": "Endocrine and Autonomic Systems",
+   "articles": 87185,
+   "retracted": 87,
+   "per_10k": 9.978780753569994,
+   "per_10k_excl_hindawi_ieee": 9.784735812133073
+  },
+  {
+   "name": "Modeling and Simulation",
+   "articles": 96634,
+   "retracted": 95,
+   "per_10k": 9.830908375933936,
+   "per_10k_excl_hindawi_ieee": 8.457732481921596
+  },
+  {
+   "name": "Clinical Neurology",
+   "articles": 861611,
+   "retracted": 842,
+   "per_10k": 9.772391485252626,
+   "per_10k_excl_hindawi_ieee": 7.699630417739948
+  },
+  {
+   "name": "Periodontics",
+   "articles": 93792,
+   "retracted": 88,
+   "per_10k": 9.38246332309792,
+   "per_10k_excl_hindawi_ieee": 6.762704222933081
+  },
+  {
+   "name": "Renewable Energy, Sustainability and the Environment",
+   "articles": 611676,
+   "retracted": 549,
+   "per_10k": 8.975339885821906,
+   "per_10k_excl_hindawi_ieee": 8.55922937250459
+  },
+  {
+   "name": "Computer Science Applications",
+   "articles": 94161,
+   "retracted": 83,
+   "per_10k": 8.814689733541487,
+   "per_10k_excl_hindawi_ieee": 5.804931959499436
+  },
+  {
+   "name": "Cardiology and Cardiovascular Medicine",
+   "articles": 1223414,
+   "retracted": 1061,
+   "per_10k": 8.672452661159673,
+   "per_10k_excl_hindawi_ieee": 6.464427145659335
+  },
+  {
+   "name": "Hardware and Architecture",
+   "articles": 149115,
+   "retracted": 127,
+   "per_10k": 8.516916473862455,
+   "per_10k_excl_hindawi_ieee": 8.474765271304
+  },
+  {
+   "name": "Toxicology",
+   "articles": 128403,
+   "retracted": 109,
+   "per_10k": 8.488898234464926,
+   "per_10k_excl_hindawi_ieee": 7.509680447451793
+  },
+  {
+   "name": "Business and International Management",
+   "articles": 66919,
+   "retracted": 56,
+   "per_10k": 8.368325886519523,
+   "per_10k_excl_hindawi_ieee": 3.8951310861423223
+  },
+  {
+   "name": "Pulmonary and Respiratory Medicine",
+   "articles": 664539,
+   "retracted": 550,
+   "per_10k": 8.2764141758422,
+   "per_10k_excl_hindawi_ieee": 5.743695160936827
+  },
+  {
+   "name": "Rehabilitation",
+   "articles": 89736,
+   "retracted": 74,
+   "per_10k": 8.24641169653205,
+   "per_10k_excl_hindawi_ieee": 3.8293894376428983
+  },
+  {
+   "name": "Otorhinolaryngology",
+   "articles": 158093,
+   "retracted": 128,
+   "per_10k": 8.096500161297465,
+   "per_10k_excl_hindawi_ieee": 5.658482000940961
+  },
+  {
+   "name": "Surgery",
+   "articles": 1747019,
+   "retracted": 1376,
+   "per_10k": 7.876273812706101,
+   "per_10k_excl_hindawi_ieee": 5.972223980262893
+  },
+  {
+   "name": "Endocrinology, Diabetes and Metabolism",
+   "articles": 657974,
+   "retracted": 508,
+   "per_10k": 7.720669813700845,
+   "per_10k_excl_hindawi_ieee": 6.074999464420702
+  },
+  {
+   "name": "Control and Systems Engineering",
+   "articles": 777602,
+   "retracted": 600,
+   "per_10k": 7.716029536961067,
+   "per_10k_excl_hindawi_ieee": 5.80659965524189
+  },
+  {
+   "name": "Radiology, Nuclear Medicine and Imaging",
+   "articles": 434330,
+   "retracted": 326,
+   "per_10k": 7.5058135519075355,
+   "per_10k_excl_hindawi_ieee": 5.517105374364946
+  },
+  {
+   "name": "Physiology (medical)",
+   "articles": 366104,
+   "retracted": 274,
+   "per_10k": 7.484212136442104,
+   "per_10k_excl_hindawi_ieee": 5.796352967677778
+  },
+  {
+   "name": "Human-Computer Interaction",
+   "articles": 98385,
+   "retracted": 73,
+   "per_10k": 7.419830258677644,
+   "per_10k_excl_hindawi_ieee": 4.943673675463601
+  },
+  {
+   "name": "Fuel Technology",
+   "articles": 258344,
+   "retracted": 191,
+   "per_10k": 7.393243117703527,
+   "per_10k_excl_hindawi_ieee": 6.389900839648555
+  },
+  {
+   "name": "Media Technology",
+   "articles": 67058,
+   "retracted": 49,
+   "per_10k": 7.307107280264845,
+   "per_10k_excl_hindawi_ieee": 5.847213881601821
+  },
+  {
+   "name": "Materials Chemistry",
+   "articles": 1373532,
+   "retracted": 1003,
+   "per_10k": 7.302341700084162,
+   "per_10k_excl_hindawi_ieee": 6.802741035482746
+  },
+  {
+   "name": "Information Systems and Management",
+   "articles": 111383,
+   "retracted": 81,
+   "per_10k": 7.272204914574037,
+   "per_10k_excl_hindawi_ieee": 5.804356895394606
+  },
+  {
+   "name": "Environmental Engineering",
+   "articles": 323797,
+   "retracted": 220,
+   "per_10k": 6.794380429713678,
+   "per_10k_excl_hindawi_ieee": 6.174629756102124
+  },
+  {
+   "name": "Immunology and Allergy",
+   "articles": 98977,
+   "retracted": 66,
+   "per_10k": 6.668215848126333,
+   "per_10k_excl_hindawi_ieee": 5.673873837362459
+  },
+  {
+   "name": "Electrical and Electronic Engineering",
+   "articles": 2354746,
+   "retracted": 1565,
+   "per_10k": 6.646152069055431,
+   "per_10k_excl_hindawi_ieee": 6.356763124553192
+  },
+  {
+   "name": "Urology",
+   "articles": 301736,
+   "retracted": 200,
+   "per_10k": 6.628310841265212,
+   "per_10k_excl_hindawi_ieee": 4.729376421727155
+  },
+  {
+   "name": "Water Science and Technology",
+   "articles": 612693,
+   "retracted": 406,
+   "per_10k": 6.626483410125463,
+   "per_10k_excl_hindawi_ieee": 6.140102400534435
+  },
+  {
+   "name": "Automotive Engineering",
+   "articles": 222825,
+   "retracted": 143,
+   "per_10k": 6.4175922809379555,
+   "per_10k_excl_hindawi_ieee": 5.244422579791801
+  },
+  {
+   "name": "Health, Toxicology and Mutagenesis",
+   "articles": 361005,
+   "retracted": 230,
+   "per_10k": 6.371102893311727,
+   "per_10k_excl_hindawi_ieee": 5.999183444475613
+  },
+  {
+   "name": "Oral Surgery",
+   "articles": 244068,
+   "retracted": 155,
+   "per_10k": 6.3506891522034845,
+   "per_10k_excl_hindawi_ieee": 5.243686931245768
+  },
+  {
+   "name": "Energy Engineering and Power Technology",
+   "articles": 60356,
+   "retracted": 38,
+   "per_10k": 6.295977201935185,
+   "per_10k_excl_hindawi_ieee": 6.404530362530126
+  },
+  {
+   "name": "Applied Microbiology and Biotechnology",
+   "articles": 130948,
+   "retracted": 82,
+   "per_10k": 6.262027675107676,
+   "per_10k_excl_hindawi_ieee": 6.127450980392157
+  },
+  {
+   "name": "Hematology",
+   "articles": 500919,
+   "retracted": 311,
+   "per_10k": 6.208588614127234,
+   "per_10k_excl_hindawi_ieee": 5.315105529916021
+  },
+  {
+   "name": "Ophthalmology",
+   "articles": 502367,
+   "retracted": 299,
+   "per_10k": 5.951824064876873,
+   "per_10k_excl_hindawi_ieee": 4.213609960171353
+  },
+  {
+   "name": "Gastroenterology",
+   "articles": 361951,
+   "retracted": 214,
+   "per_10k": 5.912402507521737,
+   "per_10k_excl_hindawi_ieee": 4.4193182576212395
+  },
+  {
+   "name": "Industrial and Manufacturing Engineering",
+   "articles": 507077,
+   "retracted": 298,
+   "per_10k": 5.876819496841702,
+   "per_10k_excl_hindawi_ieee": 4.127724148382709
+  },
+  {
+   "name": "Transplantation",
+   "articles": 52239,
+   "retracted": 30,
+   "per_10k": 5.742835812324126,
+   "per_10k_excl_hindawi_ieee": 4.61494087107009
+  },
+  {
+   "name": "Electronic, Optical and Magnetic Materials",
+   "articles": 500651,
+   "retracted": 287,
+   "per_10k": 5.73253623781836,
+   "per_10k_excl_hindawi_ieee": 5.628460432534949
+  },
+  {
+   "name": "Biophysics",
+   "articles": 89475,
+   "retracted": 51,
+   "per_10k": 5.699916177703269,
+   "per_10k_excl_hindawi_ieee": 5.2547406899702995
+  },
+  {
+   "name": "Biochemistry (medical)",
+   "articles": 95754,
+   "retracted": 54,
+   "per_10k": 5.639451093426906,
+   "per_10k_excl_hindawi_ieee": 4.737340772712917
+  },
+  {
+   "name": "Organic Chemistry",
+   "articles": 918557,
+   "retracted": 515,
+   "per_10k": 5.606619948462643,
+   "per_10k_excl_hindawi_ieee": 5.401282559094941
+  },
+  {
+   "name": "Pediatrics, Perinatology and Child Health",
+   "articles": 463420,
+   "retracted": 255,
+   "per_10k": 5.502567865003669,
+   "per_10k_excl_hindawi_ieee": 4.373165219047949
+  },
+  {
+   "name": "Catalysis",
+   "articles": 92880,
+   "retracted": 51,
+   "per_10k": 5.4909560723514215,
+   "per_10k_excl_hindawi_ieee": 5.392230873757091
+  },
+  {
+   "name": "Ceramics and Composites",
+   "articles": 127969,
+   "retracted": 70,
+   "per_10k": 5.4700747837366865,
+   "per_10k_excl_hindawi_ieee": 4.936182215640646
+  },
+  {
+   "name": "Virology",
+   "articles": 100717,
+   "retracted": 55,
+   "per_10k": 5.460845736072361,
+   "per_10k_excl_hindawi_ieee": 5.375648313141469
+  },
+  {
+   "name": "Mechanics of Materials",
+   "articles": 511635,
+   "retracted": 278,
+   "per_10k": 5.433561034722018,
+   "per_10k_excl_hindawi_ieee": 4.915534078723864
+  },
+  {
+   "name": "Computational Theory and Mathematics",
+   "articles": 295724,
+   "retracted": 160,
+   "per_10k": 5.410450284724946,
+   "per_10k_excl_hindawi_ieee": 4.399364536233655
+  },
+  {
+   "name": "Nutrition and Dietetics",
+   "articles": 429658,
+   "retracted": 231,
+   "per_10k": 5.376369112177592,
+   "per_10k_excl_hindawi_ieee": 4.436339692865198
+  },
+  {
+   "name": "Physical Therapy, Sports Therapy and Rehabilitation",
+   "articles": 244045,
+   "retracted": 131,
+   "per_10k": 5.3678624843778815,
+   "per_10k_excl_hindawi_ieee": 3.334582086295691
+  },
+  {
+   "name": "Dermatology",
+   "articles": 363391,
+   "retracted": 195,
+   "per_10k": 5.3661207900030545,
+   "per_10k_excl_hindawi_ieee": 4.39222879368403
+  },
+  {
+   "name": "Microbiology",
+   "articles": 179687,
+   "retracted": 96,
+   "per_10k": 5.342623562082955,
+   "per_10k_excl_hindawi_ieee": 4.5251396648044695
+  },
+  {
+   "name": "Sensory Systems",
+   "articles": 80544,
+   "retracted": 43,
+   "per_10k": 5.338696861342869,
+   "per_10k_excl_hindawi_ieee": 4.119181655911025
+  },
+  {
+   "name": "Civil and Structural Engineering",
+   "articles": 1164218,
+   "retracted": 616,
+   "per_10k": 5.29110527409815,
+   "per_10k_excl_hindawi_ieee": 4.463016756678059
+  },
+  {
+   "name": "Statistical and Nonlinear Physics",
+   "articles": 211983,
+   "retracted": 112,
+   "per_10k": 5.283442540203696,
+   "per_10k_excl_hindawi_ieee": 4.141109525039097
+  },
+  {
+   "name": "Genetics",
+   "articles": 643554,
+   "retracted": 337,
+   "per_10k": 5.236545806567903,
+   "per_10k_excl_hindawi_ieee": 5.0219202138527015
+  },
+  {
+   "name": "Cognitive Neuroscience",
+   "articles": 514844,
+   "retracted": 267,
+   "per_10k": 5.186036935460062,
+   "per_10k_excl_hindawi_ieee": 4.211197455964453
+  },
+  {
+   "name": "Safety, Risk, Reliability and Quality",
+   "articles": 321478,
+   "retracted": 166,
+   "per_10k": 5.163650389762285,
+   "per_10k_excl_hindawi_ieee": 3.354950609429943
+  },
+  {
+   "name": "Building and Construction",
+   "articles": 453281,
+   "retracted": 233,
+   "per_10k": 5.14029928454976,
+   "per_10k_excl_hindawi_ieee": 3.8324785946101616
+  },
+  {
+   "name": "Safety Research",
+   "articles": 133197,
+   "retracted": 68,
+   "per_10k": 5.105220087539509,
+   "per_10k_excl_hindawi_ieee": 2.7952375196422095
+  },
+  {
+   "name": "Polymers and Plastics",
+   "articles": 399001,
+   "retracted": 203,
+   "per_10k": 5.087706547101385,
+   "per_10k_excl_hindawi_ieee": 4.200507582293477
+  },
+  {
+   "name": "Pathology and Forensic Medicine",
+   "articles": 191475,
+   "retracted": 96,
+   "per_10k": 5.013709361535448,
+   "per_10k_excl_hindawi_ieee": 4.252660537935307
+  },
+  {
+   "name": "Surfaces, Coatings and Films",
+   "articles": 197010,
+   "retracted": 97,
+   "per_10k": 4.923607938683316,
+   "per_10k_excl_hindawi_ieee": 4.792153104193644
+  },
+  {
+   "name": "Psychiatry and Mental health",
+   "articles": 465315,
+   "retracted": 229,
+   "per_10k": 4.92139733298948,
+   "per_10k_excl_hindawi_ieee": 3.9471555675384202
+  },
+  {
+   "name": "Analytical Chemistry",
+   "articles": 429820,
+   "retracted": 210,
+   "per_10k": 4.885766134661021,
+   "per_10k_excl_hindawi_ieee": 4.47904697136693
+  },
+  {
+   "name": "Ocean Engineering",
+   "articles": 109984,
+   "retracted": 53,
+   "per_10k": 4.818882746581321,
+   "per_10k_excl_hindawi_ieee": 4.017452561359581
+  },
+  {
+   "name": "Microbiology (medical)",
+   "articles": 110231,
+   "retracted": 53,
+   "per_10k": 4.808084840017781,
+   "per_10k_excl_hindawi_ieee": 4.010280901948632
+  },
+  {
+   "name": "Discrete Mathematics and Combinatorics",
+   "articles": 123049,
+   "retracted": 58,
+   "per_10k": 4.713569391055596,
+   "per_10k_excl_hindawi_ieee": 1.685218109353803
+  },
+  {
+   "name": "Plant Science",
+   "articles": 1872681,
+   "retracted": 873,
+   "per_10k": 4.661765671782861,
+   "per_10k_excl_hindawi_ieee": 4.084761750783493
+  },
+  {
+   "name": "Infectious Diseases",
+   "articles": 925494,
+   "retracted": 431,
+   "per_10k": 4.656972384477911,
+   "per_10k_excl_hindawi_ieee": 4.11235964809486
+  },
+  {
+   "name": "Mechanical Engineering",
+   "articles": 1361048,
+   "retracted": 632,
+   "per_10k": 4.643480611998989,
+   "per_10k_excl_hindawi_ieee": 3.913276457417549
+  },
+  {
+   "name": "Pollution",
+   "articles": 338224,
+   "retracted": 155,
+   "per_10k": 4.582761720043521,
+   "per_10k_excl_hindawi_ieee": 4.357983113556589
+  },
+  {
+   "name": "Software",
+   "articles": 187486,
+   "retracted": 84,
+   "per_10k": 4.480334531645029,
+   "per_10k_excl_hindawi_ieee": 3.158680107395124
+  },
+  {
+   "name": "Biotechnology",
+   "articles": 106090,
+   "retracted": 46,
+   "per_10k": 4.3359411820152705,
+   "per_10k_excl_hindawi_ieee": 3.9850087765074242
+  },
+  {
+   "name": "Emergency Medicine",
+   "articles": 181042,
+   "retracted": 75,
+   "per_10k": 4.142685122789187,
+   "per_10k_excl_hindawi_ieee": 2.9929333518082304
+  },
+  {
+   "name": "Epidemiology",
+   "articles": 589895,
+   "retracted": 243,
+   "per_10k": 4.119377177294265,
+   "per_10k_excl_hindawi_ieee": 3.315971247978533
+  },
+  {
+   "name": "Family Practice",
+   "articles": 70606,
+   "retracted": 29,
+   "per_10k": 4.107299662918166,
+   "per_10k_excl_hindawi_ieee": 3.405317971565595
+  },
+  {
+   "name": "Structural Biology",
+   "articles": 51155,
+   "retracted": 21,
+   "per_10k": 4.105170560062555,
+   "per_10k_excl_hindawi_ieee": 4.116517034539538
+  },
+  {
+   "name": "Management Information Systems",
+   "articles": 205084,
+   "retracted": 83,
+   "per_10k": 4.047122154824365,
+   "per_10k_excl_hindawi_ieee": 2.9026433733635733
+  },
+  {
+   "name": "Waste Management and Disposal",
+   "articles": 213421,
+   "retracted": 86,
+   "per_10k": 4.0295940886791835,
+   "per_10k_excl_hindawi_ieee": 3.3808054769048725
+  },
+  {
+   "name": "Applied Mathematics",
+   "articles": 429821,
+   "retracted": 172,
+   "per_10k": 4.001665809720791,
+   "per_10k_excl_hindawi_ieee": 3.621013311988413
+  },
+  {
+   "name": "Management, Monitoring, Policy and Law",
+   "articles": 402474,
+   "retracted": 160,
+   "per_10k": 3.975412076308035,
+   "per_10k_excl_hindawi_ieee": 2.61285674826245
+  },
+  {
+   "name": "Numerical Analysis",
+   "articles": 68183,
+   "retracted": 27,
+   "per_10k": 3.9599313611897395,
+   "per_10k_excl_hindawi_ieee": 3.8981678611052804
+  },
+  {
+   "name": "Orthodontics",
+   "articles": 83548,
+   "retracted": 33,
+   "per_10k": 3.949825250155599,
+   "per_10k_excl_hindawi_ieee": 2.6469349696204056
+  },
+  {
+   "name": "Statistics and Probability",
+   "articles": 283210,
+   "retracted": 111,
+   "per_10k": 3.919353130186081,
+   "per_10k_excl_hindawi_ieee": 2.784809222716903
+  },
+  {
+   "name": "Occupational Therapy",
+   "articles": 56279,
+   "retracted": 22,
+   "per_10k": 3.909095755077382,
+   "per_10k_excl_hindawi_ieee": 3.4113147925381977
+  },
+  {
+   "name": "Process Chemistry and Technology",
+   "articles": 56601,
+   "retracted": 22,
+   "per_10k": 3.886857122665677,
+   "per_10k_excl_hindawi_ieee": 3.891670057136792
+  },
+  {
+   "name": "Parasitology",
+   "articles": 234248,
+   "retracted": 91,
+   "per_10k": 3.8847716949557736,
+   "per_10k_excl_hindawi_ieee": 3.816319267266701
+  },
+  {
+   "name": "Filtration and Separation",
+   "articles": 97699,
+   "retracted": 37,
+   "per_10k": 3.7871421406565062,
+   "per_10k_excl_hindawi_ieee": 3.693292570326446
+  },
+  {
+   "name": "Radiation",
+   "articles": 212349,
+   "retracted": 80,
+   "per_10k": 3.7673829403482,
+   "per_10k_excl_hindawi_ieee": 3.395439589869156
+  },
+  {
+   "name": "General Dentistry",
+   "articles": 294378,
+   "retracted": 110,
+   "per_10k": 3.7366922799937496,
+   "per_10k_excl_hindawi_ieee": 3.4153938632203067
+  },
+  {
+   "name": "Education",
+   "articles": 4531604,
+   "retracted": 1687,
+   "per_10k": 3.7227436466204904,
+   "per_10k_excl_hindawi_ieee": 1.7348415183598167
+  },
+  {
+   "name": "Transportation",
+   "articles": 255681,
+   "retracted": 95,
+   "per_10k": 3.7155674453713807,
+   "per_10k_excl_hindawi_ieee": 2.785282566916414
+  },
+  {
+   "name": "Metals and Alloys",
+   "articles": 299535,
+   "retracted": 110,
+   "per_10k": 3.672358822842072,
+   "per_10k_excl_hindawi_ieee": 3.3797689041182988
+  },
+  {
+   "name": "Medical Laboratory Technology",
+   "articles": 75580,
+   "retracted": 27,
+   "per_10k": 3.5723736438211167,
+   "per_10k_excl_hindawi_ieee": 1.989046981289698
+  },
+  {
+   "name": "Internal Medicine",
+   "articles": 113976,
+   "retracted": 40,
+   "per_10k": 3.509510774198077,
+   "per_10k_excl_hindawi_ieee": 1.5839074998020115
+  },
+  {
+   "name": "Nuclear and High Energy Physics",
+   "articles": 475383,
+   "retracted": 166,
+   "per_10k": 3.491921250865092,
+   "per_10k_excl_hindawi_ieee": 3.443833624571115
+  },
+  {
+   "name": "Research and Theory",
+   "articles": 167416,
+   "retracted": 58,
+   "per_10k": 3.4644239499211547,
+   "per_10k_excl_hindawi_ieee": 1.0163209182758415
+  },
+  {
+   "name": "Geology",
+   "articles": 176448,
+   "retracted": 60,
+   "per_10k": 3.4004352557127313,
+   "per_10k_excl_hindawi_ieee": 1.8231956060985892
+  },
+  {
+   "name": "Speech and Hearing",
+   "articles": 100241,
+   "retracted": 34,
+   "per_10k": 3.3918257000628484,
+   "per_10k_excl_hindawi_ieee": 2.1086666198074084
+  },
+  {
+   "name": "Marketing",
+   "articles": 701023,
+   "retracted": 230,
+   "per_10k": 3.280919456280322,
+   "per_10k_excl_hindawi_ieee": 2.442961841221767
+  },
+  {
+   "name": "Social Psychology",
+   "articles": 427032,
+   "retracted": 140,
+   "per_10k": 3.2784428333239664,
+   "per_10k_excl_hindawi_ieee": 2.771690237778138
+  },
+  {
+   "name": "Management of Technology and Innovation",
+   "articles": 373040,
+   "retracted": 122,
+   "per_10k": 3.27042676388591,
+   "per_10k_excl_hindawi_ieee": 2.508489754302869
+  },
+  {
+   "name": "Genetics (clinical)",
+   "articles": 85630,
+   "retracted": 28,
+   "per_10k": 3.269882050683172,
+   "per_10k_excl_hindawi_ieee": 3.0520014086160345
+  },
+  {
+   "name": "Food Science",
+   "articles": 752912,
+   "retracted": 243,
+   "per_10k": 3.2274688144165586,
+   "per_10k_excl_hindawi_ieee": 2.7322003809087163
+  },
+  {
+   "name": "Spectroscopy",
+   "articles": 214348,
+   "retracted": 69,
+   "per_10k": 3.219064325302779,
+   "per_10k_excl_hindawi_ieee": 3.1435180189267937
+  },
+  {
+   "name": "Mathematical Physics",
+   "articles": 205106,
+   "retracted": 66,
+   "per_10k": 3.2178483320819478,
+   "per_10k_excl_hindawi_ieee": 3.10494721589733
+  },
+  {
+   "name": "Experimental and Cognitive Psychology",
+   "articles": 304056,
+   "retracted": 97,
+   "per_10k": 3.1902018049306706,
+   "per_10k_excl_hindawi_ieee": 2.7055919967268935
+  },
+  {
+   "name": "Organizational Behavior and Human Resource Management",
+   "articles": 609045,
+   "retracted": 190,
+   "per_10k": 3.1196381219778506,
+   "per_10k_excl_hindawi_ieee": 2.3347237544988646
+  },
+  {
+   "name": "Computational Mechanics",
+   "articles": 430623,
+   "retracted": 133,
+   "per_10k": 3.088548451894116,
+   "per_10k_excl_hindawi_ieee": 2.8777449709651908
+  },
+  {
+   "name": "Economics and Econometrics",
+   "articles": 1732928,
+   "retracted": 535,
+   "per_10k": 3.0872604055102117,
+   "per_10k_excl_hindawi_ieee": 2.5717875483871713
+  },
+  {
+   "name": "Algebra and Number Theory",
+   "articles": 113549,
+   "retracted": 35,
+   "per_10k": 3.0823697258452296,
+   "per_10k_excl_hindawi_ieee": 2.924935518466979
+  },
+  {
+   "name": "Physical and Theoretical Chemistry",
+   "articles": 263519,
+   "retracted": 79,
+   "per_10k": 2.997886300418566,
+   "per_10k_excl_hindawi_ieee": 2.9272335362121598
+  },
+  {
+   "name": "Human Factors and Ergonomics",
+   "articles": 82089,
+   "retracted": 24,
+   "per_10k": 2.923656031867851,
+   "per_10k_excl_hindawi_ieee": 1.8536597422177186
+  },
+  {
+   "name": "Public Health, Environmental and Occupational Health",
+   "articles": 1863693,
+   "retracted": 536,
+   "per_10k": 2.8760101583254323,
+   "per_10k_excl_hindawi_ieee": 2.3338000933520036
+  },
+  {
+   "name": "Tourism, Leisure and Hospitality Management",
+   "articles": 424704,
+   "retracted": 120,
+   "per_10k": 2.825497287522604,
+   "per_10k_excl_hindawi_ieee": 1.8868236032198644
+  },
+  {
+   "name": "Geometry and Topology",
+   "articles": 251971,
+   "retracted": 71,
+   "per_10k": 2.8177845863214417,
+   "per_10k_excl_hindawi_ieee": 2.0872301652925733
+  },
+  {
+   "name": "Clinical Psychology",
+   "articles": 949687,
+   "retracted": 267,
+   "per_10k": 2.811452615440666,
+   "per_10k_excl_hindawi_ieee": 2.518575813874086
+  },
+  {
+   "name": "Global and Planetary Change",
+   "articles": 448864,
+   "retracted": 126,
+   "per_10k": 2.8070863334996794,
+   "per_10k_excl_hindawi_ieee": 2.4840050217182603
+  },
+  {
+   "name": "Strategy and Management",
+   "articles": 999770,
+   "retracted": 277,
+   "per_10k": 2.7706372465667104,
+   "per_10k_excl_hindawi_ieee": 2.1165188781446855
+  },
+  {
+   "name": "Insect Science",
+   "articles": 314105,
+   "retracted": 86,
+   "per_10k": 2.7379379506852803,
+   "per_10k_excl_hindawi_ieee": 2.5833118057349522
+  },
+  {
+   "name": "Aerospace Engineering",
+   "articles": 463878,
+   "retracted": 126,
+   "per_10k": 2.7162314229172324,
+   "per_10k_excl_hindawi_ieee": 2.209079087308727
+  },
+  {
+   "name": "Soil Science",
+   "articles": 451653,
+   "retracted": 122,
+   "per_10k": 2.7011887444564744,
+   "per_10k_excl_hindawi_ieee": 2.55022275641381
+  },
+  {
+   "name": "Geriatrics and Gerontology",
+   "articles": 138681,
+   "retracted": 37,
+   "per_10k": 2.6679934525998514,
+   "per_10k_excl_hindawi_ieee": 1.3729712543176333
+  },
+  {
+   "name": "Health",
+   "articles": 267569,
+   "retracted": 70,
+   "per_10k": 2.6161476105228934,
+   "per_10k_excl_hindawi_ieee": 2.5063406678088596
+  },
+  {
+   "name": "Atmospheric Science",
+   "articles": 341114,
+   "retracted": 89,
+   "per_10k": 2.609098424573603,
+   "per_10k_excl_hindawi_ieee": 2.5237754493062585
+  },
+  {
+   "name": "Urban Studies",
+   "articles": 341300,
+   "retracted": 88,
+   "per_10k": 2.5783767946088485,
+   "per_10k_excl_hindawi_ieee": 1.4673126755272787
+  },
+  {
+   "name": "Accounting",
+   "articles": 730202,
+   "retracted": 188,
+   "per_10k": 2.5746300338810357,
+   "per_10k_excl_hindawi_ieee": 1.658036200000274
+  },
+  {
+   "name": "Acoustics and Ultrasonics",
+   "articles": 73817,
+   "retracted": 19,
+   "per_10k": 2.57393283390005,
+   "per_10k_excl_hindawi_ieee": 2.5864768101934414
+  },
+  {
+   "name": "Atomic and Molecular Physics, and Optics",
+   "articles": 749680,
+   "retracted": 192,
+   "per_10k": 2.5610927328993704,
+   "per_10k_excl_hindawi_ieee": 2.4496109522380913
+  },
+  {
+   "name": "Environmental Chemistry",
+   "articles": 175489,
+   "retracted": 44,
+   "per_10k": 2.5072796585540975,
+   "per_10k_excl_hindawi_ieee": 2.4569041864504593
+  },
+  {
+   "name": "Earth-Surface Processes",
+   "articles": 205800,
+   "retracted": 51,
+   "per_10k": 2.478134110787172,
+   "per_10k_excl_hindawi_ieee": 2.2403724862777183
+  },
+  {
+   "name": "Geophysics",
+   "articles": 284120,
+   "retracted": 69,
+   "per_10k": 2.428551316345206,
+   "per_10k_excl_hindawi_ieee": 2.368248249828661
+  },
+  {
+   "name": "Nuclear Energy and Engineering",
+   "articles": 53591,
+   "retracted": 13,
+   "per_10k": 2.4257804482095873,
+   "per_10k_excl_hindawi_ieee": 2.459373049055033
+  },
+  {
+   "name": "Pharmacy",
+   "articles": 72741,
+   "retracted": 17,
+   "per_10k": 2.3370588801363743,
+   "per_10k_excl_hindawi_ieee": 2.3383447270326405
+  },
+  {
+   "name": "Finance",
+   "articles": 704793,
+   "retracted": 164,
+   "per_10k": 2.3269243593509015,
+   "per_10k_excl_hindawi_ieee": 1.8348702149358436
+  },
+  {
+   "name": "Aquatic Science",
+   "articles": 238629,
+   "retracted": 55,
+   "per_10k": 2.304833025323829,
+   "per_10k_excl_hindawi_ieee": 2.140186406039522
+  },
+  {
+   "name": "Geochemistry and Petrology",
+   "articles": 265390,
+   "retracted": 60,
+   "per_10k": 2.2608236934323074,
+   "per_10k_excl_hindawi_ieee": 2.227861102300361
+  },
+  {
+   "name": "Paleontology",
+   "articles": 123005,
+   "retracted": 27,
+   "per_10k": 2.195032722247063,
+   "per_10k_excl_hindawi_ieee": 2.1957646140333758
+  },
+  {
+   "name": "Oceanography",
+   "articles": 224074,
+   "retracted": 49,
+   "per_10k": 2.186777582405812,
+   "per_10k_excl_hindawi_ieee": 2.122634053372956
+  },
+  {
+   "name": "Small Animals",
+   "articles": 130687,
+   "retracted": 28,
+   "per_10k": 2.1425237399282255,
+   "per_10k_excl_hindawi_ieee": 2.0701235173698698
+  },
+  {
+   "name": "Condensed Matter Physics",
+   "articles": 432715,
+   "retracted": 90,
+   "per_10k": 2.0798909212761285,
+   "per_10k_excl_hindawi_ieee": 2.0675985911810977
+  },
+  {
+   "name": "Ecology",
+   "articles": 582881,
+   "retracted": 120,
+   "per_10k": 2.0587392623880345,
+   "per_10k_excl_hindawi_ieee": 1.754787386863524
+  },
+  {
+   "name": "Agronomy and Crop Science",
+   "articles": 197296,
+   "retracted": 37,
+   "per_10k": 1.8753547968534587,
+   "per_10k_excl_hindawi_ieee": 1.6242747866870377
+  },
+  {
+   "name": "Developmental and Educational Psychology",
+   "articles": 703249,
+   "retracted": 129,
+   "per_10k": 1.8343431700578317,
+   "per_10k_excl_hindawi_ieee": 1.4669731643608128
+  },
+  {
+   "name": "Animal Science and Zoology",
+   "articles": 644069,
+   "retracted": 117,
+   "per_10k": 1.8165755532404138,
+   "per_10k_excl_hindawi_ieee": 1.6016171668480796
+  },
+  {
+   "name": "Issues, ethics and legal aspects",
+   "articles": 61243,
+   "retracted": 11,
+   "per_10k": 1.796123638619924,
+   "per_10k_excl_hindawi_ieee": 1.7971506992549993
+  },
+  {
+   "name": "Applied Psychology",
+   "articles": 146530,
+   "retracted": 25,
+   "per_10k": 1.7061352624036032,
+   "per_10k_excl_hindawi_ieee": 1.2350761630300535
+  },
+  {
+   "name": "General Health Professions",
+   "articles": 492574,
+   "retracted": 84,
+   "per_10k": 1.705327524392274,
+   "per_10k_excl_hindawi_ieee": 1.0570695592426502
+  },
+  {
+   "name": "Ecology, Evolution, Behavior and Systematics",
+   "articles": 540785,
+   "retracted": 89,
+   "per_10k": 1.6457557069815176,
+   "per_10k_excl_hindawi_ieee": 1.6284716053769173
+  },
+  {
+   "name": "Instrumentation",
+   "articles": 103854,
+   "retracted": 16,
+   "per_10k": 1.5406243380129798,
+   "per_10k_excl_hindawi_ieee": 1.1915282342544509
+  },
+  {
+   "name": "Architecture",
+   "articles": 281643,
+   "retracted": 43,
+   "per_10k": 1.526755502533349,
+   "per_10k_excl_hindawi_ieee": 0.7458737200274197
+  },
+  {
+   "name": "Sociology and Political Science",
+   "articles": 2800441,
+   "retracted": 401,
+   "per_10k": 1.4319173301633563,
+   "per_10k_excl_hindawi_ieee": 1.150867260685731
+  },
+  {
+   "name": "Music",
+   "articles": 472726,
+   "retracted": 65,
+   "per_10k": 1.3750037019330437,
+   "per_10k_excl_hindawi_ieee": 0.6140139148256836
+  },
+  {
+   "name": "General Economics, Econometrics and Finance",
+   "articles": 380902,
+   "retracted": 51,
+   "per_10k": 1.3389270731054181,
+   "per_10k_excl_hindawi_ieee": 1.0247866998452309
+  },
+  {
+   "name": "Library and Information Sciences",
+   "articles": 597509,
+   "retracted": 79,
+   "per_10k": 1.322155816899829,
+   "per_10k_excl_hindawi_ieee": 1.0254186145417807
+  },
+  {
+   "name": "Public Administration",
+   "articles": 173758,
+   "retracted": 22,
+   "per_10k": 1.2661287537839985,
+   "per_10k_excl_hindawi_ieee": 0.9786989061600461
+  },
+  {
+   "name": "Astronomy and Astrophysics",
+   "articles": 441944,
+   "retracted": 55,
+   "per_10k": 1.2445015658092429,
+   "per_10k_excl_hindawi_ieee": 1.2478672813736522
+  },
+  {
+   "name": "Space and Planetary Science",
+   "articles": 140019,
+   "retracted": 17,
+   "per_10k": 1.2141209407294724,
+   "per_10k_excl_hindawi_ieee": 1.1488888091049438
+  },
+  {
+   "name": "Nature and Landscape Conservation",
+   "articles": 199810,
+   "retracted": 24,
+   "per_10k": 1.2011410840298284,
+   "per_10k_excl_hindawi_ieee": 1.1521833875193492
+  },
+  {
+   "name": "Development",
+   "articles": 192769,
+   "retracted": 22,
+   "per_10k": 1.1412623398990502,
+   "per_10k_excl_hindawi_ieee": 1.0900823271700424
+  },
+  {
+   "name": "General Agricultural and Biological Sciences",
+   "articles": 264049,
+   "retracted": 29,
+   "per_10k": 1.0982810008748376,
+   "per_10k_excl_hindawi_ieee": 1.022862879548425
+  },
+  {
+   "name": "Archeology (arts and humanities)",
+   "articles": 515163,
+   "retracted": 56,
+   "per_10k": 1.087034589052397,
+   "per_10k_excl_hindawi_ieee": 0.7768151743076149
+  },
+  {
+   "name": "Communication",
+   "articles": 525177,
+   "retracted": 57,
+   "per_10k": 1.0853483682644136,
+   "per_10k_excl_hindawi_ieee": 0.49566578400028977
+  },
+  {
+   "name": "Forestry",
+   "articles": 203777,
+   "retracted": 22,
+   "per_10k": 1.0796115361399963,
+   "per_10k_excl_hindawi_ieee": 0.9852993339376502
+  },
+  {
+   "name": "Gender Studies",
+   "articles": 379904,
+   "retracted": 37,
+   "per_10k": 0.9739302560646901,
+   "per_10k_excl_hindawi_ieee": 0.9480070784528525
+  },
+  {
+   "name": "Visual Arts and Performing Arts",
+   "articles": 1133903,
+   "retracted": 109,
+   "per_10k": 0.9612815205533454,
+   "per_10k_excl_hindawi_ieee": 0.45878682646564745
+  },
+  {
+   "name": "Language and Linguistics",
+   "articles": 1136137,
+   "retracted": 98,
+   "per_10k": 0.8625720313659356,
+   "per_10k_excl_hindawi_ieee": 0.5370474714748557
+  },
+  {
+   "name": "Geography, Planning and Development",
+   "articles": 428776,
+   "retracted": 36,
+   "per_10k": 0.8395992313002594,
+   "per_10k_excl_hindawi_ieee": 0.6068258573165694
+  },
+  {
+   "name": "Demography",
+   "articles": 202729,
+   "retracted": 17,
+   "per_10k": 0.8385578777579922,
+   "per_10k_excl_hindawi_ieee": 0.789561990485778
+  },
+  {
+   "name": "General Social Sciences",
+   "articles": 76668,
+   "retracted": 6,
+   "per_10k": 0.7825950853028643,
+   "per_10k_excl_hindawi_ieee": 0.3931744908390344
+  },
+  {
+   "name": "Museology",
+   "articles": 197739,
+   "retracted": 15,
+   "per_10k": 0.7585756982689302,
+   "per_10k_excl_hindawi_ieee": 0.5059525315334915
+  },
+  {
+   "name": "Law",
+   "articles": 2389174,
+   "retracted": 165,
+   "per_10k": 0.6906152502915234,
+   "per_10k_excl_hindawi_ieee": 0.5443029070799572
+  },
+  {
+   "name": "Linguistics and Language",
+   "articles": 361911,
+   "retracted": 24,
+   "per_10k": 0.6631464641859462,
+   "per_10k_excl_hindawi_ieee": 0.5251999214964328
+  },
+  {
+   "name": "Archeology",
+   "articles": 93074,
+   "retracted": 6,
+   "per_10k": 0.644648344328169,
+   "per_10k_excl_hindawi_ieee": 0.6447730398899587
+  },
+  {
+   "name": "Life-span and Life-course Studies",
+   "articles": 79041,
+   "retracted": 5,
+   "per_10k": 0.6325830897888438,
+   "per_10k_excl_hindawi_ieee": 0.633167865464492
+  },
+  {
+   "name": "Political Science and International Relations",
+   "articles": 2246741,
+   "retracted": 131,
+   "per_10k": 0.5830667620344312,
+   "per_10k_excl_hindawi_ieee": 0.5075904813427105
+  },
+  {
+   "name": "Philosophy",
+   "articles": 751357,
+   "retracted": 42,
+   "per_10k": 0.5589886032871192,
+   "per_10k_excl_hindawi_ieee": 0.5191472141761799
+  },
+  {
+   "name": "History and Philosophy of Science",
+   "articles": 335422,
+   "retracted": 16,
+   "per_10k": 0.4770110487684171,
+   "per_10k_excl_hindawi_ieee": 0.47860629845888775
+  },
+  {
+   "name": "Conservation",
+   "articles": 106122,
+   "retracted": 5,
+   "per_10k": 0.47115583950547485,
+   "per_10k_excl_hindawi_ieee": 0.09429958979678438
+  },
+  {
+   "name": "Anthropology",
+   "articles": 311092,
+   "retracted": 14,
+   "per_10k": 0.4500276445553084,
+   "per_10k_excl_hindawi_ieee": 0.45007972840903243
+  },
+  {
+   "name": "Cultural Studies",
+   "articles": 808137,
+   "retracted": 28,
+   "per_10k": 0.3464759069316217,
+   "per_10k_excl_hindawi_ieee": 0.2598820135658411
+  },
+  {
+   "name": "Literature and Literary Theory",
+   "articles": 1781630,
+   "retracted": 59,
+   "per_10k": 0.3311574232584768,
+   "per_10k_excl_hindawi_ieee": 0.2582086494284327
+  },
+  {
+   "name": "Religious studies",
+   "articles": 800045,
+   "retracted": 18,
+   "per_10k": 0.22498734446187402,
+   "per_10k_excl_hindawi_ieee": 0.22499043790638898
+  },
+  {
+   "name": "History",
+   "articles": 1609356,
+   "retracted": 35,
+   "per_10k": 0.21747829566609253,
+   "per_10k_excl_hindawi_ieee": 0.18649885085624732
+  },
+  {
+   "name": "Classics",
+   "articles": 146504,
+   "retracted": 1,
+   "per_10k": 0.06825752197892208,
+   "per_10k_excl_hindawi_ieee": 0.06825845380950431
+  },
+  {
+   "name": "General Arts and Humanities",
+   "articles": 63120,
+   "retracted": 0,
+   "per_10k": 0.0,
+   "per_10k_excl_hindawi_ieee": 0.0
+  },
+  {
+   "name": "Industrial relations",
+   "articles": 148346,
+   "retracted": 0,
+   "per_10k": 0.0,
+   "per_10k_excl_hindawi_ieee": 0.0
+  }
+ ]
+}

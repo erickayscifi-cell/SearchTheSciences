@@ -1,0 +1,268 @@
+[
+ {
+  "field": "Environmental Science",
+  "papers": 266,
+  "papers_with_tests": 4,
+  "tests": 30,
+  "inconsistent_pct": 23.333333333333332,
+  "inconsistent_ci": [
+   11.79223921050123,
+   40.92867233032427
+  ],
+  "gross_pct": 3.3333333333333335,
+  "papers_w_gross_pct": 25.0,
+  "exact_p_share": 37.69507803121248,
+  "bump_ratio_045_050_vs_040_045": 1.0,
+  "n_p_040_050": 10,
+  "repo_link_pct": 16.917293233082706,
+  "on_request_only_pct": 2.255639097744361,
+  "das_pct": 44.73684210526316
+ },
+ {
+  "field": "Neuroscience",
+  "papers": 256,
+  "papers_with_tests": 44,
+  "tests": 628,
+  "inconsistent_pct": 15.286624203821656,
+  "inconsistent_ci": [
+   12.683780609970736,
+   18.311582784905443
+  ],
+  "gross_pct": 2.5477707006369426,
+  "papers_w_gross_pct": 18.181818181818183,
+  "exact_p_share": 45.59585492227979,
+  "bump_ratio_045_050_vs_040_045": 0.9130434782608695,
+  "n_p_040_050": 44,
+  "repo_link_pct": 18.359375,
+  "on_request_only_pct": 8.59375,
+  "das_pct": 38.671875
+ },
+ {
+  "field": "Economics",
+  "papers": 255,
+  "papers_with_tests": 6,
+  "tests": 47,
+  "inconsistent_pct": 14.893617021276595,
+  "inconsistent_ci": [
+   7.406626087497504,
+   27.685896571112767
+  ],
+  "gross_pct": 0.0,
+  "papers_w_gross_pct": 0.0,
+  "exact_p_share": 35.43191800878477,
+  "bump_ratio_045_050_vs_040_045": 1.5,
+  "n_p_040_050": 10,
+  "repo_link_pct": 6.666666666666667,
+  "on_request_only_pct": 8.627450980392156,
+  "das_pct": 42.745098039215684
+ },
+ {
+  "field": "Pharmacology/Toxicology",
+  "papers": 280,
+  "papers_with_tests": 2,
+  "tests": 9,
+  "inconsistent_pct": 11.11111111111111,
+  "inconsistent_ci": [
+   1.9890371327130518,
+   43.50062147680602
+  ],
+  "gross_pct": 11.11111111111111,
+  "papers_w_gross_pct": 50.0,
+  "exact_p_share": 17.183770883054894,
+  "bump_ratio_045_050_vs_040_045": 0.8,
+  "n_p_040_050": 9,
+  "repo_link_pct": 6.785714285714286,
+  "on_request_only_pct": 6.785714285714286,
+  "das_pct": 35.0
+ },
+ {
+  "field": "Computer Science",
+  "papers": 281,
+  "papers_with_tests": 11,
+  "tests": 161,
+  "inconsistent_pct": 9.316770186335404,
+  "inconsistent_ci": [
+   5.727423101475549,
+   14.802346083002154
+  ],
+  "gross_pct": 1.2422360248447204,
+  "papers_w_gross_pct": 9.090909090909092,
+  "exact_p_share": 52.13849287169043,
+  "bump_ratio_045_050_vs_040_045": 2.0,
+  "n_p_040_050": 9,
+  "repo_link_pct": 22.419928825622776,
+  "on_request_only_pct": 7.117437722419929,
+  "das_pct": 46.263345195729535
+ },
+ {
+  "field": "Nursing",
+  "papers": 251,
+  "papers_with_tests": 9,
+  "tests": 43,
+  "inconsistent_pct": 9.30232558139535,
+  "inconsistent_ci": [
+   3.6771045103346514,
+   21.602988398532677
+  ],
+  "gross_pct": 0.0,
+  "papers_w_gross_pct": 0.0,
+  "exact_p_share": 39.5821242019733,
+  "bump_ratio_045_050_vs_040_045": 0.5882352941176471,
+  "n_p_040_050": 27,
+  "repo_link_pct": 4.382470119521912,
+  "on_request_only_pct": 5.9760956175298805,
+  "das_pct": 39.8406374501992
+ },
+ {
+  "field": "Psychology",
+  "papers": 264,
+  "papers_with_tests": 69,
+  "tests": 655,
+  "inconsistent_pct": 8.396946564885496,
+  "inconsistent_ci": [
+   6.507897505526305,
+   10.771157126118082
+  ],
+  "gross_pct": 0.916030534351145,
+  "papers_w_gross_pct": 7.246376811594203,
+  "exact_p_share": 45.70458404074703,
+  "bump_ratio_045_050_vs_040_045": 0.48,
+  "n_p_040_050": 37,
+  "repo_link_pct": 10.227272727272727,
+  "on_request_only_pct": 7.575757575757576,
+  "das_pct": 34.46969696969697
+ },
+ {
+  "field": "Dentistry",
+  "papers": 250,
+  "papers_with_tests": 2,
+  "tests": 12,
+  "inconsistent_pct": 8.333333333333334,
+  "inconsistent_ci": [
+   1.4864709450773488,
+   35.38859217985952
+  ],
+  "gross_pct": 0.0,
+  "papers_w_gross_pct": 0.0,
+  "exact_p_share": 42.252252252252255,
+  "bump_ratio_045_050_vs_040_045": 1.2727272727272727,
+  "n_p_040_050": 25,
+  "repo_link_pct": 4.4,
+  "on_request_only_pct": 8.8,
+  "das_pct": 32.8
+ },
+ {
+  "field": "Social Sciences",
+  "papers": 250,
+  "papers_with_tests": 12,
+  "tests": 79,
+  "inconsistent_pct": 1.2658227848101267,
+  "inconsistent_ci": [
+   0.22379362307692086,
+   6.827736043177714
+  ],
+  "gross_pct": 1.2658227848101267,
+  "papers_w_gross_pct": 8.333333333333334,
+  "exact_p_share": 31.669535283993117,
+  "bump_ratio_045_050_vs_040_045": 0.75,
+  "n_p_040_050": 14,
+  "repo_link_pct": 6.8,
+  "on_request_only_pct": 5.2,
+  "das_pct": 38.0
+ },
+ {
+  "field": "Medicine",
+  "papers": 247,
+  "papers_with_tests": 1,
+  "tests": 3,
+  "inconsistent_pct": 0.0,
+  "inconsistent_ci": [
+   0.0,
+   56.15060804490177
+  ],
+  "gross_pct": 0.0,
+  "papers_w_gross_pct": 0.0,
+  "exact_p_share": 46.24553039332539,
+  "bump_ratio_045_050_vs_040_045": 1.375,
+  "n_p_040_050": 19,
+  "repo_link_pct": 2.42914979757085,
+  "on_request_only_pct": 6.882591093117409,
+  "das_pct": 34.008097165991906
+ },
+ {
+  "field": "Biochem/Genetics/MolBio",
+  "papers": 262,
+  "papers_with_tests": 0,
+  "tests": 0,
+  "inconsistent_pct": null,
+  "inconsistent_ci": [
+   0,
+   0
+  ],
+  "gross_pct": null,
+  "papers_w_gross_pct": null,
+  "exact_p_share": 26.295436968290797,
+  "bump_ratio_045_050_vs_040_045": 0.8,
+  "n_p_040_050": 9,
+  "repo_link_pct": 20.229007633587788,
+  "on_request_only_pct": 6.488549618320611,
+  "das_pct": 38.54961832061068
+ },
+ {
+  "field": "Agri & Biological Sci",
+  "papers": 270,
+  "papers_with_tests": 1,
+  "tests": 6,
+  "inconsistent_pct": 0.0,
+  "inconsistent_ci": [
+   0.0,
+   39.03430336530645
+  ],
+  "gross_pct": 0.0,
+  "papers_w_gross_pct": 0.0,
+  "exact_p_share": 15.759717314487633,
+  "bump_ratio_045_050_vs_040_045": 1.0,
+  "n_p_040_050": 6,
+  "repo_link_pct": 24.074074074074073,
+  "on_request_only_pct": 2.962962962962963,
+  "das_pct": 50.74074074074074
+ },
+ {
+  "field": "Immunology & Microbiology",
+  "papers": 264,
+  "papers_with_tests": 1,
+  "tests": 3,
+  "inconsistent_pct": 0.0,
+  "inconsistent_ci": [
+   0.0,
+   56.15060804490177
+  ],
+  "gross_pct": 0.0,
+  "papers_w_gross_pct": 0.0,
+  "exact_p_share": 24.879923150816524,
+  "bump_ratio_045_050_vs_040_045": 3.5,
+  "n_p_040_050": 9,
+  "repo_link_pct": 15.909090909090908,
+  "on_request_only_pct": 4.924242424242424,
+  "das_pct": 45.833333333333336
+ },
+ {
+  "field": "Engineering",
+  "papers": 280,
+  "papers_with_tests": 0,
+  "tests": 0,
+  "inconsistent_pct": null,
+  "inconsistent_ci": [
+   0,
+   0
+  ],
+  "gross_pct": null,
+  "papers_w_gross_pct": null,
+  "exact_p_share": 30.485436893203882,
+  "bump_ratio_045_050_vs_040_045": 0.14285714285714285,
+  "n_p_040_050": 8,
+  "repo_link_pct": 6.071428571428571,
+  "on_request_only_pct": 5.357142857142857,
+  "das_pct": 36.07142857142857
+ }
+]
