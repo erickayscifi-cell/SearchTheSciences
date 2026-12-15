@@ -131,6 +131,17 @@ Raj et al., Nature 2011, "Selective killing of cancer cells by a small molecule 
 4. **Stats.** 0 APA-style test statistics in 203 full texts: cell-biology papers report "p < 0.05" with bar charts, so statcheck can't run. GRIM needs integer-scale data, which these papers don't have. This field needs image forensics, not stats checks.
 6. **Spin.** 14 of 125 2019+ abstracts claim selectivity; in 3 the full text shows no test on any normal/non-cancer cell line (regex check, rough).
 
+### Claim chain: does "piperlongumine spares normal cells" survive without the retracted paper? (`claim_chain.py`)
+
+Sentences stating the selectivity claim were pulled from 203 open-access full texts, with the references each sentence cites, and chains were followed back to their roots (X cites Y cites Z). Interactive map: `results/claim_chain_piperlongumine.html`.
+
+- 53 papers state the claim.
+- **12 independent studies** (2013-2024, no shared author with the retracted paper) tested piperlongumine on normal cells themselves and report selectivity. So the claim does not rest on the retracted paper alone.
+- But **13 of 53** (25%) trace the claim only to the retracted paper or its lab's 2012 follow-up, **5** cite both, and **17** state it with no citation at all. Only 8 show their own evidence.
+- The retracted paper is still the single most-cited source for the sentence (16 claim citations, vs 4 for the next).
+
+Limits: open-access only; pattern-matched sentences; "tested normal cells" judged from full text, title or abstract; same lab = a shared author.
+
 ### Case A: paper-mill look-alikes (`case_papermill.py`)
 
 Paper mills produce templated papers ("miR-X suppresses Y cancer via targeting Z"). Retraction Watch tags 2,959 cancer/molecular/cell biology retractions as paper-mill.

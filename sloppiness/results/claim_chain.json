@@ -1,0 +1,2707 @@
+{
+ "summary": {
+  "claim_papers_with_fulltext": 53,
+  "nodes": 115,
+  "edges": 109,
+  "status_counts": {
+   "no traceable source": 27,
+   "rests only on retracted paper / its group": 13,
+   "mixed: retracted + independent": 5,
+   "has own evidence": 8
+  },
+  "untraced_reasons": {
+   "claim stated with no citation": 17,
+   "cited refs not resolvable or lead nowhere": 10
+  },
+  "independent_primary_sources": 13,
+  "raj_direct_citers_for_claim": 16,
+  "top_cited_sources_for_claim": [
+   {
+    "title": "Selective killing of cancer cells by a small molecule targeting the stress response to ROS",
+    "year": 2011,
+    "doi": "10.1038/nature10167",
+    "retracted": true,
+    "own_evidence": false,
+    "claim_citations": 16
+   },
+   {
+    "title": "Synthesis, cellular evaluation, and mechanism of action of piperlongumine analogs",
+    "year": 2012,
+    "doi": "10.1073/pnas.1212802109",
+    "retracted": false,
+    "own_evidence": true,
+    "claim_citations": 4
+   },
+   {
+    "title": "Piperlongumine selectively kills glioblastoma multiforme cells via reactive oxygen species accumulation dependent JNK and p38 activation",
+    "year": 2013,
+    "doi": "10.1016/j.bbrc.2013.06.042",
+    "retracted": false,
+    "own_evidence": true,
+    "claim_citations": 3
+   },
+   {
+    "title": "Piperlongumine selectively kills cancer cells and increases cisplatin antitumor activity in head and neck cancer",
+    "year": 2014,
+    "doi": "10.18632/oncotarget.2402",
+    "retracted": false,
+    "own_evidence": true,
+    "claim_citations": 3
+   },
+   {
+    "title": "Piperlongumine suppresses bladder cancer invasion via inhibiting epithelial mesenchymal transition and F-actin reorganization",
+    "year": 2017,
+    "doi": "10.1016/j.bbrc.2017.10.061",
+    "retracted": false,
+    "own_evidence": false,
+    "claim_citations": 2
+   },
+   {
+    "title": "Piperlongumine downregulates the expression of HER family in breast cancer cells",
+    "year": 2017,
+    "doi": "10.1016/j.bbrc.2017.03.166",
+    "retracted": false,
+    "own_evidence": false,
+    "claim_citations": 2
+   },
+   {
+    "title": "Heme Oxygenase-1 Determines the Differential Response of Breast Cancer and Normal Cells to Piperlongumine",
+    "year": 2015,
+    "doi": "10.14348/molcells.2015.2235",
+    "retracted": false,
+    "own_evidence": true,
+    "claim_citations": 2
+   },
+   {
+    "title": "Piperlongumine Induces Reactive Oxygen Species (ROS)-Dependent Downregulation of Specificity Protein Transcription Factors",
+    "year": 2017,
+    "doi": "10.1158/1940-6207.capr-17-0053",
+    "retracted": false,
+    "own_evidence": false,
+    "claim_citations": 2
+   },
+   {
+    "title": "Piperlongumine induces G2/M phase arrest and apoptosis in cholangiocarcinoma cells through the ROS-JNK-ERK signaling pathway",
+    "year": 2017,
+    "doi": "10.1007/s10495-017-1422-y",
+    "retracted": false,
+    "own_evidence": false,
+    "claim_citations": 2
+   },
+   {
+    "title": "Piperlongumine, a piper alkaloid targets Ras/PI3K/Akt/mTOR signaling axis to inhibit tumor cell growth and proliferation in DMH/DSS induced experimental colon cancer",
+    "year": 2018,
+    "doi": "10.1016/j.biopha.2018.10.182",
+    "retracted": false,
+    "own_evidence": false,
+    "claim_citations": 2
+   },
+   {
+    "title": "Piperlongumine induces gastric cancer cell apoptosis and G2/M cell cycle arrest both in vitro and in vivo",
+    "year": 2016,
+    "doi": "10.1007/s13277-016-4792-9",
+    "retracted": false,
+    "own_evidence": false,
+    "claim_citations": 2
+   },
+   {
+    "title": "Piperlongumine Suppresses Proliferation of Human Oral Squamous Cell Carcinoma through Cell Cycle Arrest, Apoptosis and Senescence",
+    "year": 2016,
+    "doi": "10.3390/ijms17040616",
+    "retracted": false,
+    "own_evidence": false,
+    "claim_citations": 2
+   }
+  ]
+ },
+ "nodes": [
+  {
+   "id": "https://openalex.org/W2068810580",
+   "title": "Piperlongumine induces autophagy by targeting p38 signaling",
+   "year": 2013,
+   "doi": "10.1038/cddis.2013.358",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC3824668",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "As PL is a natural compound found in vegetables with low toxicity to normal cells, its applications for clinical treatment of cancers are feasible and highly significant.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2068810580"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W2550556018",
+   "title": "Discovery of piperlongumine as a potential novel lead for the development of senolytic agents",
+   "year": 2016,
+   "doi": "10.18632/aging.101100",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC5191878",
+   "hedged_only": true,
+   "notes_retraction": false,
+   "example": "Piperlongumine kills senescent cells through an ROS-independent mechanism Initially, PL has been proposed to selectively induce cancer cell death by increasing reactive oxygen species (ROS) production, based on the observation that PL elevates cellular ROS levels in various cancer cells, but not in normal cells [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W2010023860",
+   "title": "Selective killing of cancer cells by a small molecule targeting the stress response to ROS",
+   "year": 2011,
+   "doi": "10.1038/nature10167",
+   "retracted": true,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W3196144753",
+   "title": "The promising potential of piperlongumine as an emerging therapeutics for cancer",
+   "year": 2021,
+   "doi": "10.37349/etat.2021.00049",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC9400693",
+   "hedged_only": true,
+   "notes_retraction": false,
+   "example": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase arrest, \u2193\u03b2-catenin, \u2193 ZEB1, \u2193N-cadherin, \u2193claudin-1, \u2193ZO-1, \u2193Slug [ ] Biliary cancer In vitro HuCCT-",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1485540316",
+    "https://openalex.org/W1567098990",
+    "https://openalex.org/W1585135972",
+    "https://openalex.org/W2010023860",
+    "https://openalex.org/W2027385366",
+    "https://openalex.org/W2039093333",
+    "https://openalex.org/W208096403",
+    "https://openalex.org/W2083143327",
+    "https://openalex.org/W2087936844",
+    "https://openalex.org/W2151899178",
+    "https://openalex.org/W2197659189",
+    "https://openalex.org/W2254773659",
+    "https://openalex.org/W2270002978",
+    "https://openalex.org/W2281321105",
+    "https://openalex.org/W2294327678",
+    "https://openalex.org/W2317590178",
+    "https://openalex.org/W2329880015",
+    "https://openalex.org/W2403949460",
+    "https://openalex.org/W2520575280",
+    "https://openalex.org/W2599145116",
+    "https://openalex.org/W2621300596",
+    "https://openalex.org/W2729009437",
+    "https://openalex.org/W2738122889",
+    "https://openalex.org/W2754933488",
+    "https://openalex.org/W2761919424",
+    "https://openalex.org/W2767406707",
+    "https://openalex.org/W2770996137",
+    "https://openalex.org/W2787640879",
+    "https://openalex.org/W2789706518",
+    "https://openalex.org/W2794165347",
+    "https://openalex.org/W2799545821",
+    "https://openalex.org/W2899867632",
+    "https://openalex.org/W2900861326",
+    "https://openalex.org/W2901099492",
+    "https://openalex.org/W2914721738",
+    "https://openalex.org/W2915507494",
+    "https://openalex.org/W2954476764",
+    "https://openalex.org/W2954909304",
+    "https://openalex.org/W2969836178",
+    "https://openalex.org/W2972507118",
+    "https://openalex.org/W2981050571",
+    "https://openalex.org/W2984665443",
+    "https://openalex.org/W2991689190",
+    "https://openalex.org/W3032081987",
+    "https://openalex.org/W3033888552",
+    "https://openalex.org/W3034517767",
+    "https://openalex.org/W3039079886",
+    "https://openalex.org/W3091057700",
+    "https://openalex.org/W3102906640"
+   ],
+   "status": "mixed: retracted + independent"
+  },
+  {
+   "id": "https://openalex.org/W208096403",
+   "title": "Piperlongumine selectively suppresses ABC-DLBCL through inhibition of NF-\u03baB p65 subunit nuclear import",
+   "year": 2015,
+   "doi": "10.1016/j.bbrc.2015.04.136",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2761919424",
+   "title": "Piperlongumine suppresses bladder cancer invasion via inhibiting epithelial mesenchymal transition and F-actin reorganization",
+   "year": 2017,
+   "doi": "10.1016/j.bbrc.2017.10.061",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2969836178",
+   "title": "Piperlongumine induces autophagy in biliary cancer cells via\ufffdreactive oxygen species-activated Erk signaling pathway",
+   "year": 2019,
+   "doi": "10.3892/ijmm.2019.4324",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2027385366",
+   "title": "Piperlongumine promotes autophagy via inhibition of Akt/mTOR signalling and mediates cancer cell death",
+   "year": 2014,
+   "doi": "10.1038/bjc.2013.810",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W3091057700",
+   "title": "The Natural Alkaloid Piperlongumine Inhibits Metastatic Activity and Epithelial-to-Mesenchymal Transition of Triple-Negative Mammary Carcinoma Cells",
+   "year": 2020,
+   "doi": "10.1080/01635581.2020.1825755",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2621300596",
+   "title": "(\u2212)-Kusunokinin and piperloguminine from Piper nigrum: An alternative option to treat breast cancer",
+   "year": 2017,
+   "doi": "10.1016/j.biopha.2017.05.130",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2599145116",
+   "title": "Piperlongumine downregulates the expression of HER family in breast cancer cells",
+   "year": 2017,
+   "doi": "10.1016/j.bbrc.2017.03.166",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2317590178",
+   "title": "Heme Oxygenase-1 Determines the Differential Response of Breast Cancer and Normal Cells to Piperlongumine",
+   "year": 2015,
+   "doi": "10.14348/molcells.2015.2235",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC4400307",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "It has been reported that piperlongumine can selectively kill various cancer cells and transformed cells overexpressing oncogenes (e.g., ERBB2 and/or HRAS ), but not normal cells ( ).",
+   "evidence_basis": "full text",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860",
+    "https://openalex.org/W2317590178"
+   ],
+   "status": "has own evidence"
+  },
+  {
+   "id": "https://openalex.org/W2914721738",
+   "title": "Piperlongumine-induced nuclear translocation of the FOXO3A transcription factor triggers BIM-mediated apoptosis in cancer cells",
+   "year": 2019,
+   "doi": "10.1016/j.bcp.2019.02.012",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2729009437",
+   "title": "Piperlongumine Induces Reactive Oxygen Species (ROS)-Dependent Downregulation of Specificity Protein Transcription Factors",
+   "year": 2017,
+   "doi": "10.1158/1940-6207.capr-17-0053",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC6357769",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Raj and coworkers identified piperlongumine in a high throughput screening assay and demonstrated the highly selective killing of cancer cell lines compared to normal untransformed cells.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2729009437"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W2991689190",
+   "title": "Increased Expression of FosB through Reactive Oxygen Species Accumulation Functions as Pro-Apoptotic Protein in Piperlongumine Treated MCF7 Breast Cancer Cells.",
+   "year": 2019,
+   "doi": "10.14348/molcells.2019.0088",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "evidence_basis": "abstract",
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2738122889",
+   "title": "Piperlongumine inhibits TGF-\u03b2-induced epithelial-to-mesenchymal transition by modulating the expression of E-cadherin, Snail1, and Twist1",
+   "year": 2017,
+   "doi": "10.1016/j.ejphar.2017.07.036",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2984665443",
+   "title": "Piperlongumine Induces Cell Cycle Arrest via Reactive Oxygen Species Accumulation and IKK\u03b2 Suppression in Human Breast Cancer Cells",
+   "year": 2019,
+   "doi": "10.3390/antiox8110553",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2754933488",
+   "title": "Piperlongumine induces G2/M phase arrest and apoptosis in cholangiocarcinoma cells through the ROS-JNK-ERK signaling pathway",
+   "year": 2017,
+   "doi": "10.1007/s10495-017-1422-y",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W3034517767",
+   "title": "Inhibition of ERKs/Akt-Mediated c-Fos Expression Is Required for Piperlongumine-Induced Cyclin D1 Downregulation and Tumor Suppression in Colorectal Cancer Cells",
+   "year": 2020,
+   "doi": "10.2147/ott.s251295",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2899867632",
+   "title": "Piperlongumine Induces Apoptosis in Colorectal Cancer HCT 116 Cells Independent of Bax, p21 and p53 Status",
+   "year": 2018,
+   "doi": "10.21873/anticanres.12978",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2900861326",
+   "title": "Piperlongumine, a piper alkaloid targets Ras/PI3K/Akt/mTOR signaling axis to inhibit tumor cell growth and proliferation in DMH/DSS induced experimental colon cancer",
+   "year": 2018,
+   "doi": "10.1016/j.biopha.2018.10.182",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2915507494",
+   "title": "Piperlongumine increases sensitivity of colorectal cancer cells to radiation: Involvement of ROS production via dual inhibition of glutathione and thioredoxin systems",
+   "year": 2019,
+   "doi": "10.1016/j.canlet.2019.02.034",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2254773659",
+   "title": "Piperlongumine exerts cytotoxic effects against cancer cells with mutant p53 proteins at least in part by restoring the biological functions of the tumor suppressor",
+   "year": 2016,
+   "doi": "10.3892/ijo.2016.3372",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2039093333",
+   "title": "Activation of ERK signaling and induction of colon cancer cell death by piperlongumine",
+   "year": 2013,
+   "doi": "10.1016/j.tiv.2013.04.006",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC3749270",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Clin Cancer Res 13 789 794 17289868 10.1158/1078-0432.CCR-06-2082 Greenwald P Milner JA Anderson DE McDonald SS 2002 Micronutrients in cancer chemoprevention Cancer Metastasis Rev 21 217 230 12549762 10.1023/a:1021202709003 Haigis KM Kendall KR Wang Y Cheung A Haigis MC Glickman JN Niwa-Kawakita M Sweet-Cordero A Sebolt-Leopold J Shannon KM Settleman J Giovannini M Jacks T 2008 Differential effect",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2039093333"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W3102906640",
+   "title": "Piperlongumine Alleviates Mouse Colitis and Colitis-Associated Colorectal Cancer",
+   "year": 2020,
+   "doi": "10.3389/fphar.2020.586885",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W1485540316",
+   "title": "JNK signaling pathway is involved in piperlongumine-mediated apoptosis in human colorectal cancer HCT116 cells",
+   "year": 2015,
+   "doi": "10.3892/ol.2015.3371",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W3032081987",
+   "title": "Piperlongumine induces ROS mediated cell death and synergizes paclitaxel in human intestinal cancer cells",
+   "year": 2020,
+   "doi": "10.1016/j.biopha.2020.110243",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2270002978",
+   "title": "Piperlongumine induces gastric cancer cell apoptosis and G2/M cell cycle arrest both in vitro and in vivo",
+   "year": 2016,
+   "doi": "10.1007/s13277-016-4792-9",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2294327678",
+   "title": "Piperlongumine as a direct TrxR1 inhibitor with suppressive activity against gastric cancer",
+   "year": 2016,
+   "doi": "10.1016/j.canlet.2016.02.058",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2329880015",
+   "title": "Piperlongumine inhibits gastric cancer cells via suppression of the JAK1,2/STAT3 signaling pathway",
+   "year": 2016,
+   "doi": "10.3892/mmr.2016.5091",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2087936844",
+   "title": "Piperlongumine treatment inactivates peroxiredoxin 4, exacerbates endoplasmic reticulum stress, and preferentially kills high-grade glioma cells",
+   "year": 2014,
+   "doi": "10.1093/neuonc/nou088",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "evidence_basis": "abstract",
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2954476764",
+   "title": "NFBTA: A Potent Cytotoxic Agent against Glioblastoma",
+   "year": 2019,
+   "doi": "10.3390/molecules24132411",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2789706518",
+   "title": "Piperlongumine and p53-reactivator APR-246 selectively induce cell death in HNSCC by targeting GSTP1",
+   "year": 2018,
+   "doi": "10.1038/s41388-017-0110-2",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC6014869",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "GSTP1 mediates the activity of PL and APR-246 in HNSCC cells PL treatment selectively increased ROS levels ( ) and induced cell death in cancer cells relative to normal cells ( and , ).",
+   "evidence_basis": "full text",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2789706518"
+   ],
+   "status": "has own evidence"
+  },
+  {
+   "id": "https://openalex.org/W2770996137",
+   "title": "Piperlongumine inhibits cancer stem cell properties and regulates multiple malignant phenotypes in oral cancer",
+   "year": 2017,
+   "doi": "10.3892/ol.2017.7486",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2336430353",
+   "title": "Piperlongumine Suppresses Proliferation of Human Oral Squamous Cell Carcinoma through Cell Cycle Arrest, Apoptosis and Senescence",
+   "year": 2016,
+   "doi": "10.3390/ijms17040616",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC4849064",
+   "hedged_only": true,
+   "notes_retraction": false,
+   "example": "PL has been reported to increase ROS selectively in cancer cells rather than in normal cells in multiple cancer cell types, including bladder, colon, breast, pancreatic, lung cancers and glioblastoma [ , ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860",
+    "https://openalex.org/W2151899178"
+   ],
+   "status": "mixed: retracted + independent"
+  },
+  {
+   "id": "https://openalex.org/W2981050571",
+   "title": "Piperlongumine, a Novel TrxR1 Inhibitor, Induces Apoptosis in Hepatocellular Carcinoma Cells by ROS-Mediated ER Stress",
+   "year": 2019,
+   "doi": "10.3389/fphar.2019.01180",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "evidence_basis": "abstract",
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2901099492",
+   "title": "The effect of piperlongumine on endothelial and lung adenocarcinoma cells with regulated expression of profilin-1",
+   "year": 2018,
+   "doi": "10.2147/ott.s183191",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W3039079886",
+   "title": "The Synergistic Effect of Piperlongumine and Sanguinarine on the Non-Small Lung Cancer",
+   "year": 2020,
+   "doi": "10.3390/molecules25133045",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2972507118",
+   "title": "Repression of Hexokinases II-Mediated Glycolysis Contributes to Piperlongumine-Induced Tumor Suppression in Non-Small Cell Lung Cancer Cells",
+   "year": 2019,
+   "doi": "10.7150/ijbs.31749",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2281321105",
+   "title": "Piperlongumine induces apoptosis and autophagy in human lung cancer cells through inhibition of PI3K/Akt/mTOR pathway",
+   "year": 2015,
+   "doi": "10.1177/0394632015598849",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W3033888552",
+   "title": "Synergistic effects of piperlongumine and gemcitabine against KRAS mutant lung cancer",
+   "year": 2020,
+   "doi": "10.1177/0300891620930789",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2403949460",
+   "title": "RETRACTED ARTICLE: Piperlongumine inhibits lung tumor growth via inhibition of nuclear factor kappa B signaling pathway",
+   "year": 2016,
+   "doi": "10.1038/srep26357",
+   "retracted": true,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2767406707",
+   "title": "Piperlongumine decreases cell proliferation and the expression of cell cycle-associated proteins by inhibiting Akt pathway in human lung cancer cells",
+   "year": 2017,
+   "doi": "10.1016/j.fct.2017.10.058",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2520575280",
+   "title": "Piperlongumine induces apoptosis and reduces bortezomib resistance by inhibiting STAT3 in multiple myeloma cells",
+   "year": 2016,
+   "doi": "10.18632/oncotarget.11988",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W1585135972",
+   "title": "Piperlongumine inhibits NF\u2010\u03baB activity and attenuates aggressive growth characteristics of prostate cancer cells",
+   "year": 2013,
+   "doi": "10.1002/pros.22739",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2799545821",
+   "title": "Piperlongumine derivative, CG-06, inhibits STAT3 activity by direct binding to STAT3 and regulating the reactive oxygen species in DU145 prostate carcinoma cells",
+   "year": 2018,
+   "doi": "10.1016/j.bmcl.2018.05.025",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2787640879",
+   "title": "Piperlongumine rapidly induces the death of human pancreatic cancer cells mainly through the induction of ferroptosis",
+   "year": 2018,
+   "doi": "10.3892/ijo.2018.4259",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2083143327",
+   "title": "Piperlongumine induces pancreatic cancer cell death by enhancing reactive oxygen species and DNA damage",
+   "year": 2014,
+   "doi": "10.1016/j.toxrep.2014.05.011",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2197659189",
+   "title": "Piperlongumine Suppresses Growth and Sensitizes Pancreatic Tumors to Gemcitabine in a Xenograft Mouse Model by Modulating the NF-kappa B Pathway",
+   "year": 2016,
+   "doi": "10.1158/1940-6207.capr-15-0306",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2954909304",
+   "title": "JNK inhibition blocks piperlongumine-induced cell death and transcriptional activation of heme oxygenase-1 in pancreatic cancer cells",
+   "year": 2019,
+   "doi": "10.1007/s10495-019-01553-9",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W1567098990",
+   "title": "Piperlongumine and its analogs down-regulate expression of c-Met in renal cell carcinoma",
+   "year": 2015,
+   "doi": "10.1080/15384047.2015.1026511",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2794165347",
+   "title": "Piperlongumine Induces Apoptosis in Human Melanoma Cells Via Reactive Oxygen Species Mediated Mitochondria Disruption",
+   "year": 2018,
+   "doi": "10.1080/01635581.2018.1445769",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W1964729225",
+   "title": "Piperlongumine inhibits proliferation and survival of Burkitt lymphoma in vitro",
+   "year": 2012,
+   "doi": "10.1016/j.leukres.2012.11.009",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC3551475",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "The interest in PL as a potential cancer drug experienced a quantum leap very recently when a high-profile study demonstrated that the compound selectively killed 13 different human solid tumor cells (including melanoma and bladder, breast and lung cancer) but left their normal counterparts essentially unscathed [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W4212930582",
+   "title": "Piperlongumine as a Neuro-Protectant in Chemotherapy Induced Cognitive Impairment",
+   "year": 2022,
+   "doi": "10.3390/ijms23042008",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC8880369",
+   "hedged_only": true,
+   "notes_retraction": false,
+   "example": "PL may be used to selectively target cancer cells while minimally affecting normal cells [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1994900858"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "cited refs not resolvable or lead nowhere"
+  },
+  {
+   "id": "https://openalex.org/W1994900858",
+   "title": "Targeting Aberrant Glutathione Metabolism to Eradicate Human Acute Myelogenous Leukemia Cells",
+   "year": 2013,
+   "doi": "10.1074/jbc.m113.511170",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2020572999",
+   "title": "Piperlongumine Induces Apoptosis and Synergizes with Cisplatin or Paclitaxel in Human Ovarian Cancer Cells",
+   "year": 2014,
+   "doi": "10.1155/2014/906804",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC4034765",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "PL Selectively Inhibited the Growth of Ovarian Cancer Cells To determine the effect of PL on ovarian cancer cells, three ovarian cancer cell lines A2780, OVCAR3, and SKOV3 and human embryonic kidney cell line HEK293T were treated with either the vehicle control (DMSO) or increasing concentrations of PL range from 1 \u03bc M to 100 \u03bc M for 72 hr.",
+   "evidence_basis": "full text",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2020572999"
+   ],
+   "status": "has own evidence"
+  },
+  {
+   "id": "https://openalex.org/W1492827292",
+   "title": "Piperlongumine selectively kills cancer cells and increases cisplatin antitumor activity in head and neck cancer",
+   "year": 2014,
+   "doi": "10.18632/oncotarget.2402",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC4253430",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "PL elevates ROS cellular levels and selectively induces apoptotic death in cancer cells, with no apparent toxicity in normal cells [ , ].",
+   "evidence_basis": "title",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1492827292",
+    "https://openalex.org/W1968351045",
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "has own evidence"
+  },
+  {
+   "id": "https://openalex.org/W1968351045",
+   "title": "Synthesis, cellular evaluation, and mechanism of action of piperlongumine analogs",
+   "year": 2012,
+   "doi": "10.1073/pnas.1212802109",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "evidence_basis": "abstract (same group as retracted paper)",
+   "same_group_as_retracted": true
+  },
+  {
+   "id": "https://openalex.org/W2396486531",
+   "title": "Hypoxia potentiates the cytotoxic effect of piperlongumine in pheochromocytoma models",
+   "year": 2016,
+   "doi": "10.18632/oncotarget.9643",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC5130026",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "In addition, PL-induced cytotoxity is selective and the compound kills predominantly cancer cells without affecting normal cells, making PL a good candidate for cancer treatment [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W2262043579",
+   "title": "Piperlongumine and immune cytokine TRAIL synergize to promote tumor death",
+   "year": 2015,
+   "doi": "10.1038/srep09987",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC4649998",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Similar to PL, TRAIL has been found to kill cancer cells while sparing normal cells   .",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1970856815",
+    "https://openalex.org/W2021503270",
+    "https://openalex.org/W2062496875"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "cited refs not resolvable or lead nowhere"
+  },
+  {
+   "id": "https://openalex.org/W1970856815",
+   "title": "TRAIL and apoptosis induction by TNF-family death receptors",
+   "year": 2003,
+   "doi": "10.1038/sj.onc.1207232",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2062496875",
+   "title": "The promise of cancer therapeutics targeting the TNF-related apoptosis-inducing ligand and TRAIL receptor pathway",
+   "year": 2008,
+   "doi": "10.1038/onc.2008.298",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2021503270",
+   "title": "TRAIL-coated leukocytes that kill cancer cells in the circulation",
+   "year": 2014,
+   "doi": "10.1073/pnas.1316312111",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2041415950",
+   "title": "Redox-directed cancer therapeutics: Taurolidine and Piperlongumine as broadly effective antineoplastic agents (Review)",
+   "year": 2014,
+   "doi": "10.3892/ijo.2014.2566",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC4151817",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Figure 4 Piperlongumine treatment induces cell death in cancer cells but not in normal cells.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2041415950"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W1991732650",
+   "title": "Piperlongumine inhibits LMP1/MYC-dependent mouse B-lymphoma cells",
+   "year": 2013,
+   "doi": "10.1016/j.bbrc.2013.06.012",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC3749779",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "PL selectively induces apoptosis in mouse B lymphoma cells To compare mouse B lymphoma with normal splenic B cells, we repeated the study depicted in after inclusion of B220 + splenocytes from inbred B6 mice, using trypan blue exclusion to distinguish viable and dead cells. shows that treatment with PL caused significant death in all lymphomas but not normal B cells.",
+   "evidence_basis": "full text",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1991732650"
+   ],
+   "status": "has own evidence"
+  },
+  {
+   "id": "https://openalex.org/W2804435306",
+   "title": "Piperlongumine Improves Lipopolysaccharide-Induced Amyloidogenesis by Suppressing NF-KappaB Pathway",
+   "year": 2018,
+   "doi": "10.1007/s12017-018-8495-9",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC6097046",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Even at high doses, PL did not affect normal cells and was nontoxic to animals; it seemed only to kill both solid and hematologic cancer cells and not normal counterparts (Han et al.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2804435306"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W4224097569",
+   "title": "Piperlongumine Inhibits Thioredoxin Reductase 1 by Targeting Selenocysteine Residues and Sensitizes Cancer Cells to Erastin",
+   "year": 2022,
+   "doi": "10.3390/antiox11040710",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC9030593",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Piperlongumine was first identified as selectively toxic to cancer cells rather than non-transformed cells by targeting glutathione S-transferase (GST) both in vitro and in vivo, and further demonstrated the depletion of cellular GSH [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1968351045"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W2140117603",
+   "title": "Impact of DNA repair pathways on the cytotoxicity of piperlongumine in chicken DT40 cell-lines.",
+   "year": 2014,
+   "doi": "10.18632/genesandcancer.26",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC4162141",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "DISCUSSION Recently, it was demonstrated that piperlongumine increased the level of reactive oxygen species (ROS) and apoptotic cell death selectively in various types of cancer cells with minimal cytotoxicity to non-transformed cells [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W2776551032",
+   "title": "Piperlongumine potentiates the effects of gemcitabine in in vitro and in vivo human pancreatic cancer models",
+   "year": 2017,
+   "doi": "10.18632/oncotarget.23623",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC5828188",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Given the selective toxicity of PL for cancer cells, it is possible that PL + GEM will not introduce additional toxicity to normal tissues, and this should be investigated.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2776551032"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W2955744180",
+   "title": "Piperlongumine Induces Apoptosis and Synergizes with Doxorubicin by Inhibiting the JAK2-STAT3 Pathway in Triple-Negative Breast Cancer",
+   "year": 2019,
+   "doi": "10.3390/molecules24122338",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC6631638",
+   "hedged_only": true,
+   "notes_retraction": false,
+   "example": "Recent research has reported that PL selectively kills cancer cells but not normal cells [ ], which makes it a promising anticancer agent.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W2052121695",
+   "title": "Piperlongumine Inhibits Migration of Glioblastoma Cells via Activation of ROS-Dependent p38 and JNK Signaling Pathways",
+   "year": 2014,
+   "doi": "10.1155/2014/653732",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC4055624",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Recently, PL is identified as a highly selective cytotoxic compound for cancer cells but not normal cells [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W1874427597",
+   "title": "Piperlongumine selectively kills hepatocellular carcinoma cells and preferentially inhibits their invasion via ROS-ER-MAPKs-CHOP",
+   "year": 2015,
+   "doi": "10.18632/oncotarget.3444",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC4467445",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "PL selectively kills cancer cells but leave normal cell intact as PL induces ROS accumulation only in cancer cells [ , , ].",
+   "evidence_basis": "title",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1860682280",
+    "https://openalex.org/W1874427597",
+    "https://openalex.org/W2004484945",
+    "https://openalex.org/W2010023860",
+    "https://openalex.org/W2151899178"
+   ],
+   "status": "has own evidence"
+  },
+  {
+   "id": "https://openalex.org/W1860682280",
+   "title": "Strategy to enhance the therapeutic effect of doxorubicin in human hepatocellular carcinoma by selenocystine, a synergistic agent that regulates the ROS-mediated signaling",
+   "year": 2014,
+   "doi": "10.18632/oncotarget.1854",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2151899178",
+   "title": "Piperlongumine selectively kills glioblastoma multiforme cells via reactive oxygen species accumulation dependent JNK and p38 activation",
+   "year": 2013,
+   "doi": "10.1016/j.bbrc.2013.06.042",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": true,
+   "abstract_claims_selectivity": true,
+   "evidence_basis": "title",
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2004484945",
+   "title": "Therapeutic Effect of Folate-Targeted and PEGylated Phytosomes Loaded with a Mitomycin C\u2013Soybean Phosphatidyhlcholine Complex",
+   "year": 2014,
+   "doi": "10.1021/mp5001873",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2768592529",
+   "title": "Piperlongumine induces apoptosis and autophagy in leukemic cells through targeting the PI3K/Akt/mTOR and p38 signaling pathways",
+   "year": 2017,
+   "doi": "10.3892/ol.2017.7498",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC5774427",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Previous studies have shown that piperlongumine has a specific cytotoxic effect on a variety of tumor cells, but exhibits low toxicity towards normal cells ( , ).",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860",
+    "https://openalex.org/W2599145116"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "cited refs not resolvable or lead nowhere"
+  },
+  {
+   "id": "https://openalex.org/W2511271345",
+   "title": "Synthesis and Antileukemic Activities of Piperlongumine and HDAC Inhibitor Hybrids against Acute Myeloid Leukemia Cells",
+   "year": 2016,
+   "doi": "10.1021/acs.jmedchem.6b00772",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": true,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC6878111",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Piperlongumine (PL, ) is a natural product reported to selectively kill cancer cells over nonmalignant cells in vitro and in vivo .",
+   "evidence_basis": "full text",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2089051201",
+    "https://openalex.org/W2511271345"
+   ],
+   "status": "has own evidence"
+  },
+  {
+   "id": "https://openalex.org/W2089051201",
+   "title": "Rational Combinations of Targeted Agents in AML",
+   "year": 2015,
+   "doi": "10.3390/jcm4040634",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W4387577738",
+   "title": "Piperlongumine induces apoptosis via the MAPK pathway and ERK\u2011mediated autophagy in human melanoma cells",
+   "year": 2023,
+   "doi": "10.3892/ijmm.2023.5318",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC10599349",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "PL is known to have specific cytotoxicity for tumor cells and little toxicity in normal cells ( ).",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W3152586787"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "cited refs not resolvable or lead nowhere"
+  },
+  {
+   "id": "https://openalex.org/W3152586787",
+   "title": "Overview of piperlongumine analogues and their therapeutic potential",
+   "year": 2021,
+   "doi": "10.1016/j.ejmech.2021.113471",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2194454497",
+   "title": "Piperlongumine Blocks JAK2-STAT3 to Inhibit Collagen-Induced Platelet Reactivity Independent of Reactive Oxygen Species\u2020",
+   "year": 2015,
+   "doi": "10.1371/journal.pone.0143964",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC4672935",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Raj L, et al [ ] reported that PL selectively induces the death of cancer or transformed cells, while preserving the viability of normal cells in vitro and in vivo .",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1968351045",
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W3106627213",
+   "title": "The potential role of the 5,6-dihydropyridin-2(1 H)-one unit of piperlongumine on the anticancer activity",
+   "year": 2020,
+   "doi": "10.1039/d0ra08778e",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC9059148",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Moreover, some previous studies have shown that PL selectively kill cancer cells without damaging certain normal cells, such as astrocyte, breast epithelial (76N), keratinocytes (HKC) cells and so on.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W3106627213"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W4312994838",
+   "title": "Natural product piperlongumine inhibits proliferation of oral squamous carcinoma cells by inducing ferroptosis and inhibiting intracellular antioxidant capacity",
+   "year": 2023,
+   "doi": "10.21037/tcr-22-1494",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC10643964",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "As a natural pepper extract, PL has little toxicity to human normal cells, but can selectively induce the death of a variety of cancer cells, making it a good candidate for cancer treatment.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W4312994838"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W4386369377",
+   "title": "Piperlongumine Induces Apoptosis and Cytoprotective Autophagy via the MAPK Signaling Pathway in Human Oral Cancer Cells",
+   "year": 2023,
+   "doi": "10.3390/biomedicines11092442",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC10525218",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "A previous study reported that PL increases the cellular level of reactive oxygen species (ROS) and selectively induces apoptosis in cancer cells with no apparent toxicity in normal cells [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1492827292",
+    "https://openalex.org/W1968351045",
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "mixed: retracted + independent"
+  },
+  {
+   "id": "https://openalex.org/W7118093741",
+   "title": "A chromosome-level genome assembly and multi-omics analyses provide insights into the biosynthesis of piperlongumine in Piper sarmentosum",
+   "year": 2026,
+   "doi": "10.1038/s42003-025-09448-z",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC12877099",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Studies have shown that PL selectively induces apoptosis in tumor cells while maintaining the activity of normal cells, which gives it a unique advantage in cancer treatment.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W7118093741"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W2921867643",
+   "title": "Piperlongumine-Eluting Gastrointestinal Stent Using Reactive Oxygen Species-Sensitive Nanofiber Mats for Inhibition of Cholangiocarcinoma Cells",
+   "year": 2019,
+   "doi": "10.1186/s11671-019-2887-0",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC6379506",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Piperlongumine (PL), a natural chemical originated from Piper longum , has promising anticancer activities with low cytotoxicity against normal cells [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W3196023665",
+   "title": "Piperlongumine, a Potent Anticancer Phytotherapeutic, Induces Cell Cycle Arrest and Apoptosis In Vitro and In Vivo through the ROS/Akt Pathway in Human Thyroid Cancer Cells",
+   "year": 2021,
+   "doi": "10.3390/cancers13174266",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC8428232",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] cancers, without affecting normal cells.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1492827292",
+    "https://openalex.org/W1536274572",
+    "https://openalex.org/W1567098990",
+    "https://openalex.org/W1860682280",
+    "https://openalex.org/W1874427597",
+    "https://openalex.org/W1968351045",
+    "https://openalex.org/W2004484945",
+    "https://openalex.org/W2010023860",
+    "https://openalex.org/W2011454186",
+    "https://openalex.org/W2043930391",
+    "https://openalex.org/W2151899178",
+    "https://openalex.org/W2270002978",
+    "https://openalex.org/W2317590178",
+    "https://openalex.org/W2403949460",
+    "https://openalex.org/W2754933488",
+    "https://openalex.org/W2761919424",
+    "https://openalex.org/W2794165347",
+    "https://openalex.org/W2805356666",
+    "https://openalex.org/W2900861326",
+    "https://openalex.org/W2954909304"
+   ],
+   "status": "mixed: retracted + independent"
+  },
+  {
+   "id": "https://openalex.org/W2805356666",
+   "title": "Application of Mixture Design Response Surface Methodology for Combination Chemotherapy in PC-3 Human Prostate Cancer Cells",
+   "year": 2018,
+   "doi": "10.1124/mol.117.111450",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2043930391",
+   "title": "Overview of the therapeutic potential of piplartine (piperlongumine)",
+   "year": 2012,
+   "doi": "10.1016/j.ejps.2012.12.003",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2011454186",
+   "title": "Piperlongumine induces apoptotic and autophagic death of the primary myeloid leukemia cells from patients via activation of ROS-p38/JNK pathways",
+   "year": 2015,
+   "doi": "10.1038/aps.2014.141",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W1536274572",
+   "title": "Increased Oxidative Stress as a Selective Anticancer Therapy",
+   "year": 2015,
+   "doi": "10.1155/2015/294303",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W7128733050",
+   "title": "Piperlongumine suppresses YAP-ET-1-CXCL2 signaling to modulates aggressiveness of triple-negative breast cancer cells",
+   "year": 2026,
+   "doi": "10.1016/j.tranon.2026.102700",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC12917380",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Previous studies showed that PL exhibited specific cytotoxicity against tumor cells, while showing limited cytotoxicity against healthy cells.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1492827292",
+    "https://openalex.org/W1968351045",
+    "https://openalex.org/W2010023860",
+    "https://openalex.org/W4390987731"
+   ],
+   "status": "mixed: retracted + independent"
+  },
+  {
+   "id": "https://openalex.org/W4390987731",
+   "title": "Piperlongumine inhibits esophageal squamous cell carcinoma in vitro and in vivo by triggering NRF2/ROS/TXNIP/NLRP3-dependent pyroptosis",
+   "year": 2024,
+   "doi": "10.1016/j.cbi.2024.110875",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W7226040678",
+   "title": "Piperlongumine Targets Triple-Negative Breast Cancer by Inducing Paraptosis Through Elevated ER Stress, Autophagic Flux Impairment and ALIX Downregulation",
+   "year": 2026,
+   "doi": "10.3390/ijms272210197",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC13804920",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "In contrast, PL did not induce vacuolation and was less cytotoxic towards non-tumorigenic human mammary epithelial cells, MCF-10A, with an IC 50 of 29.08 \u00b1 1.73 \u00b5M at 48 h, which was 3- to 7- fold higher than the IC 50 values of TNBC cell lines, corresponding to selectivity indices ( ).",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W7226040678"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W4392850422",
+   "title": "Computational identification of natural senotherapeutic compounds that mimic dasatinib based on gene expression data",
+   "year": 2024,
+   "doi": "10.1038/s41598-024-55870-4",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC10943199",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Furthermore, piperlongumine has selective toxicity toward cancer cells and senescent cells, but does not induce significant toxicity in non-senescent, non-cancerous cells , , including peripheral blood T cells .",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1968351045",
+    "https://openalex.org/W2010023860",
+    "https://openalex.org/W3035406560"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "cited refs not resolvable or lead nowhere"
+  },
+  {
+   "id": "https://openalex.org/W3035406560",
+   "title": "Piperlongumine Acts as an Immunosuppressant by Exerting Prooxidative Effects in Human T Cells Resulting in Diminished TH17 but Enhanced Treg Differentiation",
+   "year": 2020,
+   "doi": "10.3389/fimmu.2020.01172",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W3046329913",
+   "title": "Synthetic lethality by targeting the RUVBL1/2-TTT complex in mTORC1-hyperactive cancer cells",
+   "year": 2020,
+   "doi": "10.1126/sciadv.aay9131",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC7399646",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Assessment with a broader panel of various human normal and cancer cells showed that the cytotoxic effect of PL was selective against cancer cells with high levels of mTORC1 activity ( ).",
+   "same_group_as_retracted": true,
+   "roots": [
+    "https://openalex.org/W3046329913"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W2110579764",
+   "title": "Synthetic Lethal Approaches Exploiting DNA Damage in Aggressive Myeloma",
+   "year": 2015,
+   "doi": "10.1158/2159-8290.cd-14-0943",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC4560623",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Specifically, a recent cell-based small molecule screening identified Piperlongumine (PL) as a compound that increases ROS levels and thereby selectively inducing apoptosis in cancer cells, while sparing normal cells ( ).",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W4386423198",
+   "title": "The Antitumor Activity of Piplartine: A Review",
+   "year": 2023,
+   "doi": "10.3390/ph16091246",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC10535094",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "In summary, the study suggests the potential of PL to selectively induce cell death in cancer cells, while not having a significant effect on normal cells.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2967282709"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "cited refs not resolvable or lead nowhere"
+  },
+  {
+   "id": "https://openalex.org/W2967282709",
+   "title": "The synergistic effects of oxaliplatin and piperlongumine on colorectal cancer are mediated by oxidative stress",
+   "year": 2019,
+   "doi": "10.1038/s41419-019-1824-6",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2955656805",
+   "title": "Selective Anticancer Therapy Using Pro-Oxidant Drug-Loaded Chitosan\u2013Fucoidan Nanoparticles",
+   "year": 2019,
+   "doi": "10.3390/ijms20133220",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC6651851",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Because cancer cells are more sensitive than normal cells to the oxidative stress, the increased ROS by PL can selectively kill cancer cells [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1536274572"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "cited refs not resolvable or lead nowhere"
+  },
+  {
+   "id": "https://openalex.org/W1849782565",
+   "title": "Identification of alsterpaullone as a novel small molecule inhibitor to target group 3 medulloblastoma",
+   "year": 2015,
+   "doi": "10.18632/oncotarget.4304",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC4673298",
+   "hedged_only": true,
+   "notes_retraction": false,
+   "example": "When normal human brain cells (hf5281) were incubated with PL, ALP and RTL there was little reduction in cell proliferation, even at the highest concentration tested of 10 \u03bcM, thus indicating that these compounds may have selective killing properties to medulloblastoma tumor cells.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1849782565"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W2998192482",
+   "title": "Two Natural Alkaloids Synergistically Induce Apoptosis in Breast Cancer Cells by Inhibiting STAT3 Activation",
+   "year": 2020,
+   "doi": "10.3390/molecules25010216",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC6982934",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "CI analysis indicated that combination at medium and higher doses did not have an ideal synergistic killing effect, while synergistic effect at lower doses (PP 50 \u03bcM plus PL 5 \u03bcM, PP 100 \u03bcM plus PL 5 \u03bcM) were observed in both breast cancer cells but not in normal cells, indicating a selective synergistic effect.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2998192482"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W4316022265",
+   "title": "A Selective SARS-CoV-2 Host-Directed Antiviral Targeting Stress Response to Reactive Oxygen Species",
+   "year": 2023,
+   "doi": "10.1021/acscentsci.2c01243",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC9881195",
+   "hedged_only": true,
+   "notes_retraction": false,
+   "example": "PL Antiviral Activity Is a Result of Selective ROS Induction in Infected Cells Given that PL selectively kills cancer cells but not normal cells by inducing ROS, we investigated if PL could also selectively induce ROS in SARS-CoV-2 infected cells.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W3116753485",
+   "title": "Micelle-in-Liposomes for Sustained Delivery of Anticancer Agents That Promote Potent TRAIL-Induced Cancer Cell Apoptosis",
+   "year": 2020,
+   "doi": "10.3390/molecules26010157",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC7795772",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "PL was identified in a high throughput screening as a drug candidate that induces apoptosis selectively in cancer cells but has little apoptotic effect on normal cells [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W7128585873",
+   "title": "From Ancient Spice to Advanced Science: Therapeutic, Nutraceutical and Nanotechnological Insights into the Fruits of Piper Longum Linn for Modern Drug Development",
+   "year": 2026,
+   "doi": "10.2147/dddt.s556602",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC12912085",
+   "hedged_only": true,
+   "notes_retraction": false,
+   "example": "Piperlongumine, a key amide alkaloid isolated from P. longum , has shown remarkable anticancer potential by selectively inducing reactive oxygen species (ROS) accumulation in cancer cells, leading to mitochondrial dysfunction and apoptosis without harming normal cells.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W7128585873"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W4393007785",
+   "title": "Efficient Combination Chemo-Sonodynamic Cancer Therapy Using Mitochondria-Targeting Sonosensitizer-Loaded Polysorbate-Based Micelles",
+   "year": 2024,
+   "doi": "10.3390/ijms25063474",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC10971048",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "This finding is consistent with our earlier observation that PL treatment selectively enhances ROS levels in cancer cells as opposed to normal cells [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2514234950"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "cited refs not resolvable or lead nowhere"
+  },
+  {
+   "id": "https://openalex.org/W2514234950",
+   "title": "Mitochondria-targeted dodecyltriphenylphosphonium (C12TPP) combats high-fat-diet-induced obesity in mice",
+   "year": 2016,
+   "doi": "10.1038/ijo.2016.146",
+   "retracted": false,
+   "has_fulltext": false,
+   "makes_claim": false,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "same_group_as_retracted": false
+  },
+  {
+   "id": "https://openalex.org/W2121049160",
+   "title": "A Novel Flow Cytometric HTS Assay Reveals Functional Modulators of ATP Binding Cassette Transporter ABCB6",
+   "year": 2012,
+   "doi": "10.1371/journal.pone.0040005",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": true,
+   "pmc": "PMC3393737",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Piperlongumine has anti-cancer properties and selectively targets and kills cancer cells but leaving normal cells unharmed .",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860"
+   ],
+   "status": "rests only on retracted paper / its group"
+  },
+  {
+   "id": "https://openalex.org/W7221684999",
+   "title": "Biogenic Carbon Quantum Dots: A Green Glucuronic-Acid-Functionalized Nanosystem for pH-Responsive Dual-Drug Delivery in Glioblastoma",
+   "year": 2026,
+   "doi": "10.3390/nano16201295",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC13707512",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "PL is a natural alkaloid that selectively elevates reactive oxygen species (ROS) levels in cancer cells, thereby triggering mitochondrial apoptosis and inhibiting cell migration without harming normal cells [ , ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2010023860",
+    "https://openalex.org/W2729009437"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "cited refs not resolvable or lead nowhere"
+  },
+  {
+   "id": "https://openalex.org/W4210417855",
+   "title": "Cysteine cathepsin C: a novel potential biomarker for the diagnosis and prognosis of glioma",
+   "year": 2022,
+   "doi": "10.1186/s12935-021-02417-6",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC8812029",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Furthermore, although PL is cytotoxic against a variety of cancer cells, it shows little toxicity to normal human cells, indicating that it can be a good antitumor agent [ ].",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1994900858"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "cited refs not resolvable or lead nowhere"
+  },
+  {
+   "id": "https://openalex.org/W4392939342",
+   "title": "Piplartine eliminates CD34 + AML stem/progenitor cells by inducing oxidative stress and suppressing NF-\u03baB signalling",
+   "year": 2024,
+   "doi": "10.1038/s41420-024-01909-4",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": true,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC10951277",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Results PL has potent cytotoxic effects on leukaemia cells, sparing healthy haematopoietic progenitor activity Our initial focus was to explore the cytotoxic effects of PL on different types of cancer and noncancerous cells.",
+   "evidence_basis": "full text",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W4392939342"
+   ],
+   "status": "has own evidence"
+  },
+  {
+   "id": "https://openalex.org/W2039849072",
+   "title": "Optimization and comprehensive characterization of a faithful tissue culture model of the benign and malignant human prostate",
+   "year": 2013,
+   "doi": "10.1038/labinvest.2013.141",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC3946793",
+   "hedged_only": false,
+   "notes_retraction": true,
+   "example": "The consensus report from the Bar Harbor meeting of the Mouse Models of Human Cancer Consortium Prostate Pathology Committee Cancer Res 2004 64 6 2270 2305 15026373 10.1158/0008-5472.can-03-0946 5 Peehl DM Primary cell cultures as models of prostate cancer development Endocr Relat Cancer 2005 12 1 19 47 15788637 10.1677/erc.1.00795 6 Parrish AR Gandolfi AJ Brendel K Precision-cut tissue slices: ap",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2039849072"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W1909460965",
+   "title": "Small-molecule targeting of signal transducer and activator of transcription (STAT) 3 to treat non-small cell lung cancer",
+   "year": 2015,
+   "doi": "10.1016/j.lungcan.2015.09.014",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC4619129",
+   "hedged_only": true,
+   "notes_retraction": false,
+   "example": "Please note that during the production process errors may be discovered which could affect the content, and all legal disclaimers that apply to the journal pertain. 1 American Cancer Society Global Cancer Facts & Figures 2 Atlanta American Cancer Society 2011 2 Howlader N Noone AM Krapcho M Garshell J Miller D Altekruse SF SEER Cancer Statistics Review, 1975\u20132011 National Cancer Institute Bethesda",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W1909460965"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  },
+  {
+   "id": "https://openalex.org/W2072722614",
+   "title": "Quantitative microtiter fibronectin fibrillogenesis assay: use in high throughput screening for identification of inhibitor compounds",
+   "year": 2012,
+   "doi": "10.1016/j.matbio.2012.07.003",
+   "retracted": false,
+   "has_fulltext": true,
+   "makes_claim": true,
+   "own_evidence": false,
+   "abstract_claims_selectivity": false,
+   "pmc": "PMC3508085",
+   "hedged_only": false,
+   "notes_retraction": false,
+   "example": "Piperlongumine was found to act by increasing the already high levels of reactive oxygen species in cancer but not normal cells, promoting apoptosis specifically in cells with high levels of glutathione S transferase.",
+   "same_group_as_retracted": false,
+   "roots": [
+    "https://openalex.org/W2072722614"
+   ],
+   "status": "no traceable source",
+   "why_untraced": "claim stated with no citation"
+  }
+ ],
+ "edges": [
+  {
+   "from": "https://openalex.org/W2550556018",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "Piperlongumine kills senescent cells through an ROS-independent mechanism Initially, PL has been proposed to selectively induce cancer cell death by increasing reactive oxygen species (ROS) production, based on the observation that PL elevates cellular ROS levels in various cancer cells, but not in "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W208096403",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2761919424",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2969836178",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2027385366",
+   "n": 3,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W3091057700",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2621300596",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2599145116",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2317590178",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2914721738",
+   "n": 4,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2729009437",
+   "n": 4,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2991689190",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2738122889",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2984665443",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2754933488",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W3034517767",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2899867632",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2900861326",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2915507494",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2254773659",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2039093333",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W3102906640",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W1485540316",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W3032081987",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2270002978",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2294327678",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2329880015",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2087936844",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2954476764",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2789706518",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2770996137",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2336430353",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2981050571",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2901099492",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W3039079886",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2972507118",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2281321105",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W3033888552",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2403949460",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2767406707",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2520575280",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W1585135972",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2799545821",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2787640879",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2083143327",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2197659189",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2954909304",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W1567098990",
+   "n": 2,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W3196144753",
+   "to": "https://openalex.org/W2794165347",
+   "n": 1,
+   "sentence": "Mechanism of action of PL against different cancers Cancer In vitro/In vivo Model Outcome/Mechanism References ABC-DLBCL In vitro OCI-Ly10, U2932, DB \u2191p21, \u2193NF-\u03baB \u2191Apoptosis, \u2193Bcl-2, \u2193survivin, \u2191Bax [ ] Bladder cancer In vitro In vivo T24, BIU-87, EJ T24 xenograft G2/M phase arrest, \u2193GSH G2/M phase "
+  },
+  {
+   "from": "https://openalex.org/W1964729225",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "The interest in PL as a potential cancer drug experienced a quantum leap very recently when a high-profile study demonstrated that the compound selectively killed 13 different human solid tumor cells (including melanoma and bladder, breast and lung cancer) but left their normal counterparts essentia"
+  },
+  {
+   "from": "https://openalex.org/W2317590178",
+   "to": "https://openalex.org/W2010023860",
+   "n": 2,
+   "sentence": "It has been reported that piperlongumine can selectively kill various cancer cells and transformed cells overexpressing oncogenes (e.g., ERBB2 and/or HRAS ), but not normal cells ( )."
+  },
+  {
+   "from": "https://openalex.org/W4212930582",
+   "to": "https://openalex.org/W1994900858",
+   "n": 1,
+   "sentence": "PL may be used to selectively target cancer cells while minimally affecting normal cells [ ]."
+  },
+  {
+   "from": "https://openalex.org/W1492827292",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "PL elevates ROS cellular levels and selectively induces apoptotic death in cancer cells, with no apparent toxicity in normal cells [ , ]."
+  },
+  {
+   "from": "https://openalex.org/W1492827292",
+   "to": "https://openalex.org/W1968351045",
+   "n": 1,
+   "sentence": "PL elevates ROS cellular levels and selectively induces apoptotic death in cancer cells, with no apparent toxicity in normal cells [ , ]."
+  },
+  {
+   "from": "https://openalex.org/W2396486531",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "In addition, PL-induced cytotoxity is selective and the compound kills predominantly cancer cells without affecting normal cells, making PL a good candidate for cancer treatment [ ]."
+  },
+  {
+   "from": "https://openalex.org/W2262043579",
+   "to": "https://openalex.org/W1970856815",
+   "n": 1,
+   "sentence": "Similar to PL, TRAIL has been found to kill cancer cells while sparing normal cells   ."
+  },
+  {
+   "from": "https://openalex.org/W2262043579",
+   "to": "https://openalex.org/W2062496875",
+   "n": 1,
+   "sentence": "Similar to PL, TRAIL has been found to kill cancer cells while sparing normal cells   ."
+  },
+  {
+   "from": "https://openalex.org/W2262043579",
+   "to": "https://openalex.org/W2021503270",
+   "n": 1,
+   "sentence": "Similar to PL, TRAIL has been found to kill cancer cells while sparing normal cells   ."
+  },
+  {
+   "from": "https://openalex.org/W4224097569",
+   "to": "https://openalex.org/W1968351045",
+   "n": 1,
+   "sentence": "Piperlongumine was first identified as selectively toxic to cancer cells rather than non-transformed cells by targeting glutathione S-transferase (GST) both in vitro and in vivo, and further demonstrated the depletion of cellular GSH [ ]."
+  },
+  {
+   "from": "https://openalex.org/W2140117603",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "DISCUSSION Recently, it was demonstrated that piperlongumine increased the level of reactive oxygen species (ROS) and apoptotic cell death selectively in various types of cancer cells with minimal cytotoxicity to non-transformed cells [ ]."
+  },
+  {
+   "from": "https://openalex.org/W2955744180",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "Recent research has reported that PL selectively kills cancer cells but not normal cells [ ], which makes it a promising anticancer agent."
+  },
+  {
+   "from": "https://openalex.org/W2052121695",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "Recently, PL is identified as a highly selective cytotoxic compound for cancer cells but not normal cells [ ]."
+  },
+  {
+   "from": "https://openalex.org/W1874427597",
+   "to": "https://openalex.org/W1860682280",
+   "n": 1,
+   "sentence": "PL selectively kills cancer cells but leave normal cell intact as PL induces ROS accumulation only in cancer cells [ , , ]."
+  },
+  {
+   "from": "https://openalex.org/W1874427597",
+   "to": "https://openalex.org/W2151899178",
+   "n": 1,
+   "sentence": "PL selectively kills cancer cells but leave normal cell intact as PL induces ROS accumulation only in cancer cells [ , , ]."
+  },
+  {
+   "from": "https://openalex.org/W1874427597",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "PL selectively kills cancer cells but leave normal cell intact as PL induces ROS accumulation only in cancer cells [ , , ]."
+  },
+  {
+   "from": "https://openalex.org/W1874427597",
+   "to": "https://openalex.org/W2004484945",
+   "n": 1,
+   "sentence": "PL effectively induced cell death in various HCC cell lines including the highly malignant LM3 cells [ ] with an IC 50 of 10-20 \u03bcM but had little cytotoxicity in normal hepatic cells under similar conditions (Fig. )."
+  },
+  {
+   "from": "https://openalex.org/W2768592529",
+   "to": "https://openalex.org/W2599145116",
+   "n": 1,
+   "sentence": "Previous studies have shown that piperlongumine has a specific cytotoxic effect on a variety of tumor cells, but exhibits low toxicity towards normal cells ( , )."
+  },
+  {
+   "from": "https://openalex.org/W2768592529",
+   "to": "https://openalex.org/W2396486531",
+   "n": 1,
+   "sentence": "Previous studies have shown that piperlongumine has a specific cytotoxic effect on a variety of tumor cells, but exhibits low toxicity towards normal cells ( , )."
+  },
+  {
+   "from": "https://openalex.org/W2511271345",
+   "to": "https://openalex.org/W2089051201",
+   "n": 1,
+   "sentence": "Piperlongumine (PL, ) is a natural product reported to selectively kill cancer cells over nonmalignant cells in vitro and in vivo ."
+  },
+  {
+   "from": "https://openalex.org/W2336430353",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "PL has been reported to increase ROS selectively in cancer cells rather than in normal cells in multiple cancer cell types, including bladder, colon, breast, pancreatic, lung cancers and glioblastoma [ , ]."
+  },
+  {
+   "from": "https://openalex.org/W2336430353",
+   "to": "https://openalex.org/W2151899178",
+   "n": 1,
+   "sentence": "PL has been reported to increase ROS selectively in cancer cells rather than in normal cells in multiple cancer cell types, including bladder, colon, breast, pancreatic, lung cancers and glioblastoma [ , ]."
+  },
+  {
+   "from": "https://openalex.org/W4387577738",
+   "to": "https://openalex.org/W3152586787",
+   "n": 1,
+   "sentence": "PL is known to have specific cytotoxicity for tumor cells and little toxicity in normal cells ( )."
+  },
+  {
+   "from": "https://openalex.org/W2194454497",
+   "to": "https://openalex.org/W2010023860",
+   "n": 3,
+   "sentence": "Raj L, et al [ ] reported that PL selectively induces the death of cancer or transformed cells, while preserving the viability of normal cells in vitro and in vivo ."
+  },
+  {
+   "from": "https://openalex.org/W2194454497",
+   "to": "https://openalex.org/W1968351045",
+   "n": 1,
+   "sentence": "The first regards the previous reports that PL induces ROS production by inhibiting GSTP1 activity specifically in cancerous, but not normal cells, leading to ROS-mediated apoptosis [ ; ]."
+  },
+  {
+   "from": "https://openalex.org/W4386369377",
+   "to": "https://openalex.org/W1492827292",
+   "n": 1,
+   "sentence": "A previous study reported that PL increases the cellular level of reactive oxygen species (ROS) and selectively induces apoptosis in cancer cells with no apparent toxicity in normal cells [ ]."
+  },
+  {
+   "from": "https://openalex.org/W2921867643",
+   "to": "https://openalex.org/W2010023860",
+   "n": 2,
+   "sentence": "Piperlongumine (PL), a natural chemical originated from Piper longum , has promising anticancer activities with low cytotoxicity against normal cells [ ]."
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W1964729225",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2794165347",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2151899178",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2336430353",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W1492827292",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2403949460",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2317590178",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W1874427597",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2754933488",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W1567098990",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2954909304",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2270002978",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2900861326",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2761919424",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2805356666",
+   "n": 1,
+   "sentence": "PL also exerts antitumor activity in selectively affected transformed cell types in lymphoma [ ], melanoma [ ], glioblastoma [ ], oral [ ], head and neck [ ], lung [ ], breast [ ], liver [ ], cholangiocarcinoma [ ], renal [ ], pancreatic [ ], gastric [ ], colon [ ], bladder [ ], and prostate [ ] can"
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2043930391",
+   "n": 1,
+   "sentence": "Previous research has indicated that PL is highly selective in targeting cancer cells, but not healthy cells [ ]."
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W2011454186",
+   "n": 1,
+   "sentence": "Furthermore, exogenously generated ROS-induced oxidative stress is considered an effective therapy is owing to its selective effects against cancer cells, and PL has been reported to induce ROS in cancer cells, but not in normal cell lines [ , ]."
+  },
+  {
+   "from": "https://openalex.org/W3196023665",
+   "to": "https://openalex.org/W1536274572",
+   "n": 1,
+   "sentence": "Furthermore, exogenously generated ROS-induced oxidative stress is considered an effective therapy is owing to its selective effects against cancer cells, and PL has been reported to induce ROS in cancer cells, but not in normal cell lines [ , ]."
+  },
+  {
+   "from": "https://openalex.org/W7128733050",
+   "to": "https://openalex.org/W4390987731",
+   "n": 1,
+   "sentence": "Those in vitro and in vivo studies confirmed that PL does not affect normal cells in concentrations which are highly toxic toward cancer cells and exhibits no obvious side effects in mouse models [ , ]."
+  },
+  {
+   "from": "https://openalex.org/W7128733050",
+   "to": "https://openalex.org/W1492827292",
+   "n": 1,
+   "sentence": "Those in vitro and in vivo studies confirmed that PL does not affect normal cells in concentrations which are highly toxic toward cancer cells and exhibits no obvious side effects in mouse models [ , ]."
+  },
+  {
+   "from": "https://openalex.org/W4392850422",
+   "to": "https://openalex.org/W2550556018",
+   "n": 1,
+   "sentence": "Furthermore, piperlongumine has selective toxicity toward cancer cells and senescent cells, but does not induce significant toxicity in non-senescent, non-cancerous cells , , including peripheral blood T cells ."
+  },
+  {
+   "from": "https://openalex.org/W4392850422",
+   "to": "https://openalex.org/W1968351045",
+   "n": 1,
+   "sentence": "Furthermore, piperlongumine has selective toxicity toward cancer cells and senescent cells, but does not induce significant toxicity in non-senescent, non-cancerous cells , , including peripheral blood T cells ."
+  },
+  {
+   "from": "https://openalex.org/W4392850422",
+   "to": "https://openalex.org/W3035406560",
+   "n": 1,
+   "sentence": "Furthermore, piperlongumine has selective toxicity toward cancer cells and senescent cells, but does not induce significant toxicity in non-senescent, non-cancerous cells , , including peripheral blood T cells ."
+  },
+  {
+   "from": "https://openalex.org/W2110579764",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "Specifically, a recent cell-based small molecule screening identified Piperlongumine (PL) as a compound that increases ROS levels and thereby selectively inducing apoptosis in cancer cells, while sparing normal cells ( )."
+  },
+  {
+   "from": "https://openalex.org/W4386423198",
+   "to": "https://openalex.org/W2967282709",
+   "n": 1,
+   "sentence": "[ ] evaluated the anticancer effects of oxaliplatin combined with PL and found that 2.0 \u03bcM of PL as monotherapy does not significantly inhibit HCT-116 or LoVo (colorectal cancer) cells, although combining it with oxaliplatin sharply decreased cancer cell viability compared to monotherapies; nonethel"
+  },
+  {
+   "from": "https://openalex.org/W2955656805",
+   "to": "https://openalex.org/W1536274572",
+   "n": 1,
+   "sentence": "Because cancer cells are more sensitive than normal cells to the oxidative stress, the increased ROS by PL can selectively kill cancer cells [ ]."
+  },
+  {
+   "from": "https://openalex.org/W4316022265",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "PL Antiviral Activity Is a Result of Selective ROS Induction in Infected Cells Given that PL selectively kills cancer cells but not normal cells by inducing ROS, we investigated if PL could also selectively induce ROS in SARS-CoV-2 infected cells."
+  },
+  {
+   "from": "https://openalex.org/W3116753485",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "PL was identified in a high throughput screening as a drug candidate that induces apoptosis selectively in cancer cells but has little apoptotic effect on normal cells [ ]."
+  },
+  {
+   "from": "https://openalex.org/W4393007785",
+   "to": "https://openalex.org/W2514234950",
+   "n": 1,
+   "sentence": "This finding is consistent with our earlier observation that PL treatment selectively enhances ROS levels in cancer cells as opposed to normal cells [ ]."
+  },
+  {
+   "from": "https://openalex.org/W2121049160",
+   "to": "https://openalex.org/W2010023860",
+   "n": 1,
+   "sentence": "Piperlongumine has anti-cancer properties and selectively targets and kills cancer cells but leaving normal cells unharmed ."
+  },
+  {
+   "from": "https://openalex.org/W7221684999",
+   "to": "https://openalex.org/W2550556018",
+   "n": 1,
+   "sentence": "PL is a natural alkaloid that selectively elevates reactive oxygen species (ROS) levels in cancer cells, thereby triggering mitochondrial apoptosis and inhibiting cell migration without harming normal cells [ , ]."
+  },
+  {
+   "from": "https://openalex.org/W7221684999",
+   "to": "https://openalex.org/W2729009437",
+   "n": 1,
+   "sentence": "PL is a natural alkaloid that selectively elevates reactive oxygen species (ROS) levels in cancer cells, thereby triggering mitochondrial apoptosis and inhibiting cell migration without harming normal cells [ , ]."
+  },
+  {
+   "from": "https://openalex.org/W4210417855",
+   "to": "https://openalex.org/W1994900858",
+   "n": 1,
+   "sentence": "Furthermore, although PL is cytotoxic against a variety of cancer cells, it shows little toxicity to normal human cells, indicating that it can be a good antitumor agent [ ]."
+  }
+ ]
+}
