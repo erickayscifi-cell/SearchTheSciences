@@ -1,0 +1,104 @@
+{
+ "positives_train": 1120,
+ "background": 23434,
+ "cv_auc": 0.9868382919160259,
+ "background_known_retracted": 0,
+ "test_papermill_2023plus": 1451,
+ "time_split_auc_future_papermill_vs_background": 0.8260159315424459,
+ "recall_future_mills_at_top1pct_of_background": 0.19848380427291523,
+ "recall_future_mills_at_top5pct_of_background": 0.48931771192281187,
+ "recall_future_mills_at_top10pct_of_background": 0.6271536871123363,
+ "top_terms": [
+  "mir",
+  "apoptosis",
+  "microrna",
+  "expressions",
+  "viability",
+  "rats",
+  "injury",
+  "article",
+  "targeting",
+  "cells",
+  "cell viability",
+  "assay",
+  "tissues",
+  "migration",
+  "cell apoptosis",
+  "silence",
+  "pi3k",
+  "invasion",
+  "pathway",
+  "expression",
+  "rt qpcr",
+  "furthermore",
+  "effects",
+  "stat3",
+  "liposomes",
+  "patients methods",
+  "anticancer activity",
+  "underlying mechanism",
+  "exhibited",
+  "silencing",
+  "pi3k akt",
+  "il",
+  "osteosarcoma",
+  "aims",
+  "western",
+  "conducted",
+  "migration invasion",
+  "blank",
+  "knockdown",
+  "qpcr"
+ ],
+ "unretracted_candidates_in_top1000": 1000,
+ "candidate_journals_top": [
+  [
+   "Oncology Letters",
+   49
+  ],
+  [
+   "Molecular Medicine Reports",
+   44
+  ],
+  [
+   "PubMed Central",
+   41
+  ],
+  [
+   "OncoTargets and Therapy",
+   37
+  ],
+  [
+   "European review for medical and pharmacological sciences",
+   34
+  ],
+  [
+   "Oncology Reports",
+   27
+  ],
+  [
+   "Cancer Management and Research",
+   25
+  ],
+  [
+   "Cell Death and Disease",
+   24
+  ],
+  [
+   "Experimental and Therapeutic Medicine",
+   22
+  ],
+  [
+   "PubMed",
+   20
+  ],
+  [
+   "International Journal of Oncology",
+   16
+  ],
+  [
+   "Journal of Cellular Physiology",
+   15
+  ]
+ ]
+}

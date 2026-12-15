@@ -1,0 +1,186 @@
+{
+ "summary": {
+  "corpus": 557,
+  "share_citing_retracted_by_year": {
+   "2012": "10/14",
+   "2013": "15/15",
+   "2014": "21/25",
+   "2015": "21/26",
+   "2016": "26/36",
+   "2017": "20/30",
+   "2018": "23/33",
+   "2019": "12/43",
+   "2020": "14/49",
+   "2021": "7/41",
+   "2022": "4/41",
+   "2023": "6/43",
+   "2024": "4/53",
+   "2025": "3/45",
+   "2026": "4/63"
+  },
+  "pct_citing_pre": 75.97765363128492,
+  "pct_citing_post2020": 12.537313432835822,
+  "top_sources": [
+   {
+    "pct_of_corpus": 34.1,
+    "title": "Selective killing of cancer cells by a small molecule targeting the stress response to ROS",
+    "year": 2011,
+    "retracted": true
+   },
+   {
+    "pct_of_corpus": 28.2,
+    "title": "Overview of the therapeutic potential of piplartine (piperlongumine)",
+    "year": 2012,
+    "retracted": false
+   },
+   {
+    "pct_of_corpus": 21.0,
+    "title": "Synthesis, cellular evaluation, and mechanism of action of piperlongumine analogs",
+    "year": 2012,
+    "retracted": false
+   },
+   {
+    "pct_of_corpus": 13.1,
+    "title": "Piperlongumine selectively kills cancer cells and increases cisplatin antitumor activity in head and neck cancer",
+    "year": 2014,
+    "retracted": false
+   },
+   {
+    "pct_of_corpus": 11.5,
+    "title": "Drug-repositioning screening identified piperlongumine as a direct STAT3 inhibitor with potent activity against breast cancer",
+    "year": 2014,
+    "retracted": false
+   },
+   {
+    "pct_of_corpus": 11.5,
+    "title": "Piperlongumine (piplartine) as a lead compound for anticancer agents \u2013 Synthesis and properties of analogues: A mini-review",
+    "year": 2018,
+    "retracted": false
+   },
+   {
+    "pct_of_corpus": 11.3,
+    "title": "Piperlongumine, a potent anticancer phytotherapeutic: Perspectives on contemporary status and future possibilities as an anticancer agent",
+    "year": 2020,
+    "retracted": false
+   },
+   {
+    "pct_of_corpus": 10.8,
+    "title": "Piperlongumine selectively kills glioblastoma multiforme cells via reactive oxygen species accumulation dependent JNK and p38 activation",
+    "year": 2013,
+    "retracted": false
+   },
+   {
+    "pct_of_corpus": 10.6,
+    "title": "RETRACTED ARTICLE: Piperlongumine inhibits lung tumor growth via inhibition of nuclear factor kappa B signaling pathway",
+    "year": 2016,
+    "retracted": true
+   },
+   {
+    "pct_of_corpus": 10.2,
+    "title": "Piperlongumine, an alkaloid causes inhibition of PI3 K/Akt/mTOR signaling axis to induce caspase-dependent apoptosis in human triple-negative breast cancer cells",
+    "year": 2014,
+    "retracted": false
+   },
+   {
+    "pct_of_corpus": 10.2,
+    "title": "Piperlongumine promotes autophagy via inhibition of Akt/mTOR signalling and mediates cancer cell death",
+    "year": 2014,
+    "retracted": false
+   },
+   {
+    "pct_of_corpus": 9.5,
+    "title": "Targeting cancer cells by ROS-mediated mechanisms: a radical therapeutic approach?",
+    "year": 2009,
+    "retracted": false
+   }
+  ],
+  "retracted_refs_distinct": 73,
+  "pct_post2020_citing_any_retracted": 29.850746268656717,
+  "corpus_papers_retracted": 0,
+  "claim_drift_2019plus": {
+   "papers_with_selectivity_claim": 25,
+   "papers_firm": 17,
+   "papers_critical": 0,
+   "papers_cite_retracted_paper": 9,
+   "retracted_cited_and_noted": 0
+  },
+  "stats": {
+   "papers": 203,
+   "with_tests": 0,
+   "tests": 0,
+   "inconsistent": 0,
+   "gross": 0
+  },
+  "spin_2019plus": {
+   "articles": 125,
+   "abstract_claims_selective": 14,
+   "claims_selective_no_normal_cells_in_text": 3
+  }
+ },
+ "retracted_citation_contexts": [
+  {
+   "pmcid": "PMC8880369",
+   "year": 2022,
+   "cites_retracted_as": [
+    " Furthermore, PL is one of several molecules that has been characterized to have the ability to selectively kill senescent cells with a low toxicity profile as an advantage compared to other senolytics [13]"
+   ]
+  },
+  {
+   "pmcid": "PMC6631638",
+   "year": 2019,
+   "cites_retracted_as": [
+    " Its killing mechanism involves reactive oxygen species (ROS) accumulation in cells with a cancer genotype, regardless of p53 status [11], suggesting that PL could be a promising natural compound for cancer therapy",
+    " The role of PL in killing cancer cells includes inhibiting proliferation, inducing apoptosis [12,13], promoting ROS production [11,13], inhibiting migration and invasion [<xref rid=\"B14-molecules-"
+   ]
+  },
+  {
+   "pmcid": "PMC9059148",
+   "year": 2020,
+   "cites_retracted_as": []
+  },
+  {
+   "pmcid": "PMC7903972",
+   "year": 2021,
+   "cites_retracted_as": [
+    " In various types of cancer cells, PLG significantly enhances the expression of wild-type P53 and PUMA, and it inhibits the expression of many pro-survival proteins, such as BCL2, survivin and XIAP (10)"
+   ]
+  },
+  {
+   "pmcid": "PMC10525218",
+   "year": 2023,
+   "cites_retracted_as": [
+    "), has numerous biological activities, including anti-inflammatory, anti-atherosclerotic, anti-platelet, anti-depressive, anti-bacterial as well as analgesic effects [7,8,9,10,11</xr"
+   ]
+  },
+  {
+   "pmcid": "PMC6379506",
+   "year": 2019,
+   "cites_retracted_as": [
+    "Piperlongumine (PL), a natural chemical originated from Piper longum, has promising anticancer activities with low cytotoxicity against normal cells [30]",
+    " reported that cancer cell-selective toxicity of PL is due to the fact that PL selectively produces ROS in cancer cells relative to normal cell; PL induces DNA damage and alterations in mitochondria morphology/function in cancer cells [30]"
+   ]
+  },
+  {
+   "pmcid": "PMC6939652",
+   "year": 2019,
+   "cites_retracted_as": [
+    " This compound can selectively kill cancer cells, but not normal cells (Raj et al"
+   ]
+  },
+  {
+   "pmcid": "PMC9881195",
+   "year": 2023,
+   "cites_retracted_as": [
+    "10In the present study, we discovered that PL exhibits potent anti-SARS-CoV-2 activity, with low micromolar potency <italic toggl",
+    "4\">PL Antiviral Activity Is a Result of Selective ROS Induction in Infected CellsGiven that PL selectively kills cancer cells but not normal cells by inducing ROS,10 we investigated if PL could also selectively induce ROS in SARS-CoV-2 infected cells"
+   ]
+  },
+  {
+   "pmcid": "PMC7795772",
+   "year": 2020,
+   "cites_retracted_as": [
+    " PL was identified in a high throughput screening as a drug candidate that induces apoptosis selectively in cancer cells but has little apoptotic effect on normal cells [16]"
+   ]
+  }
+ ]
+}
