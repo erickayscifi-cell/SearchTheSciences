@@ -142,6 +142,21 @@ Sentences stating the selectivity claim were pulled from 203 open-access full te
 
 Limits: open-access only; pattern-matched sentences; "tested normal cells" judged from full text, title or abstract; same lab = a shared author.
 
+### Claim chains built on "just significant" results (`weak_premises.py`, `marginal_chains.py`)
+
+Scanned 87,500 OpenAlex articles (1995-2018, 500+ citations) in 6 fields. Among abstracts that report p-values, 10-18% report *only* marginal ones (all between .01 and .05): Neuroscience 17.7%, Biochem 14.5%, Psychology 14.3%, Social Sci 13.0%, Medicine 10.8% (1,042 papers), Economics 10% (n=20). Psychology/economics abstracts rarely report p-values, so medicine dominates the candidate list.
+
+Four candidates followed to the larger trials that tested them (map: `results/marginal_claim_chains.html`):
+
+| Claim | Original | Later test | Citers after the later test that don't cite it |
+|---|---|---|---|
+| Cooling after cardiac arrest helps | Bernard 2002 (n=77, p=0.046) + HACA 2002 | TTM2 2021 (n=1,850): no benefit | 53% of 760 |
+| Tenofovir gel prevents HIV | CAPRISA 004 2010 (p=0.017) | VOICE 2015, FACTS 001 2018: no protection | 59% of 890 |
+| Low vitamin D causes heart disease | Framingham 2008 (observational, p=0.01) | VITAL 2019 RCT (n=25,871): null | 80% of 619 |
+| PSA screening cuts deaths (**control, held up**) | ERSPC 2009 (p=0.04) | ERSPC 2014: effect held | 82% of 1,953 |
+
+The originals keep being cited for years (cooling: ~240-370/yr after TTM2; vitamin D: 60-100/yr after VITAL). But the control shows that not citing the follow-up is also normal when the result held, so the gap alone is not proof of misstatement; the next step is reading how the post-null citers phrase the claim.
+
 ### Case A: paper-mill look-alikes (`case_papermill.py`)
 
 Paper mills produce templated papers ("miR-X suppresses Y cancer via targeting Z"). Retraction Watch tags 2,959 cancer/molecular/cell biology retractions as paper-mill.

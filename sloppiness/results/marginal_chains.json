@@ -1,0 +1,197 @@
+[
+ {
+  "name": "Cooling after cardiac arrest",
+  "claim": "Inducing hypothermia improves survival with good brain function after cardiac arrest",
+  "orig": [
+   "W2062642814",
+   "W2104869294"
+  ],
+  "orig_note": "Bernard 2002 (n=77, p=0.046) and HACA 2002 (n=275, p=0.009 for outcome, p=0.02 mortality)",
+  "later": [
+   "W3171604783"
+  ],
+  "later_note": "TTM2 2021, n=1,850: no benefit of hypothermia vs normothermia",
+  "later_year": 2021,
+  "verdict": "contradicted",
+  "orig_by_year": {
+   "2012": 697,
+   "2013": 683,
+   "2014": 998,
+   "2015": 1037,
+   "2016": 571,
+   "2017": 562,
+   "2018": 398,
+   "2019": 392,
+   "2020": 408,
+   "2021": 362,
+   "2022": 373,
+   "2023": 285,
+   "2024": 241,
+   "2025": 170,
+   "2026": 173
+  },
+  "later_by_year": {
+   "2016": 1,
+   "2020": 1,
+   "2021": 77,
+   "2022": 231,
+   "2023": 219,
+   "2024": 177,
+   "2025": 193,
+   "2026": 189
+  },
+  "citers_after": 760,
+  "citers_after_also_cite_later": 358,
+  "pct_acknowledge": 47.1
+ },
+ {
+  "name": "Tenofovir gel prevents HIV",
+  "claim": "Tenofovir 1% vaginal gel cuts HIV infection in women by 39%",
+  "orig": [
+   "W2146634980"
+  ],
+  "orig_note": "CAPRISA 004, 2010 (n=889, p=0.017)",
+  "later": [
+   "W2044369525",
+   "W2898138831"
+  ],
+  "later_note": "VOICE 2015 and FACTS 001 2018: no protection",
+  "later_year": 2015,
+  "verdict": "contradicted",
+  "orig_by_year": {
+   "2012": 411,
+   "2013": 362,
+   "2014": 323,
+   "2015": 236,
+   "2016": 206,
+   "2017": 169,
+   "2018": 117,
+   "2019": 97,
+   "2020": 74,
+   "2021": 87,
+   "2022": 56,
+   "2023": 35,
+   "2024": 31,
+   "2025": 36,
+   "2026": 21
+  },
+  "later_by_year": {
+   "2012": 2,
+   "2014": 2,
+   "2015": 144,
+   "2016": 179,
+   "2017": 155,
+   "2018": 140,
+   "2019": 177,
+   "2020": 146,
+   "2021": 172,
+   "2022": 115,
+   "2023": 95,
+   "2024": 76,
+   "2025": 91,
+   "2026": 49
+  },
+  "citers_after": 890,
+  "citers_after_also_cite_later": 366,
+  "pct_acknowledge": 41.1
+ },
+ {
+  "name": "Low vitamin D causes heart disease",
+  "claim": "Vitamin D deficiency raises cardiovascular risk (so supplements should help)",
+  "orig": [
+   "W2113748378"
+  ],
+  "orig_note": "Framingham Offspring analysis, 2008 (observational, p=0.01)",
+  "later": [
+   "W2899572198"
+  ],
+  "later_note": "VITAL 2019, n=25,871 RCT: supplements did not cut cardiovascular events",
+  "later_year": 2019,
+  "verdict": "contradicted",
+  "orig_by_year": {
+   "2012": 233,
+   "2013": 225,
+   "2014": 214,
+   "2015": 186,
+   "2016": 183,
+   "2017": 173,
+   "2018": 180,
+   "2019": 129,
+   "2020": 115,
+   "2021": 110,
+   "2022": 85,
+   "2023": 90,
+   "2024": 101,
+   "2025": 78,
+   "2026": 61
+  },
+  "later_by_year": {
+   "2012": 1,
+   "2013": 1,
+   "2015": 1,
+   "2018": 14,
+   "2019": 242,
+   "2020": 258,
+   "2021": 258,
+   "2022": 261,
+   "2023": 243,
+   "2024": 190,
+   "2025": 183,
+   "2026": 234
+  },
+  "citers_after": 619,
+  "citers_after_also_cite_later": 122,
+  "pct_acknowledge": 19.7
+ },
+ {
+  "name": "PSA screening cuts prostate-cancer deaths",
+  "claim": "PSA screening reduces prostate-cancer mortality",
+  "orig": [
+   "W2095761465"
+  ],
+  "orig_note": "ERSPC 2009 (n=182,000, p=0.04)",
+  "later": [
+   "W2120357482"
+  ],
+  "later_note": "ERSPC 13-year follow-up 2014: effect held and grew",
+  "later_year": 2014,
+  "verdict": "held up",
+  "orig_by_year": {
+   "2012": 514,
+   "2013": 363,
+   "2014": 334,
+   "2015": 308,
+   "2016": 253,
+   "2017": 247,
+   "2018": 216,
+   "2019": 162,
+   "2020": 159,
+   "2021": 130,
+   "2022": 127,
+   "2023": 106,
+   "2024": 111,
+   "2025": 104,
+   "2026": 113
+  },
+  "later_by_year": {
+   "2012": 2,
+   "2013": 1,
+   "2014": 31,
+   "2015": 168,
+   "2016": 186,
+   "2017": 203,
+   "2018": 215,
+   "2019": 162,
+   "2020": 181,
+   "2021": 147,
+   "2022": 132,
+   "2023": 123,
+   "2024": 107,
+   "2025": 99,
+   "2026": 94
+  },
+  "citers_after": 1953,
+  "citers_after_also_cite_later": 352,
+  "pct_acknowledge": 18.0
+ }
+]
