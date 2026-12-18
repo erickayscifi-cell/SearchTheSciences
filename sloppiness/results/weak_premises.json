@@ -1,0 +1,1820 @@
+{
+ "min_cites": 500,
+ "by_field": [
+  {
+   "field": "Psychology",
+   "highly_cited": 8644,
+   "abstract_reports_p": 272,
+   "all_p_marginal": 39,
+   "pct_of_those_with_p": 14.3
+  },
+  {
+   "field": "Neuroscience",
+   "highly_cited": 6197,
+   "abstract_reports_p": 249,
+   "all_p_marginal": 44,
+   "pct_of_those_with_p": 17.7
+  },
+  {
+   "field": "Medicine",
+   "highly_cited": 33080,
+   "abstract_reports_p": 9629,
+   "all_p_marginal": 1042,
+   "pct_of_those_with_p": 10.8
+  },
+  {
+   "field": "Biochem/Genetics/MolBio",
+   "highly_cited": 18092,
+   "abstract_reports_p": 813,
+   "all_p_marginal": 118,
+   "pct_of_those_with_p": 14.5
+  },
+  {
+   "field": "Social Sciences",
+   "highly_cited": 16025,
+   "abstract_reports_p": 123,
+   "all_p_marginal": 16,
+   "pct_of_those_with_p": 13.0
+  },
+  {
+   "field": "Economics",
+   "highly_cited": 5485,
+   "abstract_reports_p": 20,
+   "all_p_marginal": 2,
+   "pct_of_those_with_p": 10.0
+  }
+ ],
+ "candidates": [
+  {
+   "id": "https://openalex.org/W2144173184",
+   "doi": "10.1097/sla.0b013e3181b13ca2",
+   "title": "The Clavien-Dindo Classification of Surgical Complications: Five-Year Experience",
+   "year": 2009,
+   "field": "Medicine",
+   "cites": 12815,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 3
+  },
+  {
+   "id": "https://openalex.org/W2147016542",
+   "doi": "10.1056/nejmoa1000678",
+   "title": "Early Palliative Care for Patients with Metastatic Non\u2013Small-Cell Lung Cancer",
+   "year": 2010,
+   "field": "Medicine",
+   "cites": 8537,
+   "p_values": [
+    "=0.03",
+    "=0.01",
+    "=0.05",
+    "=0.02"
+   ],
+   "max_n_in_abstract": 151,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2012574332",
+   "doi": "10.1056/nejmoa013474",
+   "title": "Prophylactic Implantation of a Defibrillator in Patients with Myocardial Infarction and Reduced Ejection Fraction",
+   "year": 2002,
+   "field": "Medicine",
+   "cites": 7421,
+   "p_values": [
+    "=0.016"
+   ],
+   "max_n_in_abstract": 1232,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2062642814",
+   "doi": "10.1056/nejmoa003289",
+   "title": "Treatment of Comatose Survivors of Out-of-Hospital Cardiac Arrest with Induced Hypothermia",
+   "year": 2002,
+   "field": "Medicine",
+   "cites": 6693,
+   "p_values": [
+    "=0.046",
+    "=0.011"
+   ],
+   "max_n_in_abstract": 77,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2103959341",
+   "doi": "10.1056/nejmoa1001294",
+   "title": "Sipuleucel-T Immunotherapy for Castration-Resistant Prostate Cancer",
+   "year": 2010,
+   "field": "Biochem/Genetics/MolBio",
+   "cites": 6138,
+   "p_values": [
+    "=0.03",
+    "=0.02",
+    "=0.03"
+   ],
+   "max_n_in_abstract": 512,
+   "citers_replication_title": 2,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W1752045965",
+   "doi": "10.1056/nejmoa052187",
+   "title": "Intensive Diabetes Treatment and Cardiovascular Disease in Patients with Type 1 Diabetes",
+   "year": 2005,
+   "field": "Medicine",
+   "cites": 5710,
+   "p_values": [
+    "=0.02",
+    "=0.02"
+   ],
+   "max_n_in_abstract": 1441,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 5
+  },
+  {
+   "id": "https://openalex.org/W2104183837",
+   "doi": "10.1056/nejmoa066254",
+   "title": "Effects of Bariatric Surgery on Mortality in Swedish Obese Subjects",
+   "year": 2007,
+   "field": "Medicine",
+   "cites": 5310,
+   "p_values": [
+    "=0.04",
+    "=0.01"
+   ],
+   "max_n_in_abstract": 25,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2137784332",
+   "doi": "10.1056/nejmoa052256",
+   "title": "Trends in Prevalence and Outcome of Heart Failure with Preserved Ejection Fraction",
+   "year": 2006,
+   "field": "Medicine",
+   "cites": 4658,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": 6076,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2095761465",
+   "doi": "10.1056/nejmoa0810084",
+   "title": "Screening and Prostate-Cancer Mortality in a Randomized European Study",
+   "year": 2009,
+   "field": "Medicine",
+   "cites": 4521,
+   "p_values": [
+    "=0.04"
+   ],
+   "max_n_in_abstract": 182000,
+   "citers_replication_title": 3,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2104885590",
+   "doi": "10.1056/nejmoa1406498",
+   "title": "Genetic Basis for Clinical Response to CTLA-4 Blockade in Melanoma",
+   "year": 2014,
+   "field": "Medicine",
+   "cites": 4408,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": 64,
+   "citers_replication_title": 6,
+   "citers_failed_replication": 3
+  },
+  {
+   "id": "https://openalex.org/W2317242858",
+   "doi": "10.1056/nejm199605023341802",
+   "title": "Effects of a Combination of Beta Carotene and Vitamin A on Lung Cancer and Cardiovascular Disease",
+   "year": 1996,
+   "field": "Medicine",
+   "cites": 3957,
+   "p_values": [
+    "=0.02"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2156202966",
+   "doi": "10.1016/s1010-7940(99)00134-7",
+   "title": "European system for cardiac operative risk evaluation (EuroSCORE)",
+   "year": 1999,
+   "field": "Medicine",
+   "cites": 3712,
+   "p_values": [
+    "<0.4",
+    "<0.68"
+   ],
+   "max_n_in_abstract": 14799,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2159950826",
+   "doi": "10.1001/archpsyc.61.8.807",
+   "title": "Prevalence and Co-occurrence of Substance Use Disorders and IndependentMood and Anxiety Disorders: Results From the National Epidemiologic Survey on Alcohol and RelatedConditions",
+   "year": 2004,
+   "field": "Medicine",
+   "cites": 3355,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 5,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2135989088",
+   "doi": "10.1371/journal.pone.0009085",
+   "title": "Gut Microbiota in Human Adults with Type 2 Diabetes Differs from Non-Diabetic Adults",
+   "year": 2010,
+   "field": "Biochem/Genetics/MolBio",
+   "cites": 3301,
+   "p_values": [
+    "=0.03",
+    "=0.04",
+    "=0.02",
+    "=0.04"
+   ],
+   "max_n_in_abstract": 20,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2149938672",
+   "doi": "10.1056/nejm199903043400901",
+   "title": "A Multicomponent Intervention to Prevent Delirium in Hospitalized Older Patients",
+   "year": 1999,
+   "field": "Medicine",
+   "cites": 3238,
+   "p_values": [
+    "=0.02",
+    "=0.03"
+   ],
+   "max_n_in_abstract": 852,
+   "citers_replication_title": 2,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W1995086071",
+   "doi": "10.1080/0264041031000071182",
+   "title": "Match performance of high-standard soccer players with special reference to development of fatigue",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 3203,
+   "p_values": [
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": 13,
+   "citers_replication_title": 3,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2109498513",
+   "doi": "10.1002/bjs.1800840237",
+   "title": "Objective structured assessment of technical skill (OSATS) for surgical residents",
+   "year": 1997,
+   "field": "Medicine",
+   "cites": 3015,
+   "p_values": [
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2040029744",
+   "doi": "10.1056/nejmoa065485",
+   "title": "Correction of Anemia with Epoetin Alfa in Chronic Kidney Disease",
+   "year": 2006,
+   "field": "Medicine",
+   "cites": 2950,
+   "p_values": [
+    "=0.03"
+   ],
+   "max_n_in_abstract": 1432,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2107934474",
+   "doi": "10.1158/1078-0432.ccr-14-0442",
+   "title": "Systemic Immune-Inflammation Index Predicts Prognosis of Patients after Curative Resection for Hepatocellular Carcinoma",
+   "year": 2014,
+   "field": "Medicine",
+   "cites": 2936,
+   "p_values": [
+    "=0.029"
+   ],
+   "max_n_in_abstract": 133,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2154175915",
+   "doi": "10.1056/nejmoa052985",
+   "title": "Intraperitoneal Cisplatin and Paclitaxel in Ovarian Cancer",
+   "year": 2006,
+   "field": "Medicine",
+   "cites": 2896,
+   "p_values": [
+    "=0.05",
+    "=0.03"
+   ],
+   "max_n_in_abstract": 429,
+   "citers_replication_title": 4,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2138784405",
+   "doi": "10.1503/cmaj.1040498",
+   "title": "The Canadian Adverse Events Study: the incidence of adverse events among hospital patients in Canada",
+   "year": 2004,
+   "field": "Medicine",
+   "cites": 2893,
+   "p_values": [
+    "=0.016"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2320210611",
+   "doi": "10.1056/nejm199609263351301",
+   "title": "Complications of Endoscopic Biliary Sphincterotomy",
+   "year": 1996,
+   "field": "Medicine",
+   "cites": 2857,
+   "p_values": [
+    "=0.03",
+    "=0.01"
+   ],
+   "max_n_in_abstract": 2347,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2106767659",
+   "doi": "10.1056/nejmoa0908806",
+   "title": "Neoadjuvant Chemotherapy or Primary Surgery in Stage IIIC or IV Ovarian Cancer",
+   "year": 2010,
+   "field": "Medicine",
+   "cites": 2840,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": 670,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2160377567",
+   "doi": "10.1200/jco.2005.04.7985",
+   "title": "Gene Expression and Benefit of Chemotherapy in Women With Node-Negative, Estrogen Receptor\u2013Positive Breast Cancer",
+   "year": 2006,
+   "field": "Biochem/Genetics/MolBio",
+   "cites": 2817,
+   "p_values": [
+    "=0.038"
+   ],
+   "max_n_in_abstract": 651,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2113748378",
+   "doi": "10.1161/circulationaha.107.706127",
+   "title": "Vitamin D Deficiency and Risk of Cardiovascular Disease",
+   "year": 2008,
+   "field": "Medicine",
+   "cites": 2794,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": 120,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 3
+  },
+  {
+   "id": "https://openalex.org/W2146634980",
+   "doi": "10.1126/science.1193748",
+   "title": "Effectiveness and Safety of Tenofovir Gel, an Antiretroviral Microbicide, for the Prevention of HIV Infection in Women",
+   "year": 2010,
+   "field": "Medicine",
+   "cites": 2693,
+   "p_values": [
+    "=0.017",
+    "=0.025"
+   ],
+   "max_n_in_abstract": 445,
+   "citers_replication_title": 16,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2139367012",
+   "doi": "10.1002/ana.410390304",
+   "title": "Intramuscular interferon beta\u20101a for disease progression in relapsing multiple sclerosis",
+   "year": 1996,
+   "field": "Medicine",
+   "cites": 2651,
+   "p_values": [
+    "=0.02",
+    "=0.03"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 2,
+   "citers_failed_replication": 4
+  },
+  {
+   "id": "https://openalex.org/W2090544953",
+   "doi": "10.1056/nejmoa020265",
+   "title": "Long-Term Trends in the Incidence of and Survival with Heart Failure",
+   "year": 2002,
+   "field": "Medicine",
+   "cites": 2550,
+   "p_values": [
+    "=0.01",
+    "=0.02"
+   ],
+   "max_n_in_abstract": 1075,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W1969295126",
+   "doi": "10.1002/hep.21327",
+   "title": "Long\u2010term follow\u2010up of patients with NAFLD and elevated liver enzymes\u2020\u2021",
+   "year": 2006,
+   "field": "Medicine",
+   "cites": 2535,
+   "p_values": [
+    "=0.01",
+    "=0.04",
+    "=0.04",
+    "=0.02",
+    "=0.04",
+    "=0.03"
+   ],
+   "max_n_in_abstract": 88,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2149288810",
+   "doi": "10.1001/archpsyc.64.10.1123",
+   "title": "A Systematic Review of Mortality in Schizophrenia: Is the Differential Mortality Gap Worsening Over Time?",
+   "year": 2007,
+   "field": "Medicine",
+   "cites": 2523,
+   "p_values": [
+    "=0.03"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2088361570",
+   "doi": "10.1001/jama.288.12.1475",
+   "title": "Prevalence of Neuropsychiatric Symptoms in Dementia and Mild Cognitive Impairment: Results From the Cardiovascular Health Study",
+   "year": 2002,
+   "field": "Medicine",
+   "cites": 2484,
+   "p_values": [
+    "=0.02"
+   ],
+   "max_n_in_abstract": 3608,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2128328462",
+   "doi": "10.1056/nejmoa073149",
+   "title": "Capecitabine and Oxaliplatin for Advanced Esophagogastric Cancer",
+   "year": 2008,
+   "field": "Medicine",
+   "cites": 2354,
+   "p_values": [
+    "=0.02"
+   ],
+   "max_n_in_abstract": 1002,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2137445925",
+   "doi": "10.1152/ajpheart.01064.2002",
+   "title": "Inhibition of myocardial injury by ischemic postconditioning during reperfusion: comparison with ischemic preconditioning",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 2339,
+   "p_values": [
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": 10,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2172112723",
+   "doi": "10.1086/600885",
+   "title": "Ongoing Revolution in Bacteriology: Routine Identification of Bacteria by Matrix\u2010Assisted Laser Desorption Ionization Time\u2010of\u2010Flight Mass Spectrometry",
+   "year": 2009,
+   "field": "Medicine",
+   "cites": 2298,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2318996262",
+   "doi": "10.15585/mmwr.ss6503a1",
+   "title": "Prevalence and Characteristics of Autism Spectrum Disorder Among Children Aged 8 Years \u2014 Autism and Developmental Disabilities Monitoring Network, 11 Sites, United States, 2012",
+   "year": 2016,
+   "field": "Neuroscience",
+   "cites": 2268,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 1000,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W1558095504",
+   "doi": "10.1111/j.1471-0528.2010.02847.x",
+   "title": "Saving Mothers\u2019 Lives: Reviewing maternal deaths to make motherhood safer: 2006\u20132008",
+   "year": 2011,
+   "field": "Medicine",
+   "cites": 2267,
+   "p_values": [
+    "=0.02"
+   ],
+   "max_n_in_abstract": 261,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2089300758",
+   "doi": "10.1002/cncr.24760",
+   "title": "Annual report to the nation on the status of cancer, 1975\u20102006, featuring colorectal cancer trends and impact of interventions (risk factors, screening, and treatment) to reduce future rates",
+   "year": 2009,
+   "field": "Medicine",
+   "cites": 2243,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2315322366",
+   "doi": "10.1056/nejm200106213442501",
+   "title": "Comparison of Early Invasive and Conservative Strategies in Patients with Unstable Coronary Syndromes Treated with the Glycoprotein IIb/IIIa Inhibitor Tirofiban",
+   "year": 2001,
+   "field": "Medicine",
+   "cites": 2232,
+   "p_values": [
+    "=0.025",
+    "<0.05"
+   ],
+   "max_n_in_abstract": 2220,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2081841619",
+   "doi": "10.1097/00004583-199706000-00023",
+   "title": "Children's Yale-Brown Obsessive Compulsive Scale: Reliability and Validity",
+   "year": 1997,
+   "field": "Psychology",
+   "cites": 2173,
+   "p_values": [
+    "=0.02"
+   ],
+   "max_n_in_abstract": 24,
+   "citers_replication_title": 3,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2114691160",
+   "doi": "10.1186/1471-2288-7-30",
+   "title": "The Hawthorne Effect: a randomised, controlled trial",
+   "year": 2007,
+   "field": "Medicine",
+   "cites": 2156,
+   "p_values": [
+    "=0.037",
+    "=0.032"
+   ],
+   "max_n_in_abstract": 176,
+   "citers_replication_title": 2,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2145899271",
+   "doi": "10.1161/01.cir.101.9.948",
+   "title": "Long-Term Follow-Up of Patients With Mild Coronary Artery Disease and Endothelial Dysfunction",
+   "year": 2000,
+   "field": "Medicine",
+   "cites": 2156,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 157,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 2
+  },
+  {
+   "id": "https://openalex.org/W2116949558",
+   "doi": "10.1056/nejmoa1303989",
+   "title": "Pazopanib versus Sunitinib in Metastatic Renal-Cell Carcinoma",
+   "year": 2013,
+   "field": "Medicine",
+   "cites": 2108,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 1110,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2618058692",
+   "doi": "10.1056/nejmoa1612645",
+   "title": "Adjuvant Capecitabine for Breast Cancer after Preoperative Chemotherapy",
+   "year": 2017,
+   "field": "Biochem/Genetics/MolBio",
+   "cites": 2107,
+   "p_values": [
+    "=0.01",
+    "=0.01"
+   ],
+   "max_n_in_abstract": 910,
+   "citers_replication_title": 2,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2327522594",
+   "doi": "10.1056/nejm199910143411601",
+   "title": "Treatment of High-Risk Neuroblastoma with Intensive Chemotherapy, Radiotherapy, Autologous Bone Marrow Transplantation, and 13-cis-Retinoic Acid",
+   "year": 1999,
+   "field": "Medicine",
+   "cites": 2090,
+   "p_values": [
+    "=0.034",
+    "=0.027"
+   ],
+   "max_n_in_abstract": 190,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W1982811953",
+   "doi": "10.1172/jci118709",
+   "title": "Obesity/insulin resistance is associated with endothelial dysfunction. Implications for the syndrome of insulin resistance.",
+   "year": 1996,
+   "field": "Medicine",
+   "cites": 2075,
+   "p_values": [
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2039334806",
+   "doi": "10.1016/j.bbmt.2008.03.005",
+   "title": "HLA-Haploidentical Bone Marrow Transplantation for Hematologic Malignancies Using Nonmyeloablative Conditioning and High-Dose, Posttransplantation Cyclophosphamide",
+   "year": 2008,
+   "field": "Medicine",
+   "cites": 2067,
+   "p_values": [
+    "=0.05",
+    "=0.02"
+   ],
+   "max_n_in_abstract": 67,
+   "citers_replication_title": 2,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2111486034",
+   "doi": "10.1056/nejmoa060186",
+   "title": "Intracoronary Bone Marrow\u2013Derived Progenitor Cells in Acute Myocardial Infarction",
+   "year": 2006,
+   "field": "Biochem/Genetics/MolBio",
+   "cites": 2032,
+   "p_values": [
+    "=0.01",
+    "=0.01"
+   ],
+   "max_n_in_abstract": 204,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2142288396",
+   "doi": "10.1056/nejmoa067411",
+   "title": "Reduced Exposure to Calcineurin Inhibitors in Renal Transplantation",
+   "year": 2007,
+   "field": "Medicine",
+   "cites": 2029,
+   "p_values": [
+    "=0.02"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2124216937",
+   "doi": "10.1001/archpsyc.62.10.1097",
+   "title": "Epidemiology of Major Depressive Disorder: Results From the National Epidemiologic Survey on Alcoholism and Related Conditions",
+   "year": 2005,
+   "field": "Medicine",
+   "cites": 2008,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 0,
+   "citers_replication_title": 2,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2130465135",
+   "doi": "10.1056/nejmoa0911123",
+   "title": "Anti-GD2 Antibody with GM-CSF, Interleukin-2, and Isotretinoin for Neuroblastoma",
+   "year": 2010,
+   "field": "Medicine",
+   "cites": 1957,
+   "p_values": [
+    "=0.01",
+    "=0.02"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2122865756",
+   "doi": "",
+   "title": "Effect of a self-management program on patients with chronic disease.",
+   "year": 2001,
+   "field": "Medicine",
+   "cites": 1953,
+   "p_values": [
+    "=0.05"
+   ],
+   "max_n_in_abstract": 613,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2037706551",
+   "doi": "10.2519/jospt.2006.2244",
+   "title": "Star Excursion Balance Test as a Predictor of Lower Extremity Injury in High School Basketball Players",
+   "year": 2006,
+   "field": "Medicine",
+   "cites": 1886,
+   "p_values": [
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 2,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2326289669",
+   "doi": "10.1056/nejm199607043350101",
+   "title": "The Effects of Supraphysiologic Doses of Testosterone on Muscle Size and Strength in Normal Men",
+   "year": 1996,
+   "field": "Medicine",
+   "cites": 1879,
+   "p_values": [
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2113353705",
+   "doi": "10.1200/jco.2006.06.7629",
+   "title": "Preoperative Radiotherapy With or Without Concurrent Fluorouracil and Leucovorin in T3-4 Rectal Cancers: Results of FFCD 9203",
+   "year": 2006,
+   "field": "Medicine",
+   "cites": 1877,
+   "p_values": [
+    "<0.05",
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": 733,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2139560403",
+   "doi": "10.1001/jama.294.15.1934",
+   "title": "Risk of Death With Atypical Antipsychotic Drug Treatment for Dementia: Meta-analysis of Randomized Placebo-Controlled Trials",
+   "year": 2005,
+   "field": "Medicine",
+   "cites": 1869,
+   "p_values": [
+    "=0.02",
+    "=0.01"
+   ],
+   "max_n_in_abstract": 3353,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2184656706",
+   "doi": "10.1152/jappl.2000.88.4.1321",
+   "title": "Aging of skeletal muscle: a 12-yr longitudinal study",
+   "year": 2000,
+   "field": "Medicine",
+   "cites": 1867,
+   "p_values": [
+    "<0.05",
+    "<0.05",
+    "=0.043"
+   ],
+   "max_n_in_abstract": 7,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2013759344",
+   "doi": "10.1001/jama.1996.03540030033028",
+   "title": "Sudden Death in Young Competitive Athletes: Clinical, Demographic, and Pathological Profiles",
+   "year": 1996,
+   "field": "Medicine",
+   "cites": 1858,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2143931350",
+   "doi": "10.2337/dc07-2046",
+   "title": "Breaks in Sedentary Time: Beneficial associations with metabolic risk",
+   "year": 2008,
+   "field": "Medicine",
+   "cites": 1845,
+   "p_values": [
+    "=0.026",
+    "=0.026",
+    "=0.029",
+    "=0.025"
+   ],
+   "max_n_in_abstract": 168,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2004872316",
+   "doi": "10.1161/01.str.32.4.1005",
+   "title": "Therapeutic Benefit of Intravenous Administration of Bone Marrow Stromal Cells After Cerebral Ischemia in Rats",
+   "year": 2001,
+   "field": "Biochem/Genetics/MolBio",
+   "cites": 1835,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 32,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2155480356",
+   "doi": "10.1086/315215",
+   "title": "Dengue Viremia Titer, Antibody Response Pattern, and Virus Serotype Correlate with Disease Severity",
+   "year": 2000,
+   "field": "Medicine",
+   "cites": 1828,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": 168,
+   "citers_replication_title": 44,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W1651383390",
+   "doi": "10.1056/nejm199503093321003",
+   "title": "Hemostatic Factors and the Risk of Myocardial Infarction or Sudden Death in Patients with Angina Pectoris",
+   "year": 1995,
+   "field": "Medicine",
+   "cites": 1824,
+   "p_values": [
+    "=0.01",
+    "=0.05",
+    "=0.02",
+    "=0.05"
+   ],
+   "max_n_in_abstract": 3043,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2096913799",
+   "doi": "10.1001/jama.2013.278040",
+   "title": "Menopausal Hormone Therapy and Health Outcomes During the Intervention and Extended Poststopping Phases of the Women\u2019s Health Initiative Randomized Trials",
+   "year": 2013,
+   "field": "Medicine",
+   "cites": 1809,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 10000,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2021256410",
+   "doi": "10.1056/nejmoa003013",
+   "title": "Nephrectomy Followed by Interferon Alfa-2b Compared with Interferon Alfa-2b Alone for Metastatic Renal-Cell Cancer",
+   "year": 2001,
+   "field": "Medicine",
+   "cites": 1806,
+   "p_values": [
+    "=0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2208931577",
+   "doi": "10.1001/jama.288.22.2859",
+   "title": "Paresis Acquired in the Intensive Care Unit A Prospective Multicenter Study",
+   "year": 2002,
+   "field": "Medicine",
+   "cites": 1803,
+   "p_values": [
+    "=0.03"
+   ],
+   "max_n_in_abstract": 95,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2159513257",
+   "doi": "10.1161/01.cir.0000077913.60364.d2",
+   "title": "Randomized, Double-Blind, Placebo-Controlled, Pilot Trial of Infliximab, a Chimeric Monoclonal Antibody to Tumor Necrosis Factor-\u03b1, in Patients With Moderate-to-Severe Heart Failure: Results of the Anti-TNF Therapy Against Congestive Heart failure (ATTACH) Trial",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 1801,
+   "p_values": [
+    "=0.013",
+    "=0.043"
+   ],
+   "max_n_in_abstract": 51,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2158057499",
+   "doi": "10.1056/nejmoa064278",
+   "title": "HDL Cholesterol, Very Low Levels of LDL Cholesterol, and Cardiovascular Events",
+   "year": 2007,
+   "field": "Medicine",
+   "cites": 1797,
+   "p_values": [
+    "=0.05",
+    "=0.03"
+   ],
+   "max_n_in_abstract": 9770,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W1983325630",
+   "doi": "10.1089/neu.2006.23.635",
+   "title": "Basso Mouse Scale for Locomotion Detects Differences in Recovery after Spinal Cord Injury in Five Common Mouse Strains",
+   "year": 2006,
+   "field": "Medicine",
+   "cites": 1786,
+   "p_values": [
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 2
+  },
+  {
+   "id": "https://openalex.org/W2098658501",
+   "doi": "10.1111/j.1530-0277.2007.00403.x",
+   "title": "AUDIT\u2010C as a Brief Screen for Alcohol Misuse in Primary Care",
+   "year": 2007,
+   "field": "Medicine",
+   "cites": 1765,
+   "p_values": [
+    "=0.04"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2038066162",
+   "doi": "10.1097/00005650-200111000-00008",
+   "title": "Chronic Disease Self-Management Program: 2-Year Health Status and Health Care Utilization Outcomes",
+   "year": 2001,
+   "field": "Medicine",
+   "cites": 1763,
+   "p_values": [
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2038883840",
+   "doi": "10.1249/01.mss.0000058441.94520.32",
+   "title": "The Yo-Yo Intermittent Recovery Test: Physiological Response, Reliability, and Validity",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 1725,
+   "p_values": [
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2123831918",
+   "doi": "10.1161/01.cir.0000031732.78052.81",
+   "title": "Urinary Albumin Excretion Predicts Cardiovascular and Noncardiovascular Mortality in General Population",
+   "year": 2002,
+   "field": "Medicine",
+   "cites": 1710,
+   "p_values": [
+    "=0.014"
+   ],
+   "max_n_in_abstract": 421,
+   "citers_replication_title": 3,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2101760255",
+   "doi": "10.1200/jco.2003.09.081",
+   "title": "Randomized Trial of Dose-Dense Versus Conventionally Scheduled and Sequential Versus Concurrent Combination Chemotherapy as Postoperative Adjuvant Treatment of Node-Positive Primary Breast Cancer: First Report of Intergroup Trial C9741/Cancer and Leukemia Group B Trial 9741",
+   "year": 2003,
+   "field": "Biochem/Genetics/MolBio",
+   "cites": 1702,
+   "p_values": [
+    "=0.01",
+    "=0.013"
+   ],
+   "max_n_in_abstract": 315,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2154447272",
+   "doi": "10.1056/nejmoa061752",
+   "title": "Endarterectomy versus Stenting in Patients with Symptomatic Severe Carotid Stenosis",
+   "year": 2006,
+   "field": "Medicine",
+   "cites": 1685,
+   "p_values": [
+    "=0.02"
+   ],
+   "max_n_in_abstract": 527,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2111232488",
+   "doi": "10.1172/jci118891",
+   "title": "Identification of targets of leptin action in rat hypothalamus.",
+   "year": 1996,
+   "field": "Neuroscience",
+   "cites": 1684,
+   "p_values": [
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 2
+  },
+  {
+   "id": "https://openalex.org/W2106643427",
+   "doi": "10.1113/jphysiol.2007.142109",
+   "title": "Similar metabolic adaptations during exercise after low volume sprint interval and traditional endurance training in humans",
+   "year": 2008,
+   "field": "Medicine",
+   "cites": 1684,
+   "p_values": [
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": 5,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W1973125755",
+   "doi": "10.1073/pnas.95.22.13290",
+   "title": "Glial reduction in the subgenual prefrontal cortex in mood disorders",
+   "year": 1998,
+   "field": "Medicine",
+   "cites": 1680,
+   "p_values": [
+    "=0.01",
+    "=0.01"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W1935824237",
+   "doi": "10.1200/jco.1999.17.5.1339",
+   "title": "Randomized Comparison of Fluorouracil Plus Cisplatin Versus Hydroxyurea as an Adjunct to Radiation Therapy in Stage IIB-IVA Carcinoma of the Cervix With Negative Para-Aortic Lymph Nodes: A Gynecologic Oncology Group and Southwest Oncology Group Study",
+   "year": 1999,
+   "field": "Medicine",
+   "cites": 1653,
+   "p_values": [
+    "=0.033",
+    "=0.018"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W4256202725",
+   "doi": "10.1056/nejm199808133390704",
+   "title": "Inhibition of Platelet Glycoprotein IIb/IIIa with Eptifibatide in Patients with Acute Coronary Syndromes",
+   "year": 1998,
+   "field": "Medicine",
+   "cites": 1650,
+   "p_values": [
+    "=0.04"
+   ],
+   "max_n_in_abstract": 10948,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2150638747",
+   "doi": "10.1158/0008-5472.can-04-1337",
+   "title": "Genetic Pathways to Glioblastoma: A population-based study",
+   "year": 2004,
+   "field": "Medicine",
+   "cites": 1648,
+   "p_values": [
+    "=0.0208"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2123398669",
+   "doi": "10.7326/0003-4819-134-12-200106190-00010",
+   "title": "The Effect of Fruit and Vegetable Intake on Risk for Coronary Heart Disease",
+   "year": 2001,
+   "field": "Medicine",
+   "cites": 1614,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": 251,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2406021639",
+   "doi": "10.1111/jcpp.12573",
+   "title": "The impact of nonverbal ability on prevalence and clinical presentation of language disorder: evidence from a population study",
+   "year": 2016,
+   "field": "Psychology",
+   "cites": 1606,
+   "p_values": [
+    "=0.05"
+   ],
+   "max_n_in_abstract": 12398,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2086978209",
+   "doi": "10.1212/wnl.52.7.1397",
+   "title": "Prediction of AD with MRI-based hippocampal volume in mild cognitive impairment",
+   "year": 1999,
+   "field": "Medicine",
+   "cites": 1605,
+   "p_values": [
+    "=0.015"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2123534406",
+   "doi": "10.1200/jco.2006.07.3049",
+   "title": "Correlation of Computed Tomography and Positron Emission Tomography in Patients With Metastatic Gastrointestinal Stromal Tumor Treated at a Single Institution With Imatinib Mesylate: Proposal of New Computed Tomography Response Criteria",
+   "year": 2007,
+   "field": "Medicine",
+   "cites": 1603,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": 40,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2132587590",
+   "doi": "10.1080/02640410050120078",
+   "title": "A multidisciplinary approach to talent identification in soccer",
+   "year": 2000,
+   "field": "Medicine",
+   "cites": 1591,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 15,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2107871522",
+   "doi": "10.1097/01.md.0000091181.93122.55",
+   "title": "Morbidity and Mortality in Systemic Lupus Erythematosus During a 10-Year Period: A Comparison of Early and Late Manifestations in a Cohort of 1,000 Patients",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 1579,
+   "p_values": [
+    "=0.045"
+   ],
+   "max_n_in_abstract": 1000,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2114505219",
+   "doi": "10.1158/1078-0432.ccr-14-0432",
+   "title": "Comprehensive Genomic Analysis Identifies Novel Subtypes and Targets of Triple-Negative Breast Cancer",
+   "year": 2015,
+   "field": "Biochem/Genetics/MolBio",
+   "cites": 1577,
+   "p_values": [
+    "=0.042",
+    "=0.039"
+   ],
+   "max_n_in_abstract": 114,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2895995041",
+   "doi": "10.2196/12106",
+   "title": "An Empathy-Driven, Conversational Artificial Intelligence Agent (Wysa) for Digital Mental Well-Being: Real-World Data Evaluation Mixed-Methods Study",
+   "year": 2018,
+   "field": "Psychology",
+   "cites": 1571,
+   "p_values": [
+    "=0.03"
+   ],
+   "max_n_in_abstract": 108,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2126781806",
+   "doi": "10.2337/diacare.26.11.3080",
+   "title": "The Treat-to-Target Trial: Randomized addition of glargine or human NPH insulin to oral therapy of type 2 diabetic patients",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 1570,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2100567246",
+   "doi": "10.1093/neuonc/5.2.79",
+   "title": "A phase 3 trial of local chemotherapy with biodegradable carmustine (BCNU) wafers (Gliadel wafers) in patients with primary malignant glioma",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 1555,
+   "p_values": [
+    "=0.03"
+   ],
+   "max_n_in_abstract": 32,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W1991385448",
+   "doi": "10.1161/01.str.0000073841.88563.e9",
+   "title": "Long-Term Angiographic Recurrences After Selective Endovascular Treatment of Aneurysms With Detachable Coils",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 1553,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 466,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W1991993391",
+   "doi": "10.1212/01.wnl.0000073623.84147.a8",
+   "title": "Subacute meningoencephalitis in a subset of patients with AD after A\u03b242 immunization",
+   "year": 2003,
+   "field": "Neuroscience",
+   "cites": 1539,
+   "p_values": [
+    "=0.02"
+   ],
+   "max_n_in_abstract": 18,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2097903769",
+   "doi": "10.1056/nejmoa021735",
+   "title": "A Randomized Trial of Aspirin to Prevent Colorectal Adenomas",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 1539,
+   "p_values": [
+    "=0.04"
+   ],
+   "max_n_in_abstract": 1121,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 2
+  },
+  {
+   "id": "https://openalex.org/W1966368391",
+   "doi": "10.1056/nejm199505043321804",
+   "title": "Increase in Circulating Products of Lipid Peroxidation (F2-Isoprostanes) in Smokers \u2014 Smoking as a Cause of Oxidative Damage",
+   "year": 1995,
+   "field": "Medicine",
+   "cites": 1532,
+   "p_values": [
+    "=0.02",
+    "=0.03",
+    "=0.03",
+    "=0.02"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 2
+  },
+  {
+   "id": "https://openalex.org/W2150103989",
+   "doi": "10.1073/pnas.1432929100",
+   "title": "Mesenchymal stem cell engraftment in lung is enhanced in response to bleomycin exposure and ameliorates its fibrotic effects",
+   "year": 2003,
+   "field": "Biochem/Genetics/MolBio",
+   "cites": 1531,
+   "p_values": [
+    "=0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 3,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2171086243",
+   "doi": "10.1001/jama.2010.594",
+   "title": "Annual High-Dose Oral Vitamin D and Falls and Fractures in Older Women: A Randomized Controlled Trial",
+   "year": 2010,
+   "field": "Medicine",
+   "cites": 1521,
+   "p_values": [
+    "=0.03",
+    "=0.047",
+    "=0.02"
+   ],
+   "max_n_in_abstract": 837,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2154541870",
+   "doi": "10.2106/00004623-200004000-00006",
+   "title": "The Results of Repair of Massive Tears of the Rotator Cuff*\u2020",
+   "year": 2000,
+   "field": "Medicine",
+   "cites": 1520,
+   "p_values": [
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2147837919",
+   "doi": "10.1001/archpedi.153.4.409",
+   "title": "Reducing Obesity via a School-Based Interdisciplinary Intervention Among Youth: Planet Health",
+   "year": 1999,
+   "field": "Medicine",
+   "cites": 1517,
+   "p_values": [
+    "=0.03",
+    "=0.04",
+    "=0.02"
+   ],
+   "max_n_in_abstract": 7,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2066040529",
+   "doi": "10.1097/01.sla.0000141198.92114.f6",
+   "title": "Rescue Surgery for Unresectable Colorectal Liver Metastases Downstaged by Chemotherapy: A Model to Predict Long-term Survival",
+   "year": 2004,
+   "field": "Medicine",
+   "cites": 1511,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": 1439,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2162313061",
+   "doi": "10.1200/jco.2000.18.1.136",
+   "title": "Phase III Multicenter Randomized Trial of Oxaliplatin Added to Chronomodulated Fluorouracil\u2013Leucovorin as First-Line Treatment of Metastatic Colorectal Cancer",
+   "year": 2000,
+   "field": "Medicine",
+   "cites": 1509,
+   "p_values": [
+    "=0.048"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 2
+  },
+  {
+   "id": "https://openalex.org/W2804570339",
+   "doi": "10.1056/nejmoa1800410",
+   "title": "Clopidogrel and Aspirin in Acute Ischemic Stroke and High-Risk TIA",
+   "year": 2018,
+   "field": "Medicine",
+   "cites": 1491,
+   "p_values": [
+    "=0.02",
+    "=0.02"
+   ],
+   "max_n_in_abstract": 4881,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2041464573",
+   "doi": "10.1046/j.1365-2621.2002.00552.x",
+   "title": "Anti-oxidant activity and total phenolic content of some Asian vegetables",
+   "year": 2002,
+   "field": "Medicine",
+   "cites": 1485,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2137646952",
+   "doi": "10.1093/gerona/57.5.m326",
+   "title": "Relationship of Interleukin-6 and Tumor Necrosis Factor- With Muscle Mass and Muscle Strength in Elderly Men and Women: The Health ABC Study",
+   "year": 2002,
+   "field": "Medicine",
+   "cites": 1483,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2156260257",
+   "doi": "10.1074/jbc.c200251200",
+   "title": "Disruption of Adiponectin Causes Insulin Resistance and Neointimal Formation",
+   "year": 2002,
+   "field": "Medicine",
+   "cites": 1481,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W2162249283",
+   "doi": "10.1001/jamainternmed.2013.3728",
+   "title": "HIV Infection and the Risk of Acute Myocardial Infarction",
+   "year": 2013,
+   "field": "Medicine",
+   "cites": 1477,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 459,
+   "citers_replication_title": 2,
+   "citers_failed_replication": 2
+  },
+  {
+   "id": "https://openalex.org/W1981378561",
+   "doi": "10.7326/0003-4819-142-4-200502150-00005",
+   "title": "The Effects of a Smoking Cessation Intervention on 14.5-Year Mortality: A Randomized Clinical Trial",
+   "year": 2005,
+   "field": "Medicine",
+   "cites": 1470,
+   "p_values": [
+    "=0.03"
+   ],
+   "max_n_in_abstract": 731,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2106937897",
+   "doi": "10.1002/hep.23312",
+   "title": "Diagnosis of Fibrosis and Cirrhosis Using Liver Stiffness Measurement in Nonalcoholic Fatty Liver Disease",
+   "year": 2009,
+   "field": "Medicine",
+   "cites": 1464,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2064212981",
+   "doi": "10.1016/s0006-3223(96)00162-x",
+   "title": "Magnetic resonance imaging-based measurement of hippocampal volume in posttraumatic stress disorder related to childhood physical and sexual abuse\u2014a preliminary report",
+   "year": 1997,
+   "field": "Psychology",
+   "cites": 1456,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 17,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2140594985",
+   "doi": "10.1097/01.anes.0000344728.34332.5d",
+   "title": "Early Exposure to Anesthesia and Learning Disabilities in a Population-based Birth Cohort",
+   "year": 2009,
+   "field": "Neuroscience",
+   "cites": 1448,
+   "p_values": [
+    "=0.016"
+   ],
+   "max_n_in_abstract": 5357,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 3
+  },
+  {
+   "id": "https://openalex.org/W2049289092",
+   "doi": "10.1097/00000542-199704000-00014",
+   "title": "Bispectral Analysis Measures Sedation and Memory Effects of Propofol, Midazolam, Isoflurane, and Alfentanil in Healthy Volunteers",
+   "year": 1997,
+   "field": "Medicine",
+   "cites": 1434,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 2
+  },
+  {
+   "id": "https://openalex.org/W2163627712",
+   "doi": "10.1001/jama.289.21.joc30885",
+   "title": "Clinical Features and Short-term Outcomes of 144 Patients With SARS in the Greater Toronto Area",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 1432,
+   "p_values": [
+    "=0.01",
+    "=0.03"
+   ],
+   "max_n_in_abstract": 144,
+   "citers_replication_title": 11,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2135771073",
+   "doi": "10.1212/01.wnl.0000219668.47116.e6",
+   "title": "Neuropathology of older persons without cognitive impairment from two community-based studies",
+   "year": 2006,
+   "field": "Medicine",
+   "cites": 1431,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2138508372",
+   "doi": "10.1158/1078-0432.ccr-04-0744",
+   "title": "Phase I Clinical Trial of Oral Curcumin: Biomarkers of systemic activity and compliance",
+   "year": 2004,
+   "field": "Biochem/Genetics/MolBio",
+   "cites": 1431,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2127640925",
+   "doi": "10.1056/nejmoa0808268",
+   "title": "Chemotherapy, Bevacizumab, and Cetuximab in Metastatic Colorectal Cancer",
+   "year": 2009,
+   "field": "Medicine",
+   "cites": 1425,
+   "p_values": [
+    "=0.01"
+   ],
+   "max_n_in_abstract": 755,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2128764603",
+   "doi": "10.1164/rccm.200911-1746oc",
+   "title": "Obstructive Sleep Apnea\u2013Hypopnea and Incident Stroke: The Sleep Heart Health Study",
+   "year": 2010,
+   "field": "Medicine",
+   "cites": 1425,
+   "p_values": [
+    "=0.016"
+   ],
+   "max_n_in_abstract": 5422,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W4245700753",
+   "doi": "10.1001/archpsyc.64.5.566",
+   "title": "Prevalence, Correlates, Disability, and Comorbidity of DSM-IV Drug Abuse and Dependence in the United States: Results From the National Epidemiologic Survey on Alcohol and Related Conditions",
+   "year": 2007,
+   "field": "Medicine",
+   "cites": 1422,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 43093,
+   "citers_replication_title": 3,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2134108978",
+   "doi": "10.1001/archpsyc.61.11.1107",
+   "title": "Nicotine Dependence and Psychiatric Disorders in the United States: Results From the National Epidemiologic Survey on Alcohol and RelatedConditions",
+   "year": 2004,
+   "field": "Medicine",
+   "cites": 1416,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 43,
+   "citers_replication_title": 7,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2023899218",
+   "doi": "10.1001/archneur.61.5.661",
+   "title": "Diabetes Mellitus and Risk of Alzheimer Disease and Decline in Cognitive Function",
+   "year": 2004,
+   "field": "Medicine",
+   "cites": 1413,
+   "p_values": [
+    "=0.02"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2024493505",
+   "doi": "10.1111/1475-6773.00149",
+   "title": "The Contribution of Primary Care Systems to Health Outcomes within Organization for Economic Cooperation and Development (OECD) Countries, 1970\u20131998",
+   "year": 2003,
+   "field": "Medicine",
+   "cites": 1408,
+   "p_values": [
+    "<0.05"
+   ],
+   "max_n_in_abstract": 504,
+   "citers_replication_title": 1,
+   "citers_failed_replication": 0
+  },
+  {
+   "id": "https://openalex.org/W2144829197",
+   "doi": "10.1152/jappl.1999.86.3.1032",
+   "title": "Influence of body temperature on the development of fatigue during prolonged exercise in the heat",
+   "year": 1999,
+   "field": "Medicine",
+   "cites": 1407,
+   "p_values": [
+    "<0.05",
+    "<0.05",
+    "<0.05"
+   ],
+   "max_n_in_abstract": null,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 1
+  },
+  {
+   "id": "https://openalex.org/W1917632054",
+   "doi": "10.1200/jco.2000.18.1.158",
+   "title": "Randomized Phase III Study of Temozolomide Versus Dacarbazine in the Treatment of Patients With Advanced Metastatic Malignant Melanoma",
+   "year": 2000,
+   "field": "Medicine",
+   "cites": 1405,
+   "p_values": [
+    "=0.012"
+   ],
+   "max_n_in_abstract": 305,
+   "citers_replication_title": 0,
+   "citers_failed_replication": 0
+  }
+ ]
+}

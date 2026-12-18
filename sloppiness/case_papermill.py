@@ -117,13 +117,25 @@ def main():
         res[f"recall_future_mills_at_top{round(100*(1-q))}pct_of_background"] = float((ts >= thr).mean())
     feats = np.array(vec.get_feature_names_out()); coef = clf.coef_[0]
     res["top_terms"] = list(feats[np.argsort(-coef)[:40]])
-    # candidates: top-scoring, still not retracted
+    # candidates: top-scoring, still not retracted, with the evidence behind each score:
+    # the 3 most similar retracted paper-mill papers (cosine similarity of title+abstract)
+    # and the words that pushed the score up most
+    Xp, Xb = X[:len(pos)], X[len(pos):]
     cands = []
     for i in order[:1000]:
         w = bg_train[i]
         if doi(w) in anyret: continue
         src = ((w.get("primary_location") or {}).get("source") or {}).get("display_name")
-        cands.append({"score": round(float(oof[i]), 3), "doi": doi(w), "year": w["publication_year"], "journal": src, "title": w["title"]})
+        sims = (Xp @ Xb[i].T).toarray().ravel()
+        nn = np.argsort(-sims)[:3]
+        row = Xb[i].tocoo()
+        contrib = sorted(zip(row.col, row.data * coef[row.col]), key=lambda t: -t[1])[:8]
+        c = {"score": round(float(oof[i]), 3), "doi": doi(w), "year": w["publication_year"], "journal": src, "title": w["title"],
+             "top_words": "; ".join(feats[j] for j, v in contrib if v > 0)}
+        for k, j in enumerate(nn, 1):
+            c[f"similar_retracted_{k}_doi"] = doi(pos[j]); c[f"similar_retracted_{k}_sim"] = round(float(sims[j]), 2)
+            c[f"similar_retracted_{k}_title"] = pos[j]["title"]
+        cands.append(c)
     res["unretracted_candidates_in_top1000"] = len(cands)
     jc = {}
     for c in cands: jc[c["journal"]] = jc.get(c["journal"], 0) + 1

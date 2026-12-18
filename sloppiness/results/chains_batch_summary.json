@@ -1,0 +1,2027 @@
+{
+ "totals": {
+  "direct": 1202,
+  "chains3": 12,
+  "chains4plus": 0,
+  "relay": 11,
+  "relay_after": 5,
+  "relay_after_silent": 5,
+  "papers": 94,
+  "with_any_chain": 8,
+  "with_silent_relay": 5
+ },
+ "rows": [
+  {
+   "id": "W1855443516",
+   "label": "Concentration-dependent toxicity of iron oxide nanoparticles mediated by increased oxidative stress (2010)",
+   "doi": "10.2147/ijn.s13244",
+   "retracted": 2022,
+   "cites": 535,
+   "terms": [
+    "iron",
+    "toxicity",
+    "nanoparticles",
+    "Concentration-dependent"
+   ],
+   "direct": 9,
+   "chains3": 2,
+   "chains4plus": 0,
+   "relay": 2,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W2101671662",
+   "label": "A Ligand-Gated Association between Cytoplasmic Domains of UNC5 and DCC Family Receptors Converts Netrin-Induced Growth Cone Attraction to Repulsion (1999)",
+   "doi": "10.1016/s0092-8674(00)80804-1",
+   "retracted": 2023,
+   "cites": 758,
+   "terms": [
+    "UNC5",
+    "DCC",
+    "Netrin-Induced",
+    "Repulsion"
+   ],
+   "direct": 63,
+   "chains3": 4,
+   "chains4plus": 0,
+   "relay": 4,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W2108733083",
+   "label": "An enhanced transient expression system in plants based on suppression of gene silencing by the p19 protein of tomato bushy stunt virus (2003)",
+   "doi": "10.1046/j.1365-313x.2003.01676.x",
+   "retracted": 2015,
+   "cites": 2048,
+   "terms": [
+    "bushy",
+    "stunt",
+    "p19",
+    "tomato"
+   ],
+   "direct": 46,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W2140607197",
+   "label": "Hypoxia-inducible Factor 1 (HIF-1) Promotes Extracellular Matrix Remodeling under Hypoxic Conditions by Inducing P4HA1, P4HA2, and PLOD2 Expression in Fibroblasts (2013)",
+   "doi": "10.1074/jbc.m112.442939",
+   "retracted": 2023,
+   "cites": 515,
+   "terms": [
+    "P4HA1",
+    "P4HA2",
+    "PLOD2",
+    "HIF-1"
+   ],
+   "direct": 28,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W2802565200",
+   "label": "Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality (2018)",
+   "doi": "10.1056/nejmoa1712231",
+   "retracted": 2020,
+   "cites": 561,
+   "terms": [
+    "Blood-Pressure",
+    "Clinic",
+    "Ambulatory",
+    "Measurements"
+   ],
+   "direct": 13,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W1593145356",
+   "label": "The hypoxic cancer secretome induces pre-metastatic bone lesions through lysyl oxidase (2015)",
+   "doi": "10.1038/nature14492",
+   "retracted": 2023,
+   "cites": 558,
+   "terms": [
+    "lysyl",
+    "pre-metastatic",
+    "secretome",
+    "hypoxic"
+   ],
+   "direct": 9,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1769686661",
+   "label": "Regression of human metastatic renal cell carcinoma after vaccination with tumor cell\u2013dendritic cell hybrids (2000)",
+   "doi": "10.1038/73193",
+   "retracted": 2003,
+   "cites": 695,
+   "terms": [
+    "hybrids",
+    "vaccination",
+    "Regression",
+    "dendritic"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1957642752",
+   "label": "Molecular characterization of LC3-associated phagocytosis reveals distinct roles for Rubicon, NOX2 and autophagy proteins (2015)",
+   "doi": "10.1038/ncb3192",
+   "retracted": 2024,
+   "cites": 794,
+   "terms": [
+    "LC3-associated",
+    "Rubicon",
+    "NOX2",
+    "phagocytosis"
+   ],
+   "direct": 24,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1964817578",
+   "label": "Hierarchical Organization of Guidance Receptors: Silencing of Netrin Attraction by Slit Through a Robo/DCC Receptor Complex (2001)",
+   "doi": "10.1126/science.1058445",
+   "retracted": 2023,
+   "cites": 694,
+   "terms": [
+    "Robo",
+    "Netrin",
+    "DCC",
+    "Slit"
+   ],
+   "direct": 41,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1965827991",
+   "label": "Mitochondrial Autophagy Is an HIF-1-dependent Adaptive Metabolic Response to Hypoxia (2008)",
+   "doi": "10.1074/jbc.m800102200",
+   "retracted": 2023,
+   "cites": 1733,
+   "terms": [
+    "HIF-1-dependent",
+    "Adaptive",
+    "Hypoxia",
+    "Autophagy"
+   ],
+   "direct": 12,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1966242613",
+   "label": "Predictive Validity of a Medication Adherence Measure in an Outpatient Setting (2008)",
+   "doi": "10.1111/j.1751-7176.2008.07572.x",
+   "retracted": 2023,
+   "cites": 4005,
+   "terms": [
+    "Outpatient",
+    "Adherence",
+    "Medication",
+    "Setting"
+   ],
+   "direct": 5,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1970590929",
+   "label": "Purification and ex vivo expansion of postnatal human marrow mesodermal progenitor cells (2001)",
+   "doi": "10.1182/blood.v98.9.2615",
+   "retracted": 2009,
+   "cites": 1308,
+   "terms": [
+    "mesodermal",
+    "Purification",
+    "postnatal",
+    "expansion"
+   ],
+   "direct": 0,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1978944350",
+   "label": "A Pleiotropically Acting MicroRNA, miR-31, Inhibits Breast Cancer Metastasis (2009)",
+   "doi": "10.1016/j.cell.2009.03.047",
+   "retracted": 2015,
+   "cites": 855,
+   "terms": [
+    "miR-31",
+    "Pleiotropically",
+    "Acting",
+    "MicroRNA"
+   ],
+   "direct": 0,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1982535740",
+   "label": "MicroRNA-221/222 Negatively Regulates Estrogen Receptor\u03b1 and Is Associated with Tamoxifen Resistance in Breast Cancer (2008)",
+   "doi": "10.1074/jbc.m806041200",
+   "retracted": 2016,
+   "cites": 543,
+   "terms": [
+    "222",
+    "Tamoxifen",
+    "Estrogen",
+    "Negatively"
+   ],
+   "direct": 20,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1985634754",
+   "label": "Methyl-CpG Binding Protein MBD1 Couples Histone H3 Methylation at Lysine 9 by SETDB1 to DNA Replication and Chromatin Assembly (2004)",
+   "doi": "10.1016/j.molcel.2004.06.043",
+   "retracted": 2019,
+   "cites": 621,
+   "terms": [
+    "MBD1",
+    "SETDB1",
+    "Methyl-CpG",
+    "Couples"
+   ],
+   "direct": 8,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1989829234",
+   "label": "Cockayne Syndrome A and B Proteins Differentially Regulate Recruitment of Chromatin Remodeling and Repair Factors to Stalled RNA Polymerase II In Vivo (2006)",
+   "doi": "10.1016/j.molcel.2006.06.029",
+   "retracted": 2021,
+   "cites": 505,
+   "terms": [
+    "Cockayne",
+    "Stalled",
+    "Remodeling",
+    "Chromatin"
+   ],
+   "direct": 9,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1993932802",
+   "label": "Microtubule-associated protein 1 light chain 3 alpha (LC3)-associated phagocytosis is required for the efficient clearance of dead cells (2011)",
+   "doi": "10.1073/pnas.1113421108",
+   "retracted": 2025,
+   "cites": 708,
+   "terms": [
+    "-associated",
+    "LC3",
+    "dead",
+    "phagocytosis"
+   ],
+   "direct": 82,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1999251458",
+   "label": "Hypoxia-inducible factors are required for chemotherapy resistance of breast cancer stem cells (2014)",
+   "doi": "10.1073/pnas.1421438111",
+   "retracted": 2022,
+   "cites": 493,
+   "terms": [
+    "Hypoxia-inducible",
+    "chemotherapy",
+    "required",
+    "stem"
+   ],
+   "direct": 12,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1999312756",
+   "label": "Design of curcumin-loaded PLGA nanoparticles formulation with enhanced cellular uptake, and increased bioactivity in vitro and superior bioavailability in vivo (2009)",
+   "doi": "10.1016/j.bcp.2009.09.003",
+   "retracted": 2016,
+   "cites": 655,
+   "terms": [
+    "PLGA",
+    "bioactivity",
+    "bioavailability",
+    "formulation"
+   ],
+   "direct": 7,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2000131570",
+   "label": "Worlds Apart? The Reception of Genetically Modified Foods in Europe and the U.S. (1999)",
+   "doi": "10.1126/science.285.5426.384",
+   "retracted": 2000,
+   "cites": 695,
+   "terms": [
+    "Apart",
+    "Reception",
+    "Worlds",
+    "Foods"
+   ],
+   "direct": 0,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2001044397",
+   "label": "Multiple Atherosclerotic Plaque Rupture in Acute Coronary Syndrome: A Three-Vessel Intravascular Ultrasound Study (2002)",
+   "doi": "10.1161/01.cir.0000025609.13806.31",
+   "retracted": 2012,
+   "cites": 741,
+   "terms": [
+    "Three-Vessel",
+    "Intravascular",
+    "Rupture",
+    "Plaque"
+   ],
+   "direct": 4,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2002021255",
+   "label": "Synergistic Activation of Estrogen Receptor with Combinations of Environmental Chemicals (1996)",
+   "doi": "10.1126/science.272.5267.1489",
+   "retracted": 1997,
+   "cites": 562,
+   "terms": [
+    "Synergistic",
+    "Chemicals",
+    "Estrogen",
+    "Combinations"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2004941068",
+   "label": "Acriflavine inhibits HIF-1 dimerization, tumor growth, and vascularization (2009)",
+   "doi": "10.1073/pnas.0909353106",
+   "retracted": 2023,
+   "cites": 498,
+   "terms": [
+    "Acriflavine",
+    "HIF-1",
+    "dimerization",
+    "vascularization"
+   ],
+   "direct": 37,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2010023860",
+   "label": "Selective killing of cancer cells by a small molecule targeting the stress response to ROS (2011)",
+   "doi": "10.1038/nature10167",
+   "retracted": 2018,
+   "cites": 1094,
+   "terms": [
+    "ROS",
+    "killing",
+    "targeting",
+    "small"
+   ],
+   "direct": 7,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2012300945",
+   "label": "BRCA1 Required for Transcription-Coupled Repair of Oxidative DNA Damage (1998)",
+   "doi": "10.1126/science.281.5379.1009",
+   "retracted": 2003,
+   "cites": 543,
+   "terms": [
+    "BRCA1",
+    "Repair",
+    "Damage",
+    "Oxidative"
+   ],
+   "direct": 7,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W2017165733",
+   "label": "Bacterial persistence by RNA endonucleases (2011)",
+   "doi": "10.1073/pnas.1100186108",
+   "retracted": 2018,
+   "cites": 556,
+   "terms": [
+    "endonucleases",
+    "persistence",
+    "RNA",
+    "Bacterial"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2024182816",
+   "label": "Activation of the AMP-activated Protein Kinase by the Anti-diabetic Drug Metformin in Vivo. Role of mitochondrial reactive nitrogen species (2004)",
+   "doi": "10.1074/jbc.m404421200",
+   "retracted": 2019,
+   "cites": 529,
+   "terms": [
+    "Anti-diabetic",
+    "nitrogen",
+    "AMP-activated",
+    "Metformin"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2032489408",
+   "label": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation (2012)",
+   "doi": "10.1021/am300292v",
+   "retracted": 2019,
+   "cites": 796,
+   "terms": [
+    "ZnO",
+    "Bandages",
+    "Microporous",
+    "Nano"
+   ],
+   "direct": 10,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2033363278",
+   "label": "Lysyl oxidase is essential for hypoxia-induced metastasis (2006)",
+   "doi": "10.1038/nature04695",
+   "retracted": 2020,
+   "cites": 1472,
+   "terms": [
+    "Lysyl",
+    "oxidase",
+    "hypoxia-induced",
+    "essential"
+   ],
+   "direct": 38,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2033464993",
+   "label": "Cellular APOBEC3G restricts HIV-1 infection in resting CD4+ T cells (2005)",
+   "doi": "10.1038/nature03493",
+   "retracted": 2010,
+   "cites": 502,
+   "terms": [
+    "APOBEC3G",
+    "HIV-1",
+    "CD4",
+    "resting"
+   ],
+   "direct": 21,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2035159051",
+   "label": "DNA barcoding detects contamination and substitution in North American herbal products (2013)",
+   "doi": "10.1186/1741-7015-11-222",
+   "retracted": 2024,
+   "cites": 531,
+   "terms": [
+    "barcoding",
+    "detects",
+    "herbal",
+    "contamination"
+   ],
+   "direct": 5,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2035844407",
+   "label": "MicroRNA signatures of tumor-derived exosomes as diagnostic biomarkers of ovarian cancer (2008)",
+   "doi": "10.1016/j.ygyno.2008.04.033",
+   "retracted": 2023,
+   "cites": 2555,
+   "terms": [
+    "tumor-derived",
+    "signatures",
+    "exosomes",
+    "ovarian"
+   ],
+   "direct": 18,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2042103706",
+   "label": "Effect of vitamin and trace-element supplementation on immune responses and infection in elderly subjects (1992)",
+   "doi": "10.1016/0140-6736(92)93151-c",
+   "retracted": 2016,
+   "cites": 588,
+   "terms": [
+    "trace-element",
+    "supplementation",
+    "vitamin",
+    "immune"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2044161294",
+   "label": "Non-blinking semiconductor nanocrystals (2009)",
+   "doi": "10.1038/nature08072",
+   "retracted": 2015,
+   "cites": 734,
+   "terms": [
+    "Non-blinking",
+    "semiconductor",
+    "nanocrystals"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2045117117",
+   "label": "Rescue of the spinal muscular atrophy phenotype in a mouse model by early postnatal delivery of SMN (2010)",
+   "doi": "10.1038/nbt.1610",
+   "retracted": 2022,
+   "cites": 766,
+   "terms": [
+    "SMN",
+    "Rescue",
+    "muscular",
+    "postnatal"
+   ],
+   "direct": 7,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2045855955",
+   "label": "APP binds DR6 to trigger axon pruning and neuron death via distinct caspases (2009)",
+   "doi": "10.1038/nature07767",
+   "retracted": 2023,
+   "cites": 1225,
+   "terms": [
+    "DR6",
+    "pruning",
+    "APP",
+    "axon"
+   ],
+   "direct": 40,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2052606906",
+   "label": "Ammonia synthesis by N 2 and steam electrolysis in molten hydroxide suspensions of nanoscale Fe 2 O 3 (2014)",
+   "doi": "10.1126/science.1254234",
+   "retracted": 2020,
+   "cites": 795,
+   "terms": [
+    "molten",
+    "hydroxide",
+    "steam",
+    "Ammonia"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2054939637",
+   "label": "Generation of pluripotent stem cells from adult human testis (2008)",
+   "doi": "10.1038/nature07404",
+   "retracted": 2014,
+   "cites": 546,
+   "terms": [
+    "testis",
+    "pluripotent",
+    "Generation",
+    "adult"
+   ],
+   "direct": 8,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2055969761",
+   "label": "Age Related Changes in NAD+ Metabolism Oxidative Stress and Sirt1 Activity in Wistar Rats (2011)",
+   "doi": "10.1371/journal.pone.0019194",
+   "retracted": 2024,
+   "cites": 645,
+   "terms": [
+    "Wistar",
+    "Sirt1",
+    "NAD",
+    "Rats"
+   ],
+   "direct": 10,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2063905114",
+   "label": "Identification of a Novel Gammaretrovirus in Prostate Tumors of Patients Homozygous for R462Q RNASEL Variant (2006)",
+   "doi": "10.1371/journal.ppat.0020025",
+   "retracted": 2012,
+   "cites": 608,
+   "terms": [
+    "Gammaretrovirus",
+    "R462Q",
+    "RNASEL",
+    "Homozygous"
+   ],
+   "direct": 14,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2072594041",
+   "label": "Changes in Energy Balance and Body Composition at Menopause: A Controlled Longitudinal Study (1995)",
+   "doi": "10.7326/0003-4819-123-9-199511010-00005",
+   "retracted": 2003,
+   "cites": 633,
+   "terms": [
+    "Menopause",
+    "Balance",
+    "Energy",
+    "Composition"
+   ],
+   "direct": 0,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2075481535",
+   "label": "A specific amyloid-\u03b2 protein assembly in the brain impairs memory (2006)",
+   "doi": "10.1038/nature04533",
+   "retracted": 2024,
+   "cites": 3141,
+   "terms": [
+    "impairs",
+    "assembly",
+    "amyloid-\u03b2",
+    "memory"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2077608361",
+   "label": "Brain hydrogen sulfide is severely decreased in Alzheimer's disease (2002)",
+   "doi": "10.1016/s0006-291x(02)00422-9",
+   "retracted": 2005,
+   "cites": 864,
+   "terms": [
+    "severely",
+    "sulfide",
+    "hydrogen",
+    "Alzheimer"
+   ],
+   "direct": 3,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2094303590",
+   "label": "Structure of MsbA from E. coli: A Homolog of the Multidrug Resistance ATP Binding Cassette (ABC) Transporters (2001)",
+   "doi": "10.1126/science.293.5536.1793",
+   "retracted": 2006,
+   "cites": 752,
+   "terms": [
+    "MsbA",
+    "Cassette",
+    "ABC",
+    "ATP"
+   ],
+   "direct": 4,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2097679827",
+   "label": "Patient-Specific Embryonic Stem Cells Derived from Human SCNT Blastocysts (2005)",
+   "doi": "10.1126/science.1112286",
+   "retracted": 2006,
+   "cites": 532,
+   "terms": [
+    "SCNT",
+    "Blastocysts",
+    "Embryonic",
+    "Derived"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2100948166",
+   "label": "Proapoptotic BAX and BAK Modulate the Unfolded Protein Response by a Direct Interaction with IRE1\u03b1 (2006)",
+   "doi": "10.1126/science.1123480",
+   "retracted": 2024,
+   "cites": 752,
+   "terms": [
+    "IRE1\u03b1",
+    "Proapoptotic",
+    "BAK",
+    "Unfolded"
+   ],
+   "direct": 11,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2102744645",
+   "label": "Novel Role of gp91 phox -Containing NAD(P)H Oxidase in Vascular Endothelial Growth Factor\u2013Induced Signaling and Angiogenesis (2002)",
+   "doi": "10.1161/01.res.0000046227.65158.f8",
+   "retracted": 2014,
+   "cites": 519,
+   "terms": [
+    "gp91",
+    "phox",
+    "-Containing",
+    "NAD"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2103743117",
+   "label": "Probing the MicroRNA and Small Interfering RNA Pathways with Virus-Encoded Suppressors of RNA Silencing (2004)",
+   "doi": "10.1105/tpc.020719",
+   "retracted": 2015,
+   "cites": 529,
+   "terms": [
+    "Virus-Encoded",
+    "Probing",
+    "Silencing",
+    "Interfering"
+   ],
+   "direct": 0,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2104584321",
+   "label": "Betatrophin: A Hormone that Controls Pancreatic \u03b2 Cell Proliferation (2013)",
+   "doi": "10.1016/j.cell.2013.04.008",
+   "retracted": 2017,
+   "cites": 504,
+   "terms": [
+    "Betatrophin",
+    "Proliferation",
+    "Hormone",
+    "Pancreatic"
+   ],
+   "direct": 33,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2107515803",
+   "label": "Genomic signatures to guide the use of chemotherapeutics (2006)",
+   "doi": "10.1038/nm1491",
+   "retracted": 2011,
+   "cites": 610,
+   "terms": [
+    "signatures",
+    "guide",
+    "chemotherapeutics",
+    "Genomic"
+   ],
+   "direct": 5,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2114789645",
+   "label": "Pericyte loss influences Alzheimer-like neurodegeneration in mice (2013)",
+   "doi": "10.1038/ncomms3932",
+   "retracted": 2024,
+   "cites": 628,
+   "terms": [
+    "Pericyte",
+    "neurodegeneration",
+    "loss",
+    "Alzheimer-like"
+   ],
+   "direct": 29,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2116397695",
+   "label": "Clinical transplantation of a tissue-engineered airway (2008)",
+   "doi": "10.1016/s0140-6736(08)61598-6",
+   "retracted": 2023,
+   "cites": 1596,
+   "terms": [
+    "tissue-engineered",
+    "airway",
+    "transplantation"
+   ],
+   "direct": 9,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2117847125",
+   "label": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children (1998)",
+   "doi": "10.1016/s0140-6736(97)11096-0",
+   "retracted": 2010,
+   "cites": 3602,
+   "terms": [
+    "Ileal-lymphoid-nodular",
+    "non-specific",
+    "pervasive",
+    "hyperplasia"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2121277505",
+   "label": "A Genomic Strategy to Refine Prognosis in Early-Stage Non\u2013Small-Cell Lung Cancer (2006)",
+   "doi": "10.1056/nejmoa060467",
+   "retracted": 2011,
+   "cites": 606,
+   "terms": [
+    "Refine",
+    "Early-Stage",
+    "Small-Cell",
+    "Non"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2124536696",
+   "label": "Characterization of enhanced antibacterial effects of novel silver nanoparticles (2007)",
+   "doi": "10.1088/0957-4484/18/22/225103",
+   "retracted": 2023,
+   "cites": 1752,
+   "terms": [
+    "silver",
+    "antibacterial",
+    "nanoparticles",
+    "enhanced"
+   ],
+   "direct": 8,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2126983686",
+   "label": "Signing at the beginning makes ethics salient and decreases dishonest self-reports in comparison to signing at the end (2012)",
+   "doi": "10.1073/pnas.1209746109",
+   "retracted": 2021,
+   "cites": 517,
+   "terms": [
+    "Signing",
+    "dishonest",
+    "salient",
+    "beginning"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2132735690",
+   "label": "Cardiac stem cells in patients with ischaemic cardiomyopathy (SCIPIO): initial results of a randomised phase 1 trial (2011)",
+   "doi": "10.1016/s0140-6736(11)61590-0",
+   "retracted": 2019,
+   "cites": 1401,
+   "terms": [
+    "SCIPIO",
+    "ischaemic",
+    "cardiomyopathy",
+    "initial"
+   ],
+   "direct": 3,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2135110328",
+   "label": "Visfatin: A Protein Secreted by Visceral Fat That Mimics the Effects of Insulin (2004)",
+   "doi": "10.1126/science.1097243",
+   "retracted": 2007,
+   "cites": 2201,
+   "terms": [
+    "Visfatin",
+    "Mimics",
+    "Secreted",
+    "Visceral"
+   ],
+   "direct": 42,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2135133274",
+   "label": "(p)ppGpp Controls Bacterial Persistence by Stochastic Induction of Toxin-Antitoxin Activity (2013)",
+   "doi": "10.1016/j.cell.2013.07.048",
+   "retracted": 2018,
+   "cites": 511,
+   "terms": [
+    "ppGpp",
+    "Toxin-Antitoxin",
+    "Stochastic",
+    "Induction"
+   ],
+   "direct": 5,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2135819747",
+   "label": "A Bacterium That Can Grow by Using Arsenic Instead of Phosphorus (2010)",
+   "doi": "10.1126/science.1197258",
+   "retracted": 2025,
+   "cites": 530,
+   "terms": [
+    "Instead",
+    "Grow",
+    "Arsenic",
+    "Phosphorus"
+   ],
+   "direct": 9,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2136905998",
+   "label": "5-Aza-Deoxycytidine Induces Selective Degradation of DNA Methyltransferase 1 by a Proteasomal Pathway That Requires the KEN Box, Bromo-Adjacent Homology Domain, and Nuclear Localization Signal (2005)",
+   "doi": "10.1128/mcb.25.11.4727-4741.2005",
+   "retracted": 2022,
+   "cites": 494,
+   "terms": [
+    "5-Aza-Deoxycytidine",
+    "Bromo-Adjacent",
+    "KEN",
+    "Box"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2137274603",
+   "label": "Loss-of-Function Mutation in Toll-Like Receptor 4 Prevents Diet-Induced Obesity and Insulin Resistance (2007)",
+   "doi": "10.2337/db06-1595",
+   "retracted": 2016,
+   "cites": 941,
+   "terms": [
+    "Loss-of-Function",
+    "Diet-Induced",
+    "Toll-Like",
+    "Obesity"
+   ],
+   "direct": 12,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2142169541",
+   "label": "TIGIT predominantly regulates the immune response via regulatory T cells (2015)",
+   "doi": "10.1172/jci81187",
+   "retracted": 2024,
+   "cites": 577,
+   "terms": [
+    "TIGIT",
+    "predominantly",
+    "immune",
+    "regulatory"
+   ],
+   "direct": 6,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W2143144750",
+   "label": "Combination treatment of angiotensin-II receptor blocker and angiotensin-converting-enzyme inhibitor in non-diabetic renal disease (COOPERATE): a randomised controlled trial (2003)",
+   "doi": "10.1016/s0140-6736(03)12229-5",
+   "retracted": 2009,
+   "cites": 917,
+   "terms": [
+    "non-diabetic",
+    "blocker",
+    "angiotensin-II",
+    "COOPERATE"
+   ],
+   "direct": 3,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2144717644",
+   "label": "DEAD-box RNA helicase subunits of the Drosha complex are required for processing of rRNA and a subset of microRNAs (2007)",
+   "doi": "10.1038/ncb1577",
+   "retracted": 2014,
+   "cites": 523,
+   "terms": [
+    "DEAD-box",
+    "Drosha",
+    "helicase",
+    "subset"
+   ],
+   "direct": 17,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2150110701",
+   "label": "Spontaneous Human Adult Stem Cell Transformation (2005)",
+   "doi": "10.1158/0008-5472.can-04-4194",
+   "retracted": 2010,
+   "cites": 1211,
+   "terms": [
+    "Spontaneous",
+    "Transformation",
+    "Adult",
+    "Stem"
+   ],
+   "direct": 11,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2151498098",
+   "label": "TGF-\u03b2 signaling regulates neuronal C1q expression and developmental synaptic refinement (2013)",
+   "doi": "10.1038/nn.3560",
+   "retracted": 2022,
+   "cites": 623,
+   "terms": [
+    "C1q",
+    "TGF-\u03b2",
+    "refinement",
+    "synaptic"
+   ],
+   "direct": 20,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2155143410",
+   "label": "Evidence of a Pluripotent Human Embryonic Stem Cell Line Derived from a Cloned Blastocyst (2004)",
+   "doi": "10.1126/science.1094515",
+   "retracted": 2006,
+   "cites": 823,
+   "terms": [
+    "Cloned",
+    "Blastocyst",
+    "Line",
+    "Pluripotent"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2156062569",
+   "label": "Cell\u2013cell signaling in Xanthomonas campestris involves an HD-GYP domain protein that functions in cyclic di-GMP turnover (2006)",
+   "doi": "10.1073/pnas.0600345103",
+   "retracted": 2017,
+   "cites": 607,
+   "terms": [
+    "Xanthomonas",
+    "HD-GYP",
+    "campestris",
+    "di-GMP"
+   ],
+   "direct": 5,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2156140889",
+   "label": "The Role of CXCR7/RDC1 as a Chemokine Receptor for CXCL12/SDF-1 in Prostate Cancer (2007)",
+   "doi": "10.1074/jbc.m707465200",
+   "retracted": 2022,
+   "cites": 518,
+   "terms": [
+    "RDC1",
+    "CXCR7",
+    "SDF-1",
+    "CXCL12"
+   ],
+   "direct": 5,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2158048826",
+   "label": "Pluripotency of mesenchymal stem cells derived from adult marrow (2002)",
+   "doi": "10.1038/nature00870",
+   "retracted": 2024,
+   "cites": 6255,
+   "terms": [
+    "Pluripotency",
+    "marrow",
+    "derived",
+    "mesenchymal"
+   ],
+   "direct": 13,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2160675481",
+   "label": "Detection of an Infectious Retrovirus, XMRV, in Blood Cells of Patients with Chronic Fatigue Syndrome (2009)",
+   "doi": "10.1126/science.1179052",
+   "retracted": 2011,
+   "cites": 578,
+   "terms": [
+    "XMRV",
+    "Retrovirus",
+    "Fatigue",
+    "Blood"
+   ],
+   "direct": 34,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2163656090",
+   "label": "Safety Evaluation and Risk Assessment of the Herbicide Roundup and Its Active Ingredient, Glyphosate, for Humans (2000)",
+   "doi": "10.1006/rtph.1999.1371",
+   "retracted": 2025,
+   "cites": 1113,
+   "terms": [
+    "Roundup",
+    "Glyphosate",
+    "Herbicide",
+    "Ingredient"
+   ],
+   "direct": 9,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2167263616",
+   "label": "Ocean acidification disrupts the innate ability of fish to detect predator olfactory cues (2009)",
+   "doi": "10.1111/j.1461-0248.2009.01400.x",
+   "retracted": 2026,
+   "cites": 632,
+   "terms": [
+    "acidification",
+    "predator",
+    "Ocean",
+    "fish"
+   ],
+   "direct": 4,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2171217650",
+   "label": "Increased muscle PGC-1\u03b1 expression protects from sarcopenia and metabolic disease during aging (2009)",
+   "doi": "10.1073/pnas.0911570106",
+   "retracted": 2016,
+   "cites": 688,
+   "terms": [
+    "PGC-1\u03b1",
+    "sarcopenia",
+    "protects",
+    "aging"
+   ],
+   "direct": 27,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2171694875",
+   "label": "Carbon Nanotubes Are Able To Penetrate Plant Seed Coat and Dramatically Affect Seed Germination and Plant Growth (2009)",
+   "doi": "10.1021/nn900887m",
+   "retracted": 2012,
+   "cites": 1213,
+   "terms": [
+    "Coat",
+    "Able",
+    "Dramatically",
+    "Germination"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2202899490",
+   "label": "A mechanism for the suppression of homologous recombination in G1 cells (2015)",
+   "doi": "10.1038/nature16142",
+   "retracted": 2025,
+   "cites": 532,
+   "terms": [
+    "homologous",
+    "recombination",
+    "suppression",
+    "mechanism"
+   ],
+   "direct": 7,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2288271511",
+   "label": "A mathematical model explains saturating axon guidance responses to molecular gradients (2016)",
+   "doi": "10.7554/elife.12248",
+   "retracted": 2018,
+   "cites": 1137,
+   "terms": [
+    "axon",
+    "saturating",
+    "gradients",
+    "guidance"
+   ],
+   "direct": 0,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2473078624",
+   "label": "Chiral Majorana fermion modes in a quantum anomalous Hall insulator\u2013superconductor structure (2017)",
+   "doi": "10.1126/science.aag2792",
+   "retracted": 2022,
+   "cites": 596,
+   "terms": [
+    "Majorana",
+    "fermion",
+    "Hall",
+    "Chiral"
+   ],
+   "direct": 6,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2479048415",
+   "label": "Magnetic carbon (2001)",
+   "doi": "10.1038/35099527",
+   "retracted": 2006,
+   "cites": 606,
+   "terms": [
+    "carbon",
+    "Magnetic"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2554324297",
+   "label": "High-Capacitance Mechanism for Ti 3 C 2 T x MXene by in Situ Electrochemical Raman Spectroscopy Investigation (2016)",
+   "doi": "10.1021/acsnano.6b06597",
+   "retracted": 2021,
+   "cites": 564,
+   "terms": [
+    "MXene",
+    "High-Capacitance",
+    "Raman",
+    "Situ"
+   ],
+   "direct": 0,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2766253867",
+   "label": "Quantized Majorana conductance (2018)",
+   "doi": "10.1038/nature26142",
+   "retracted": 2021,
+   "cites": 624,
+   "terms": [
+    "Quantized",
+    "Majorana",
+    "conductance"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2795546864",
+   "label": "CircHIPK3 promotes colorectal cancer growth and metastasis by sponging miR-7 (2018)",
+   "doi": "10.1038/s41419-018-0454-8",
+   "retracted": 2024,
+   "cites": 552,
+   "terms": [
+    "CircHIPK3",
+    "sponging",
+    "miR-7",
+    "colorectal"
+   ],
+   "direct": 54,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2887997888",
+   "label": "Parkin and PINK1 mitigate STING-induced inflammation (2018)",
+   "doi": "10.1038/s41586-018-0448-9",
+   "retracted": 2025,
+   "cites": 1323,
+   "terms": [
+    "STING-induced",
+    "PINK1",
+    "Parkin",
+    "mitigate"
+   ],
+   "direct": 17,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2890075492",
+   "label": "Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction (2018)",
+   "doi": "10.1001/jamainternmed.2018.3713",
+   "retracted": 2020,
+   "cites": 1227,
+   "terms": [
+    "Physician",
+    "Burnout",
+    "Satisfaction",
+    "Professionalism"
+   ],
+   "direct": 35,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2910441369",
+   "label": "Incorporation of UiO-66-NH2 MOF into the PAN/chitosan nanofibers for adsorption and membrane filtration of Pb(II), Cd(II) and Cr(VI) ions from aqueous solutions (2019)",
+   "doi": "10.1016/j.jhazmat.2019.01.024",
+   "retracted": 2026,
+   "cites": 541,
+   "terms": [
+    "UiO-66-NH2",
+    "MOF",
+    "nanofibers",
+    "PAN"
+   ],
+   "direct": 9,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2963673177",
+   "label": "Viral pathogenicity determinants are suppressors of transgene silencing in Nicotiana benthamiana (1998)",
+   "doi": "10.1093/emboj/17.22.6739",
+   "retracted": 2015,
+   "cites": 1202,
+   "terms": [
+    "Nicotiana",
+    "benthamiana",
+    "silencing",
+    "Viral"
+   ],
+   "direct": 0,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W3010810358",
+   "label": "Microbiome analyses of blood and tissues suggest cancer diagnostic approach (2020)",
+   "doi": "10.1038/s41586-020-2095-1",
+   "retracted": 2024,
+   "cites": 999,
+   "terms": [
+    "suggest",
+    "tissues",
+    "analyses",
+    "Microbiome"
+   ],
+   "direct": 5,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W3010930696",
+   "label": "Hydroxychloroquine and azithromycin as a treatment of COVID-19: results of an open-label non-randomized clinical trial (2020)",
+   "doi": "10.1016/j.ijantimicag.2020.105949",
+   "retracted": 2024,
+   "cites": 5557,
+   "terms": [
+    "COVID-19",
+    "non-randomized",
+    "azithromycin",
+    "open-label"
+   ],
+   "direct": 27,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W3023826646",
+   "label": "Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19 (2020)",
+   "doi": "10.1056/nejmoa2007621",
+   "retracted": 2020,
+   "cites": 1473,
+   "terms": [
+    "Covid-19",
+    "Drug",
+    "Cardiovascular",
+    "Mortality"
+   ],
+   "direct": 14,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W3027680906",
+   "label": "Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis (2020)",
+   "doi": "10.1016/s0140-6736(20)31180-6",
+   "retracted": 2020,
+   "cites": 1039,
+   "terms": [
+    "COVID-19",
+    "macrolide",
+    "chloroquine",
+    "multinational"
+   ],
+   "direct": 32,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W3093425386",
+   "label": "Room-temperature superconductivity in a carbonaceous sulfur hydride (2020)",
+   "doi": "10.1038/s41586-020-2801-z",
+   "retracted": 2022,
+   "cites": 638,
+   "terms": [
+    "hydride",
+    "Room-temperature",
+    "carbonaceous",
+    "superconductivity"
+   ],
+   "direct": 12,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W4394892452",
+   "label": "The economic commitment of climate change (2024)",
+   "doi": "10.1038/s41586-024-07219-0",
+   "retracted": 2025,
+   "cites": 567,
+   "terms": [
+    "commitment",
+    "climate",
+    "change",
+    "economic"
+   ],
+   "direct": 6,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W4411023767",
+   "label": "Warming accelerates global drought severity (2025)",
+   "doi": "10.1038/s41586-025-09047-2",
+   "retracted": 2026,
+   "cites": 589,
+   "terms": [
+    "drought",
+    "Warming",
+    "accelerates",
+    "severity"
+   ],
+   "direct": 11,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  }
+ ],
+ "examples": [
+  {
+   "case": "Concentration-dependent toxicity of iron oxide nanoparticles mediated by increased oxidative stress (2010)",
+   "retracted": 2022,
+   "steps": [
+    {
+     "year": 2010,
+     "type": null,
+     "title": "Concentration-dependent toxicity of iron oxide nanoparticles mediated by increased oxidative stress",
+     "doi": "10.2147/ijn.s13244",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Potential Toxicity of Iron Oxide Magnetic Nanoparticles: A Review",
+     "doi": "10.3390/molecules25143159",
+     "sentence": "MNPs toxicity of iron oxide nanoparticles (IONPs) have been linked to criteria like dose-dependency, time, surface modification [ ], concentration [ , , ], size [ , ] and shape [ ] parameters."
+    },
+    {
+     "year": 2024,
+     "type": "article",
+     "title": "Prediction of Dynamic Toxicity of Nanoparticles Using Machine Learning",
+     "doi": "10.3390/toxics12100750",
+     "sentence": "[ ] note in their study the high toxicity of magnetic iron oxide nanoparticles due to their large surface-to-volume ratio, chemical composition, size and dosage, retention in the body, immunogenicity, organ-specific toxicity, degradation, and excretion from the body."
+    }
+   ]
+  },
+  {
+   "case": "A Ligand-Gated Association between Cytoplasmic Domains of UNC5 and DCC Family Receptors Converts Netrin-Induced Growth Cone Attraction to Repulsion (1999)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 1999,
+     "type": null,
+     "title": "RETRACTED: A Ligand-Gated Association between Cytoplasmic Domains of UNC5 and DCC Family Receptors Converts Netrin-Induced Growth Cone Attraction to Repulsion",
+     "doi": "10.1016/s0092-8674(00)80804-1",
+     "sentence": null
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "Revisiting Netrin-1: One Who Guides (Axons)",
+     "doi": "10.3389/fncel.2018.00221",
+     "sentence": "In the case of netrin-induced repulsion, the association of the intracellular P1 domain of DCC and a DCC-binding domain of UNC5 is also required ( Figure ) ( )."
+    },
+    {
+     "year": 2025,
+     "type": "review",
+     "title": "Mechanisms of Corneal Nerve Regeneration: Examining Molecular Regulators",
+     "doi": "10.3390/cells14171322",
+     "sentence": "Netrin-1 leads to axonal attraction or repulsion depending on whether it binds to DCC or UNC5, respectively [ , ]."
+    }
+   ]
+  },
+  {
+   "case": "Hypoxia-inducible Factor 1 (HIF-1) Promotes Extracellular Matrix Remodeling under Hypoxic Conditions by Inducing P4HA1, P4HA2, and PLOD2 Expression in Fibroblasts (2013)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2013,
+     "type": null,
+     "title": "Hypoxia-inducible Factor 1 (HIF-1) Promotes Extracellular Matrix Remodeling under Hypoxic Conditions by Inducing P4HA1, P4HA2, and PLOD2 Expression in Fibroblasts",
+     "doi": "10.1074/jbc.m112.442939",
+     "sentence": null
+    },
+    {
+     "year": 2014,
+     "type": "review",
+     "title": "Hypoxia and the extracellular matrix: drivers of tumour metastasis",
+     "doi": "10.1038/nrc3726",
+     "sentence": "HIF1 regulates the expression of P4HA1, P4HA2, PLOD1 and PLOD2 in cancer cells, fibroblasts, chondrocytes and endothelial cells , , , \u2013 ."
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "Tumour response to hypoxia: understanding the hypoxic tumour microenvironment to improve treatment outcome in solid tumours",
+     "doi": "10.3389/fonc.2024.1331355",
+     "sentence": "P4HA1, P4HA2, PLOD2) ( )."
+    }
+   ]
+  },
+  {
+   "case": "An enhanced transient expression system in plants based on suppression of gene silencing by the p19 protein of tomato bushy stunt virus (2003)",
+   "retracted": 2015,
+   "steps": [
+    {
+     "year": 2003,
+     "type": null,
+     "title": "Retracted: An enhanced transient expression system in plants based on suppression of gene silencing by the p19 protein of tomato bushy stunt virus",
+     "doi": "10.1046/j.1365-313x.2003.01676.x",
+     "sentence": null
+    },
+    {
+     "year": 2014,
+     "type": "review",
+     "title": "Transient expressions of synthetic biology in plants",
+     "doi": "10.1016/j.pbi.2014.02.003",
+     "sentence": "The deployment of suppressors of gene silencing, such as the popular P19 from Tomato bushy stunt virus (TBSV), to reduce post-transcriptional gene silencing [ ] has had an enormous impact on yields that can be obtained via transient protein expression."
+    },
+    {
+     "year": 2019,
+     "type": "article",
+     "title": "A novel Ca2+-binding protein that can rapidly transduce auxin responses during root growth",
+     "doi": "10.1371/journal.pbio.3000085",
+     "sentence": "In cases when expression levels were too low for detection, Agrobacterium expressing the silencing suppressor protein p19 form tomato bushy stunt virus [ ] were cotransformed, added at a dilution OD 600 of 0.05."
+    }
+   ]
+  },
+  {
+   "case": "Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality (2018)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2018,
+     "type": null,
+     "title": "RETRACTED: Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality",
+     "doi": "10.1056/nejmoa1712231",
+     "sentence": null
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "Unmet needs and challenges for follow-up and treatment of autosomal dominant polycystic kidney disease: the paediatric perspective",
+     "doi": "10.1093/ckj/sfy088",
+     "sentence": "Importantly, from a large population-based study, the superiority of 24-h ambulatory blood pressure measurement (ABPM) was shown over clinic or home measurements as a predictor of all-cause and cardiovascular mortality, which was highest in case of masked hypertension [ ]."
+    },
+    {
+     "year": 2024,
+     "type": "article",
+     "title": "Single-Center Experience of Pediatric Cystic Kidney Disease and Literature Review",
+     "doi": "10.3390/children11040392",
+     "sentence": "Hence, diagnosis of HTN in ADPKD should require not only home and clinic measurements but 24 h ambulatory BP measurement (ABPM) as well [ ]."
+    }
+   ]
+  }
+ ]
+}

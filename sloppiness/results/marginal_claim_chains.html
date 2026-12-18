@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marginal-result claim chains</title>
+<meta name="claude:search" content="A short data page on influential medical studies whose headline result only just cleared p < 0.05, and what happened when bigger trials tested them. Small line charts compare yearly citations of the original study with the later trial, with the share of later papers that mention the newer evidence. Similar to a replication or citation-persistence report.">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#191919);--ink:light-dark(#191919,#efefef);--mut:light-dark(#666666,#9c9c9c);--line:light-dark(#e4e4e4,#333333);--o:light-dark(#257de0,#338ced);--l:light-dark(#f47230,#e76624);--band:light-dark(#f6f6f6,#222222)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:24px 16px 48px}
+h1{font:800 clamp(28px,4.5vw,44px)/1.05 "Red Hat Display",system-ui,sans-serif;margin:0 0 10px}
+h2{font:800 24px/1.2 "Red Hat Display",sans-serif;margin:32px 0 8px}
+.lede{color:var(--mut)}.note{color:var(--mut);max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:16px}
+.card{background:var(--band);border-radius:8px;padding:16px}
+.card h3{margin:0;font:800 20px/1.2 "Red Hat Display",sans-serif}
+.v{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--bg);margin:6px 0}
+.big{font:800 30px/1 "Red Hat Display",sans-serif}
+svg{display:block;width:100%;height:190px;margin-top:8px}
+svg text{fill:var(--mut);font-size:12px}
+.tip{font-size:13px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600}
+.bar{height:10px;background:var(--o);border-radius:0 4px 4px 0}
+</style></head><body><main>
+<h1>Influential "just significant" results kept being cited after bigger trials overturned them</h1>
+<p class="lede">I scanned 87,500 papers with 500+ citations for headline results where every reported p-value sat between 0.01 and 0.05, then followed four of them to the larger trials that tested the claim. Three were contradicted; one (PSA screening) held up and serves as a control.</p>
+<div class="grid" id="cards"></div>
+<h2>How common are "just significant" headlines?</h2>
+<p class="note">Share of highly cited papers whose abstract reports p-values, all of them between 0.01 and 0.05 (none stronger).</p>
+<div class="scroll"><table><thead><tr><th>Field</th><th>Abstracts with p-values</th><th>All marginal</th><th>Share</th><th style="width:30%"></th></tr></thead><tbody id="ft"></tbody></table></div>
+<h2>Limits</h2>
+<p class="note">A marginal p-value is a reason for caution, not proof a result is wrong: the PSA trial shows one that held. Abstract p-values may not be the primary outcome. Not citing the later trial doesn't mean a paper misstates the evidence; many cite the original for history or methods. Even for the trial that held up, only 18% of later citers cite its follow-up, so part of the gap is normal citation habit. Yearly citation counts start in 2012 (OpenAlex keeps them from then). Data: OpenAlex.</p>
+</main>
+<script>
+{
+const D={"cases": [{"name": "Cooling after cardiac arrest", "claim": "Inducing hypothermia improves survival with good brain function after cardiac arrest", "orig_note": "Bernard 2002 (n=77, p=0.046) and HACA 2002 (n=275, p=0.009 for outcome, p=0.02 mortality)", "later_note": "TTM2 2021, n=1,850: no benefit of hypothermia vs normothermia", "later_year": 2021, "verdict": "contradicted", "orig_by_year": {"2012": 697, "2013": 683, "2014": 998, "2015": 1037, "2016": 571, "2017": 562, "2018": 398, "2019": 392, "2020": 408, "2021": 362, "2022": 373, "2023": 285, "2024": 241, "2025": 170, "2026": 173}, "later_by_year": {"2016": 1, "2020": 1, "2021": 77, "2022": 231, "2023": 219, "2024": 177, "2025": 193, "2026": 189}, "citers_after": 760, "citers_after_also_cite_later": 358, "pct_acknowledge": 47.1}, {"name": "Tenofovir gel prevents HIV", "claim": "Tenofovir 1% vaginal gel cuts HIV infection in women by 39%", "orig_note": "CAPRISA 004, 2010 (n=889, p=0.017)", "later_note": "VOICE 2015 and FACTS 001 2018: no protection", "later_year": 2015, "verdict": "contradicted", "orig_by_year": {"2012": 411, "2013": 362, "2014": 323, "2015": 236, "2016": 206, "2017": 169, "2018": 117, "2019": 97, "2020": 74, "2021": 87, "2022": 56, "2023": 35, "2024": 31, "2025": 36, "2026": 21}, "later_by_year": {"2012": 2, "2014": 2, "2015": 144, "2016": 179, "2017": 155, "2018": 140, "2019": 177, "2020": 146, "2021": 172, "2022": 115, "2023": 95, "2024": 76, "2025": 91, "2026": 49}, "citers_after": 890, "citers_after_also_cite_later": 366, "pct_acknowledge": 41.1}, {"name": "Low vitamin D causes heart disease", "claim": "Vitamin D deficiency raises cardiovascular risk (so supplements should help)", "orig_note": "Framingham Offspring analysis, 2008 (observational, p=0.01)", "later_note": "VITAL 2019, n=25,871 RCT: supplements did not cut cardiovascular events", "later_year": 2019, "verdict": "contradicted", "orig_by_year": {"2012": 233, "2013": 225, "2014": 214, "2015": 186, "2016": 183, "2017": 173, "2018": 180, "2019": 129, "2020": 115, "2021": 110, "2022": 85, "2023": 90, "2024": 101, "2025": 78, "2026": 61}, "later_by_year": {"2012": 1, "2013": 1, "2015": 1, "2018": 14, "2019": 242, "2020": 258, "2021": 258, "2022": 261, "2023": 243, "2024": 190, "2025": 183, "2026": 234}, "citers_after": 619, "citers_after_also_cite_later": 122, "pct_acknowledge": 19.7}, {"name": "PSA screening cuts prostate-cancer deaths", "claim": "PSA screening reduces prostate-cancer mortality", "orig_note": "ERSPC 2009 (n=182,000, p=0.04)", "later_note": "ERSPC 13-year follow-up 2014: effect held and grew", "later_year": 2014, "verdict": "held up", "orig_by_year": {"2012": 514, "2013": 363, "2014": 334, "2015": 308, "2016": 253, "2017": 247, "2018": 216, "2019": 162, "2020": 159, "2021": 130, "2022": 127, "2023": 106, "2024": 111, "2025": 104, "2026": 113}, "later_by_year": {"2012": 2, "2013": 1, "2014": 31, "2015": 168, "2016": 186, "2017": 203, "2018": 215, "2019": 162, "2020": 181, "2021": 147, "2022": 132, "2023": 123, "2024": 107, "2025": 99, "2026": 94}, "citers_after": 1953, "citers_after_also_cite_later": 352, "pct_acknowledge": 18.0}], "fields": [{"field": "Psychology", "highly_cited": 8644, "abstract_reports_p": 272, "all_p_marginal": 39, "pct_of_those_with_p": 14.3}, {"field": "Neuroscience", "highly_cited": 6197, "abstract_reports_p": 249, "all_p_marginal": 44, "pct_of_those_with_p": 17.7}, {"field": "Medicine", "highly_cited": 33080, "abstract_reports_p": 9629, "all_p_marginal": 1042, "pct_of_those_with_p": 10.8}, {"field": "Biochem/Genetics/MolBio", "highly_cited": 18092, "abstract_reports_p": 813, "all_p_marginal": 118, "pct_of_those_with_p": 14.5}, {"field": "Social Sciences", "highly_cited": 16025, "abstract_reports_p": 123, "all_p_marginal": 16, "pct_of_those_with_p": 13.0}, {"field": "Economics", "highly_cited": 5485, "abstract_reports_p": 20, "all_p_marginal": 2, "pct_of_those_with_p": 10.0}]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const EX=["It started with a 2002 trial of 77 patients (p=0.046), alongside a larger trial published the same year. A 2021 trial of 1,850 patients found no benefit, yet 53% of papers citing the 2002 trials since then don't mention it.","It started with a 2010 result at p=0.017. Two larger trials in 2015 and 2018 found no protection, and 59% of later papers citing the original don't cite them.","It started with a 2008 observational study (p=0.01). A 2019 trial of 25,871 people found supplements didn't help, and 80% of later papers citing the original don't cite it.","The original result (p=0.04) held up: later follow-up confirmed it. Still, 82% of later papers citing the original don't cite the follow-up, so leaving out newer evidence is partly a normal citing habit and isn't proof of sloppiness on its own."];
+const cards=document.getElementById("cards");
+cards.innerHTML=D.cases.map((c,i)=>`<div class="card"><h3>${esc(c.name)}</h3><span class="v">${c.verdict==="held up"?"Held up (control)":"Contradicted "+esc(c.later_year)}</span>
+<div class="tip">Original: ${esc(c.orig_note)}<br>Later: ${esc(c.later_note)}</div>
+<svg id="s${i}" role="img" aria-label="Citations per year, original vs later trial"></svg>
+<div><span class="big">${esc(Math.round(100-c.pct_acknowledge))}%</span> <span class="tip">of ${esc(c.citers_after)} papers citing the original after ${esc(c.later_year)} don't cite the later trial</span></div><p class="tip">${esc(EX[i])}</p></div>`).join("");
+function draw(i){const c=D.cases[i],svg=document.getElementById("s"+i),W=svg.clientWidth||500,H=190,L=36,R=78,T=10,B=22;
+ const ys=[];for(let y=2012;y<=2026;y++)ys.push(y);const o=ys.map(y=>c.orig_by_year[y]||0),l=ys.map(y=>c.later_by_year[y]||0);
+ const m=Math.max(...o,...l)*1.1,x=y=>L+(y-2012)/14*(W-L-R),yy=v=>T+(1-v/m)*(H-T-B);
+ const path=(a)=>a.map((v,k)=>(k?"L":"M")+x(ys[k]).toFixed(1)+","+yy(v).toFixed(1)).join("");
+ const lf=l.findIndex(v=>v>0);const lp=l.map((v,k)=>[ys[k],v]).filter((_,k)=>k>=lf);
+ let h=`<line x1="${x(c.later_year)}" x2="${x(c.later_year)}" y1="${T}" y2="${H-B}" stroke="var(--line)" stroke-dasharray="3 3"/>`;
+ for(const y of [2012,2016,2020,2024])h+=`<text x="${x(y)}" y="${H-6}" text-anchor="middle">${y}</text>`;
+ h+=`<text x="${L-6}" y="${yy(0)}" text-anchor="end">0</text><text x="${L-6}" y="${yy(m/1.1)+4}" text-anchor="end">${Math.round(m/1.1)}</text>`;
+ h+=`<path d="${path(o)}" fill="none" stroke="var(--o)" stroke-width="2"/>`;
+ h+=`<path d="${lp.map((p,k)=>(k?"L":"M")+x(p[0]).toFixed(1)+","+yy(p[1]).toFixed(1)).join("")}" fill="none" stroke="var(--l)" stroke-width="2"/>`;
+ const lo=o[o.length-1],ll=l[l.length-1],sep=Math.abs(yy(lo)-yy(ll))<14?(yy(lo)<yy(ll)?-7:7):0;
+ h+=`<text x="${x(2026)+6}" y="${yy(lo)+4+sep}" style="fill:var(--ink)">Original</text><text x="${x(2026)+6}" y="${yy(ll)+4-sep}" style="fill:var(--ink)">Later trial</text>`;
+ svg.innerHTML=h}
+const ro=new ResizeObserver(()=>D.cases.forEach((_,i)=>draw(i)));D.cases.forEach((_,i)=>ro.observe(document.getElementById("s"+i)));
+const mx=Math.max(...D.fields.map(f=>f.pct_of_those_with_p||0));
+document.getElementById("ft").innerHTML=D.fields.map(f=>`<tr><td>${esc(f.field)}</td><td>${esc(f.abstract_reports_p)}</td><td>${esc(f.all_p_marginal)}</td><td>${esc(f.pct_of_those_with_p)}%</td><td><div class="bar" style="width:${(f.pct_of_those_with_p||0)/mx*100}%"></div></td></tr>`).join("");
+}
+</script></body></html>

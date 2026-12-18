@@ -1,0 +1,217 @@
+{
+ "summary": {
+  "case": "crispr",
+  "A": "Unexpected mutations after CRISPR-Cas9 editing in vivo (Nature Methods 2017)",
+  "retracted": 2018,
+  "per_hop": {
+   "1": 14,
+   "2": 1,
+   "3": 0,
+   "4": 0
+  },
+  "per_hop_after_retraction": {
+   "1": 7,
+   "2": 1,
+   "3": 0,
+   "4": 0
+  },
+  "chains_3plus": 0,
+  "hop2plus_critical": 0,
+  "hop2plus_total": 1
+ },
+ "nodes": [
+  {
+   "id": "W2619806210",
+   "hop": 0,
+   "parent": null,
+   "sentence": null,
+   "title": "Unexpected mutations after CRISPR\u2013Cas9 editing in vivo",
+   "year": 2017,
+   "doi": "10.1038/nmeth.4293",
+   "pmcid": "PMC5796662",
+   "critical": false,
+   "after_retraction": false
+  },
+  {
+   "id": "W2765787105",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "Furthermore, while all the above studies do not report any off-target effects and several studies suggested a low incidence of off-target mutations using CRISPR/Cas9 ( ; ; ), a recent study reported multiple unexpected off-target effects after using CRISPR/Cas9 in vivo ( ).",
+   "title": "The molecular and cellular basis of rhodopsin retinitis pigmentosa reveals potential strategies for therapy",
+   "year": 2017,
+   "doi": "10.1016/j.preteyeres.2017.10.002",
+   "pmcid": "PMC5779616",
+   "critical": false,
+   "after_retraction": false
+  },
+  {
+   "id": "W2895564510",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "However, recent research from Schaefer et al . describes 117 small insertions and deletions (indels) and 1397 single\u2010nucleotide variations (SNVs) using whole genome sequencing in two Cas9\u2010treated mice, which were absent in the uncorrected control (Schaefer et al ., ).",
+   "title": "Whole genome sequencing reveals rare off\u2010target mutations and considerable inherent genetic or/and somaclonal variations in CRISPR/Cas9\u2010edited cotton plants",
+   "year": 2018,
+   "doi": "10.1111/pbi.13020",
+   "pmcid": "PMC6587709",
+   "critical": false,
+   "after_retraction": false
+  },
+  {
+   "id": "W2751440355",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "Rare unintended mutations have been identified in mouse studies and notably, off-targeting in in vitro studies has been more highly reported, likely because many more genomes exposed to the Cas9/sgRNA complex are sequenced, giving the researchers a higher power to detect very rare off-target mutations [ , , , , , ].",
+   "title": "Gene Drive for Mosquito Control: Where Did It Come from and Where Are We Headed?",
+   "year": 2017,
+   "doi": "10.3390/ijerph14091006",
+   "pmcid": "PMC5615543",
+   "critical": false,
+   "after_retraction": false
+  },
+  {
+   "id": "W2780450926",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "A study reported that unexpected mutations were observed in the genomes of mice that were edited using CRISPR-Cas9 compared to a non-edited control mouse ( ), though further studies are necessary to corroborate this conclusion.",
+   "title": "RNA-Independent DNA Cleavage Activities of Cas9 and Cas12a",
+   "year": 2017,
+   "doi": "10.1016/j.celrep.2017.11.100",
+   "pmcid": "PMC5760271",
+   "critical": false,
+   "after_retraction": false
+  },
+  {
+   "id": "W3193441167",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "Using whole-genome sequencing, one study claimed that gene editing resulted in hundreds of unexpected mutations in CRISPR/Cas9-treated mice [ ].",
+   "title": "CRISPR/Cas9 revitalizes adoptive T-cell therapy for cancer immunotherapy",
+   "year": 2021,
+   "doi": "10.1186/s13046-021-02076-5",
+   "pmcid": "PMC8390258",
+   "critical": false,
+   "after_retraction": true
+  },
+  {
+   "id": "W2924953964",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "A controversial study indicated that CRISPR gene editing could cause hundreds of unintended mutations in the genome when whole-genome sequencing was performed on a CRISPR\u2013Cas9-edited mouse ( ).",
+   "title": "Building Potent Chimeric Antigen Receptor T Cells With CRISPR Genome Editing",
+   "year": 2019,
+   "doi": "10.3389/fimmu.2019.00456",
+   "pmcid": "PMC6433930",
+   "critical": true,
+   "after_retraction": true
+  },
+  {
+   "id": "W4383186696",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "Another study has shown that when the whole genome of CRISPR/Cas9-edited mouse models was sequenced, it was elucidated that gene editing could lead to hundreds of unexpected mutations in the genome [ ].",
+   "title": "Site-specific transgene integration in chimeric antigen receptor (CAR) T cell therapies",
+   "year": 2023,
+   "doi": "10.1186/s40364-023-00509-1",
+   "pmcid": "PMC10318782",
+   "critical": false,
+   "after_retraction": true
+  },
+  {
+   "id": "W2807425188",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "[ ], in which the unintended mutations in two mutant animals are likely to have preexisted prior to injection or were caused by residual, overexpression of Cas9 from the injected vector.",
+   "title": "Low incidence of SNVs and indels in trio genomes of Cas9-mediated multiplex edited sheep",
+   "year": 2018,
+   "doi": "10.1186/s12864-018-4712-z",
+   "pmcid": "PMC5970491",
+   "critical": false,
+   "after_retraction": false
+  },
+  {
+   "id": "W2922243354",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "This study was undertaken in response to Schaefer and colleagues [ ]\u2014subsequently retracted\u2014which reported a greater number of mutations at unexpected off-target locations in mice following the delivery of CRISPR reagents in mouse zygotes.",
+   "title": "Collateral damage and CRISPR genome editing",
+   "year": 2019,
+   "doi": "10.1371/journal.pgen.1007994",
+   "pmcid": "PMC6417652",
+   "critical": true,
+   "after_retraction": true
+  },
+  {
+   "id": "W4388909098",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "Off-targeting CRISPR/Cas9 can not only edit targeting gene, but also along with unexpected large number of single-nucleotide variants in vivo [ ].",
+   "title": "CRISPR/Cas9: a powerful tool in colorectal cancer research",
+   "year": 2023,
+   "doi": "10.1186/s13046-023-02901-z",
+   "pmcid": "PMC10664500",
+   "critical": false,
+   "after_retraction": true
+  },
+  {
+   "id": "W2808229735",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "This finding is similar to the Schaefer report, which showed the unexpected mutations in CRISPR-Cas9-edited mice.",
+   "title": "Inducing CCR5\u039432/\u039432 Homozygotes in the Human Jurkat CD4+ Cell Line and Primary CD4+ Cells by CRISPR-Cas9 Genome-Editing Technology",
+   "year": 2018,
+   "doi": "10.1016/j.omtn.2018.05.012",
+   "pmcid": "PMC6005807",
+   "critical": false,
+   "after_retraction": false
+  },
+  {
+   "id": "W3014949122",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "Although one retracted publication demonstrated few unexpected mutational events [ ], one study found rare but notable mutations [ ], several others found large deletions [ , ], while another found unexplainable complex deletions and insertions in mice generated by CRISPR-Cas9 [ ].",
+   "title": "CCR5-\u039432 biology, gene editing, and warnings for the future of CRISPR-Cas9 as a human and humane gene editing tool",
+   "year": 2020,
+   "doi": "10.1186/s13578-020-00410-6",
+   "pmcid": "PMC7106751",
+   "critical": true,
+   "after_retraction": true
+  },
+  {
+   "id": "W2993258524",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "Recently, Schaefer et al. found plenty unexpected mutations using WGS of Cas9-edited mice though the claim was challenged by several groups \u2013 , and the latest trio sequencing of Cas9-edited mice did not see unexpected off-target activity .",
+   "title": "Trio deep-sequencing does not reveal unexpected off-target and on-target mutations in Cas9-edited rhesus monkeys",
+   "year": 2019,
+   "doi": "10.1038/s41467-019-13481-y",
+   "pmcid": "PMC6892871",
+   "critical": false,
+   "after_retraction": true
+  },
+  {
+   "id": "W2991183086",
+   "hop": 1,
+   "parent": "W2619806210",
+   "sentence": "The recent publication \u201cUnexpected mutations after CRISPR\u2013Cas9 editing in vivo\u201d [ ] has raised controversial concerns that the CRISPR-Cas9 editing technology may introduce hundreds of single nucleotide mutations and large insertions/deletions that were previously never characterized in CRISPR studies.",
+   "title": "Genome Surgery and Gene Therapy in Retinal Disorders.",
+   "year": 2017,
+   "doi": "",
+   "pmcid": "PMC5733860",
+   "critical": true,
+   "after_retraction": false
+  },
+  {
+   "id": "W4309950491",
+   "hop": 2,
+   "parent": "W2993258524",
+   "sentence": "Importantly, there is no unexpected CRISPR-Cas9 off-target activity revealed by trio sequencing of gene-edited mice [ ], and trio deep-sequencing does not reveal unexpected off-target and on-target mutations in Cas9-edited rhesus monkeys [ ].",
+   "title": "CRISPR/SaCas9 mutagenesis of stromal interaction molecule 1 in proopiomelanocortin neurons increases glutamatergic excitability and protects against diet-induced obesity",
+   "year": 2022,
+   "doi": "10.1016/j.molmet.2022.101645",
+   "pmcid": "PMC9727646",
+   "critical": false,
+   "after_retraction": true
+  }
+ ],
+ "chains": []
+}
