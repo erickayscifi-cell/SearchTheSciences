@@ -157,6 +157,19 @@ Four candidates followed to the larger trials that tested them (map: `results/ma
 
 The originals keep being cited for years (cooling: ~240-370/yr after TTM2; vitamin D: 60-100/yr after VITAL). But the control shows that not citing the follow-up is also normal when the result held, so the gap alone is not proof of misstatement; the next step is reading how the post-null citers phrase the claim.
 
+### Long claim chains back to retracted papers (`long_chains.py`, `chain_report.py`)
+
+Hop-by-hop tracing through ~18,000 PMC open-access full texts. A link X -> Y counts only if a sentence in X cites Y and carries the claim (keyword groups per case); from the second link on X must not cite the retracted original. Map: `results/long_claim_chains.html`.
+
+| Retracted paper | Direct citers carrying claim | 3+ paper chains | Middle link a review only | ...after retraction | Longest |
+|---|---|---|---|---|---|
+| Piperlongumine, Nature 2011 (retr. 2018) | 71 | 29 | 2 | 1 | 3 |
+| LOX/hypoxia/metastasis, Nature 2006 (retr. 2020) | 86 | 17 | 2 | 1 | 3 |
+| CRISPR unexpected mutations, Nat Methods 2017 (retr. 2018) | 14 | 1 | 0 | 0 | 3 |
+| MMR-autism, Lancet 1998 (retr. 2010) | 138 | 43 | 21 | 21 | 4 |
+
+Most second-hand repeats stop after one middle paper, and that middle paper is usually a study with its own data (independent support). The risky pattern is a pure relay: a review restates the retracted finding and a later paper cites only the review. Examples: a 2016 review states "LOX is essential for driving hypoxia-induced metastasis" citing the retracted paper, and a 2022 review repeats it citing only the 2016 review; a 2014 review relays the piperlongumine result and a 2021 review generalises it. The MMR chains are long but pass the claim on as history or as discredited. Limits: open access only, capped citers per hop, keyword matching.
+
 ### Case A: paper-mill look-alikes (`case_papermill.py`)
 
 Paper mills produce templated papers ("miR-X suppresses Y cancer via targeting Z"). Retraction Watch tags 2,959 cancer/molecular/cell biology retractions as paper-mill.
