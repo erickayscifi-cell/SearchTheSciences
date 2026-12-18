@@ -170,6 +170,15 @@ Hop-by-hop tracing through ~18,000 PMC open-access full texts. A link X -> Y cou
 
 Most second-hand repeats stop after one middle paper, and that middle paper is usually a study with its own data (independent support). The risky pattern is a pure relay: a review restates the retracted finding and a later paper cites only the review. Examples: a 2016 review states "LOX is essential for driving hypoxia-induced metastasis" citing the retracted paper, and a 2022 review repeats it citing only the 2016 review; a 2014 review relays the piperlongumine result and a 2021 review generalises it. The MMR chains are long but pass the claim on as history or as discredited. Limits: open access only, capped citers per hop, keyword matching.
 
+### Claim chains at scale: 94 retracted papers (`select_retracted.py`, `long_chains.py batch`, `chains_batch_report.py`)
+
+The 100 most-cited papers retracted for data/image/results problems (94 after dropping retract-and-replace), claim pattern auto-built from title terms, reviews followed first. Page: `results/claim_chains_at_scale.html`.
+
+- Loose matching (2 of 4 title terms): 4,480 direct citing sentences, 1,464 second-hand links after retraction with no mention of doubts. A hand check of 30 random links found only 1-2 that carried the retracted claim (~5%), i.e. on the order of 100 real links, wide uncertainty.
+- Strict matching (3 title terms + wording overlap with the previous link): 12 chains, 5 after retraction. Misses paraphrases.
+- Real example: Rubio et al. 2005 (Cancer Research, "Spontaneous human adult stem cell transformation", retracted 2010 for contamination) is relayed by a 2019 review and then a 2021 review citing only that review; and a 2017 paper cites a 2011 review that *corrects* the finding as support for the original claim.
+- Reliable counting needs each link judged by a reader (person or language model); keyword matching captures topic, not claim.
+
 ### Case A: paper-mill look-alikes (`case_papermill.py`)
 
 Paper mills produce templated papers ("miR-X suppresses Y cancer via targeting Z"). Retraction Watch tags 2,959 cancer/molecular/cell biology retractions as paper-mill.

@@ -1,0 +1,3680 @@
+{
+ "totals": {
+  "direct": 4480,
+  "chains3": 3687,
+  "chains4plus": 1439,
+  "relay": 2764,
+  "relay_after": 1492,
+  "relay_after_silent": 1464,
+  "papers": 94,
+  "with_any_chain": 82,
+  "with_silent_relay": 62
+ },
+ "rows": [
+  {
+   "id": "W2890075492",
+   "label": "Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction (2018)",
+   "doi": "10.1001/jamainternmed.2018.3713",
+   "retracted": 2020,
+   "cites": 1227,
+   "terms": [
+    "Physician",
+    "Burnout",
+    "Satisfaction",
+    "Professionalism"
+   ],
+   "direct": 112,
+   "chains3": 157,
+   "chains4plus": 58,
+   "relay": 157,
+   "relay_after": 152,
+   "relay_after_silent": 152,
+   "longest": 5
+  },
+  {
+   "id": "W1966242613",
+   "label": "Predictive Validity of a Medication Adherence Measure in an Outpatient Setting (2008)",
+   "doi": "10.1111/j.1751-7176.2008.07572.x",
+   "retracted": 2023,
+   "cites": 4005,
+   "terms": [
+    "Outpatient",
+    "Adherence",
+    "Medication",
+    "Setting"
+   ],
+   "direct": 239,
+   "chains3": 304,
+   "chains4plus": 148,
+   "relay": 304,
+   "relay_after": 144,
+   "relay_after_silent": 143,
+   "longest": 5
+  },
+  {
+   "id": "W2033464993",
+   "label": "Cellular APOBEC3G restricts HIV-1 infection in resting CD4+ T cells (2005)",
+   "doi": "10.1038/nature03493",
+   "retracted": 2010,
+   "cites": 502,
+   "terms": [
+    "APOBEC3G",
+    "HIV-1",
+    "CD4",
+    "resting"
+   ],
+   "direct": 46,
+   "chains3": 112,
+   "chains4plus": 44,
+   "relay": 112,
+   "relay_after": 101,
+   "relay_after_silent": 95,
+   "longest": 5
+  },
+  {
+   "id": "W3023826646",
+   "label": "Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19 (2020)",
+   "doi": "10.1056/nejmoa2007621",
+   "retracted": 2020,
+   "cites": 1473,
+   "terms": [
+    "Covid-19",
+    "Drug",
+    "Cardiovascular",
+    "Mortality"
+   ],
+   "direct": 97,
+   "chains3": 103,
+   "chains4plus": 23,
+   "relay": 103,
+   "relay_after": 97,
+   "relay_after_silent": 94,
+   "longest": 5
+  },
+  {
+   "id": "W2124536696",
+   "label": "Characterization of enhanced antibacterial effects of novel silver nanoparticles (2007)",
+   "doi": "10.1088/0957-4484/18/22/225103",
+   "retracted": 2023,
+   "cites": 1752,
+   "terms": [
+    "silver",
+    "antibacterial",
+    "nanoparticles",
+    "enhanced"
+   ],
+   "direct": 43,
+   "chains3": 216,
+   "chains4plus": 121,
+   "relay": 156,
+   "relay_after": 88,
+   "relay_after_silent": 87,
+   "longest": 5
+  },
+  {
+   "id": "W2032489408",
+   "label": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation (2012)",
+   "doi": "10.1021/am300292v",
+   "retracted": 2019,
+   "cites": 796,
+   "terms": [
+    "ZnO",
+    "Bandages",
+    "Microporous",
+    "Nano"
+   ],
+   "direct": 23,
+   "chains3": 78,
+   "chains4plus": 19,
+   "relay": 78,
+   "relay_after": 75,
+   "relay_after_silent": 75,
+   "longest": 5
+  },
+  {
+   "id": "W1989829234",
+   "label": "Cockayne Syndrome A and B Proteins Differentially Regulate Recruitment of Chromatin Remodeling and Repair Factors to Stalled RNA Polymerase II In Vivo (2006)",
+   "doi": "10.1016/j.molcel.2006.06.029",
+   "retracted": 2021,
+   "cites": 505,
+   "terms": [
+    "Cockayne",
+    "Stalled",
+    "Remodeling",
+    "Chromatin"
+   ],
+   "direct": 30,
+   "chains3": 133,
+   "chains4plus": 58,
+   "relay": 133,
+   "relay_after": 58,
+   "relay_after_silent": 58,
+   "longest": 5
+  },
+  {
+   "id": "W2001044397",
+   "label": "Multiple Atherosclerotic Plaque Rupture in Acute Coronary Syndrome: A Three-Vessel Intravascular Ultrasound Study (2002)",
+   "doi": "10.1161/01.cir.0000025609.13806.31",
+   "retracted": 2012,
+   "cites": 741,
+   "terms": [
+    "Three-Vessel",
+    "Intravascular",
+    "Rupture",
+    "Plaque"
+   ],
+   "direct": 29,
+   "chains3": 83,
+   "chains4plus": 12,
+   "relay": 49,
+   "relay_after": 49,
+   "relay_after_silent": 48,
+   "longest": 5
+  },
+  {
+   "id": "W2017165733",
+   "label": "Bacterial persistence by RNA endonucleases (2011)",
+   "doi": "10.1073/pnas.1100186108",
+   "retracted": 2018,
+   "cites": 556,
+   "terms": [
+    "endonucleases",
+    "persistence",
+    "RNA",
+    "Bacterial"
+   ],
+   "direct": 46,
+   "chains3": 81,
+   "chains4plus": 5,
+   "relay": 53,
+   "relay_after": 49,
+   "relay_after_silent": 47,
+   "longest": 4
+  },
+  {
+   "id": "W2142169541",
+   "label": "TIGIT predominantly regulates the immune response via regulatory T cells (2015)",
+   "doi": "10.1172/jci81187",
+   "retracted": 2024,
+   "cites": 577,
+   "terms": [
+    "TIGIT",
+    "predominantly",
+    "immune",
+    "regulatory"
+   ],
+   "direct": 67,
+   "chains3": 167,
+   "chains4plus": 58,
+   "relay": 167,
+   "relay_after": 46,
+   "relay_after_silent": 44,
+   "longest": 5
+  },
+  {
+   "id": "W2101671662",
+   "label": "A Ligand-Gated Association between Cytoplasmic Domains of UNC5 and DCC Family Receptors Converts Netrin-Induced Growth Cone Attraction to Repulsion (1999)",
+   "doi": "10.1016/s0092-8674(00)80804-1",
+   "retracted": 2023,
+   "cites": 758,
+   "terms": [
+    "UNC5",
+    "DCC",
+    "Netrin-Induced",
+    "Repulsion"
+   ],
+   "direct": 93,
+   "chains3": 109,
+   "chains4plus": 33,
+   "relay": 109,
+   "relay_after": 42,
+   "relay_after_silent": 42,
+   "longest": 5
+  },
+  {
+   "id": "W1964817578",
+   "label": "Hierarchical Organization of Guidance Receptors: Silencing of Netrin Attraction by Slit Through a Robo/DCC Receptor Complex (2001)",
+   "doi": "10.1126/science.1058445",
+   "retracted": 2023,
+   "cites": 694,
+   "terms": [
+    "Robo",
+    "Netrin",
+    "DCC",
+    "Slit"
+   ],
+   "direct": 70,
+   "chains3": 149,
+   "chains4plus": 39,
+   "relay": 141,
+   "relay_after": 42,
+   "relay_after_silent": 41,
+   "longest": 5
+  },
+  {
+   "id": "W4394892452",
+   "label": "The economic commitment of climate change (2024)",
+   "doi": "10.1038/s41586-024-07219-0",
+   "retracted": 2025,
+   "cites": 567,
+   "terms": [
+    "commitment",
+    "climate",
+    "change",
+    "economic"
+   ],
+   "direct": 11,
+   "chains3": 65,
+   "chains4plus": 27,
+   "relay": 64,
+   "relay_after": 35,
+   "relay_after_silent": 35,
+   "longest": 5
+  },
+  {
+   "id": "W2150110701",
+   "label": "Spontaneous Human Adult Stem Cell Transformation (2005)",
+   "doi": "10.1158/0008-5472.can-04-4194",
+   "retracted": 2010,
+   "cites": 1211,
+   "terms": [
+    "Spontaneous",
+    "Transformation",
+    "Adult",
+    "Stem"
+   ],
+   "direct": 75,
+   "chains3": 35,
+   "chains4plus": 4,
+   "relay": 35,
+   "relay_after": 33,
+   "relay_after_silent": 32,
+   "longest": 5
+  },
+  {
+   "id": "W2055969761",
+   "label": "Age Related Changes in NAD+ Metabolism Oxidative Stress and Sirt1 Activity in Wistar Rats (2011)",
+   "doi": "10.1371/journal.pone.0019194",
+   "retracted": 2024,
+   "cites": 645,
+   "terms": [
+    "Wistar",
+    "Sirt1",
+    "NAD",
+    "Rats"
+   ],
+   "direct": 53,
+   "chains3": 107,
+   "chains4plus": 27,
+   "relay": 107,
+   "relay_after": 30,
+   "relay_after_silent": 30,
+   "longest": 5
+  },
+  {
+   "id": "W2802565200",
+   "label": "Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality (2018)",
+   "doi": "10.1056/nejmoa1712231",
+   "retracted": 2020,
+   "cites": 561,
+   "terms": [
+    "Blood-Pressure",
+    "Clinic",
+    "Ambulatory",
+    "Measurements"
+   ],
+   "direct": 34,
+   "chains3": 35,
+   "chains4plus": 15,
+   "relay": 32,
+   "relay_after": 31,
+   "relay_after_silent": 30,
+   "longest": 4
+  },
+  {
+   "id": "W1855443516",
+   "label": "Concentration-dependent toxicity of iron oxide nanoparticles mediated by increased oxidative stress (2010)",
+   "doi": "10.2147/ijn.s13244",
+   "retracted": 2022,
+   "cites": 535,
+   "terms": [
+    "iron",
+    "toxicity",
+    "nanoparticles",
+    "Concentration-dependent"
+   ],
+   "direct": 27,
+   "chains3": 148,
+   "chains4plus": 73,
+   "relay": 49,
+   "relay_after": 31,
+   "relay_after_silent": 29,
+   "longest": 5
+  },
+  {
+   "id": "W2094303590",
+   "label": "Structure of MsbA from E. coli: A Homolog of the Multidrug Resistance ATP Binding Cassette (ABC) Transporters (2001)",
+   "doi": "10.1126/science.293.5536.1793",
+   "retracted": 2006,
+   "cites": 752,
+   "terms": [
+    "MsbA",
+    "Cassette",
+    "ABC",
+    "ATP"
+   ],
+   "direct": 10,
+   "chains3": 29,
+   "chains4plus": 2,
+   "relay": 27,
+   "relay_after": 27,
+   "relay_after_silent": 27,
+   "longest": 4
+  },
+  {
+   "id": "W2002021255",
+   "label": "Synergistic Activation of Estrogen Receptor with Combinations of Environmental Chemicals (1996)",
+   "doi": "10.1126/science.272.5267.1489",
+   "retracted": 1997,
+   "cites": 562,
+   "terms": [
+    "Synergistic",
+    "Chemicals",
+    "Estrogen",
+    "Combinations"
+   ],
+   "direct": 6,
+   "chains3": 45,
+   "chains4plus": 18,
+   "relay": 25,
+   "relay_after": 25,
+   "relay_after_silent": 25,
+   "longest": 5
+  },
+  {
+   "id": "W2042103706",
+   "label": "Effect of vitamin and trace-element supplementation on immune responses and infection in elderly subjects (1992)",
+   "doi": "10.1016/0140-6736(92)93151-c",
+   "retracted": 2016,
+   "cites": 588,
+   "terms": [
+    "trace-element",
+    "supplementation",
+    "vitamin",
+    "immune"
+   ],
+   "direct": 6,
+   "chains3": 156,
+   "chains4plus": 121,
+   "relay": 25,
+   "relay_after": 25,
+   "relay_after_silent": 25,
+   "longest": 5
+  },
+  {
+   "id": "W3010810358",
+   "label": "Microbiome analyses of blood and tissues suggest cancer diagnostic approach (2020)",
+   "doi": "10.1038/s41586-020-2095-1",
+   "retracted": 2024,
+   "cites": 999,
+   "terms": [
+    "suggest",
+    "tissues",
+    "analyses",
+    "Microbiome"
+   ],
+   "direct": 82,
+   "chains3": 51,
+   "chains4plus": 11,
+   "relay": 51,
+   "relay_after": 25,
+   "relay_after_silent": 25,
+   "longest": 5
+  },
+  {
+   "id": "W2171217650",
+   "label": "Increased muscle PGC-1\u03b1 expression protects from sarcopenia and metabolic disease during aging (2009)",
+   "doi": "10.1073/pnas.0911570106",
+   "retracted": 2016,
+   "cites": 688,
+   "terms": [
+    "PGC-1\u03b1",
+    "sarcopenia",
+    "protects",
+    "aging"
+   ],
+   "direct": 74,
+   "chains3": 30,
+   "chains4plus": 7,
+   "relay": 29,
+   "relay_after": 25,
+   "relay_after_silent": 24,
+   "longest": 5
+  },
+  {
+   "id": "W1982535740",
+   "label": "MicroRNA-221/222 Negatively Regulates Estrogen Receptor\u03b1 and Is Associated with Tamoxifen Resistance in Breast Cancer (2008)",
+   "doi": "10.1074/jbc.m806041200",
+   "retracted": 2016,
+   "cites": 543,
+   "terms": [
+    "222",
+    "Tamoxifen",
+    "Estrogen",
+    "Negatively"
+   ],
+   "direct": 79,
+   "chains3": 38,
+   "chains4plus": 13,
+   "relay": 26,
+   "relay_after": 22,
+   "relay_after_silent": 22,
+   "longest": 4
+  },
+  {
+   "id": "W2156062569",
+   "label": "Cell\u2013cell signaling in Xanthomonas campestris involves an HD-GYP domain protein that functions in cyclic di-GMP turnover (2006)",
+   "doi": "10.1073/pnas.0600345103",
+   "retracted": 2017,
+   "cites": 607,
+   "terms": [
+    "Xanthomonas",
+    "HD-GYP",
+    "campestris",
+    "di-GMP"
+   ],
+   "direct": 77,
+   "chains3": 31,
+   "chains4plus": 9,
+   "relay": 26,
+   "relay_after": 22,
+   "relay_after_silent": 21,
+   "longest": 5
+  },
+  {
+   "id": "W2135110328",
+   "label": "Visfatin: A Protein Secreted by Visceral Fat That Mimics the Effects of Insulin (2004)",
+   "doi": "10.1126/science.1097243",
+   "retracted": 2007,
+   "cites": 2201,
+   "terms": [
+    "Visfatin",
+    "Mimics",
+    "Secreted",
+    "Visceral"
+   ],
+   "direct": 150,
+   "chains3": 20,
+   "chains4plus": 8,
+   "relay": 20,
+   "relay_after": 20,
+   "relay_after_silent": 20,
+   "longest": 4
+  },
+  {
+   "id": "W1999251458",
+   "label": "Hypoxia-inducible factors are required for chemotherapy resistance of breast cancer stem cells (2014)",
+   "doi": "10.1073/pnas.1421438111",
+   "retracted": 2022,
+   "cites": 493,
+   "terms": [
+    "Hypoxia-inducible",
+    "chemotherapy",
+    "required",
+    "stem"
+   ],
+   "direct": 59,
+   "chains3": 37,
+   "chains4plus": 14,
+   "relay": 30,
+   "relay_after": 19,
+   "relay_after_silent": 18,
+   "longest": 5
+  },
+  {
+   "id": "W2114789645",
+   "label": "Pericyte loss influences Alzheimer-like neurodegeneration in mice (2013)",
+   "doi": "10.1038/ncomms3932",
+   "retracted": 2024,
+   "cites": 628,
+   "terms": [
+    "Pericyte",
+    "neurodegeneration",
+    "loss",
+    "Alzheimer-like"
+   ],
+   "direct": 153,
+   "chains3": 65,
+   "chains4plus": 22,
+   "relay": 65,
+   "relay_after": 19,
+   "relay_after_silent": 18,
+   "longest": 5
+  },
+  {
+   "id": "W2004941068",
+   "label": "Acriflavine inhibits HIF-1 dimerization, tumor growth, and vascularization (2009)",
+   "doi": "10.1073/pnas.0909353106",
+   "retracted": 2023,
+   "cites": 498,
+   "terms": [
+    "Acriflavine",
+    "HIF-1",
+    "dimerization",
+    "vascularization"
+   ],
+   "direct": 96,
+   "chains3": 20,
+   "chains4plus": 3,
+   "relay": 20,
+   "relay_after": 14,
+   "relay_after_silent": 14,
+   "longest": 4
+  },
+  {
+   "id": "W1957642752",
+   "label": "Molecular characterization of LC3-associated phagocytosis reveals distinct roles for Rubicon, NOX2 and autophagy proteins (2015)",
+   "doi": "10.1038/ncb3192",
+   "retracted": 2024,
+   "cites": 794,
+   "terms": [
+    "LC3-associated",
+    "Rubicon",
+    "NOX2",
+    "phagocytosis"
+   ],
+   "direct": 150,
+   "chains3": 25,
+   "chains4plus": 16,
+   "relay": 25,
+   "relay_after": 12,
+   "relay_after_silent": 12,
+   "longest": 4
+  },
+  {
+   "id": "W2077608361",
+   "label": "Brain hydrogen sulfide is severely decreased in Alzheimer's disease (2002)",
+   "doi": "10.1016/s0006-291x(02)00422-9",
+   "retracted": 2005,
+   "cites": 864,
+   "terms": [
+    "severely",
+    "sulfide",
+    "hydrogen",
+    "Alzheimer"
+   ],
+   "direct": 15,
+   "chains3": 43,
+   "chains4plus": 32,
+   "relay": 12,
+   "relay_after": 12,
+   "relay_after_silent": 12,
+   "longest": 5
+  },
+  {
+   "id": "W3027680906",
+   "label": "Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis (2020)",
+   "doi": "10.1016/s0140-6736(20)31180-6",
+   "retracted": 2020,
+   "cites": 1039,
+   "terms": [
+    "COVID-19",
+    "macrolide",
+    "chloroquine",
+    "multinational"
+   ],
+   "direct": 85,
+   "chains3": 17,
+   "chains4plus": 3,
+   "relay": 14,
+   "relay_after": 12,
+   "relay_after_silent": 11,
+   "longest": 4
+  },
+  {
+   "id": "W2137274603",
+   "label": "Loss-of-Function Mutation in Toll-Like Receptor 4 Prevents Diet-Induced Obesity and Insulin Resistance (2007)",
+   "doi": "10.2337/db06-1595",
+   "retracted": 2016,
+   "cites": 941,
+   "terms": [
+    "Loss-of-Function",
+    "Diet-Induced",
+    "Toll-Like",
+    "Obesity"
+   ],
+   "direct": 56,
+   "chains3": 18,
+   "chains4plus": 7,
+   "relay": 11,
+   "relay_after": 8,
+   "relay_after_silent": 8,
+   "longest": 5
+  },
+  {
+   "id": "W2104584321",
+   "label": "Betatrophin: A Hormone that Controls Pancreatic \u03b2 Cell Proliferation (2013)",
+   "doi": "10.1016/j.cell.2013.04.008",
+   "retracted": 2017,
+   "cites": 504,
+   "terms": [
+    "Betatrophin",
+    "Proliferation",
+    "Hormone",
+    "Pancreatic"
+   ],
+   "direct": 88,
+   "chains3": 7,
+   "chains4plus": 0,
+   "relay": 7,
+   "relay_after": 7,
+   "relay_after_silent": 7,
+   "longest": 3
+  },
+  {
+   "id": "W2156140889",
+   "label": "The Role of CXCR7/RDC1 as a Chemokine Receptor for CXCL12/SDF-1 in Prostate Cancer (2007)",
+   "doi": "10.1074/jbc.m707465200",
+   "retracted": 2022,
+   "cites": 518,
+   "terms": [
+    "RDC1",
+    "CXCR7",
+    "SDF-1",
+    "CXCL12"
+   ],
+   "direct": 47,
+   "chains3": 18,
+   "chains4plus": 2,
+   "relay": 18,
+   "relay_after": 7,
+   "relay_after_silent": 7,
+   "longest": 4
+  },
+  {
+   "id": "W2887997888",
+   "label": "Parkin and PINK1 mitigate STING-induced inflammation (2018)",
+   "doi": "10.1038/s41586-018-0448-9",
+   "retracted": 2025,
+   "cites": 1323,
+   "terms": [
+    "STING-induced",
+    "PINK1",
+    "Parkin",
+    "mitigate"
+   ],
+   "direct": 157,
+   "chains3": 83,
+   "chains4plus": 28,
+   "relay": 83,
+   "relay_after": 7,
+   "relay_after_silent": 7,
+   "longest": 5
+  },
+  {
+   "id": "W1965827991",
+   "label": "Mitochondrial Autophagy Is an HIF-1-dependent Adaptive Metabolic Response to Hypoxia (2008)",
+   "doi": "10.1074/jbc.m800102200",
+   "retracted": 2023,
+   "cites": 1733,
+   "terms": [
+    "HIF-1-dependent",
+    "Adaptive",
+    "Hypoxia",
+    "Autophagy"
+   ],
+   "direct": 102,
+   "chains3": 38,
+   "chains4plus": 17,
+   "relay": 38,
+   "relay_after": 6,
+   "relay_after_silent": 6,
+   "longest": 5
+  },
+  {
+   "id": "W1999312756",
+   "label": "Design of curcumin-loaded PLGA nanoparticles formulation with enhanced cellular uptake, and increased bioactivity in vitro and superior bioavailability in vivo (2009)",
+   "doi": "10.1016/j.bcp.2009.09.003",
+   "retracted": 2016,
+   "cites": 655,
+   "terms": [
+    "PLGA",
+    "bioactivity",
+    "bioavailability",
+    "formulation"
+   ],
+   "direct": 20,
+   "chains3": 22,
+   "chains4plus": 10,
+   "relay": 8,
+   "relay_after": 6,
+   "relay_after_silent": 6,
+   "longest": 5
+  },
+  {
+   "id": "W2135133274",
+   "label": "(p)ppGpp Controls Bacterial Persistence by Stochastic Induction of Toxin-Antitoxin Activity (2013)",
+   "doi": "10.1016/j.cell.2013.07.048",
+   "retracted": 2018,
+   "cites": 511,
+   "terms": [
+    "ppGpp",
+    "Toxin-Antitoxin",
+    "Stochastic",
+    "Induction"
+   ],
+   "direct": 28,
+   "chains3": 12,
+   "chains4plus": 5,
+   "relay": 6,
+   "relay_after": 6,
+   "relay_after_silent": 6,
+   "longest": 4
+  },
+  {
+   "id": "W2010023860",
+   "label": "Selective killing of cancer cells by a small molecule targeting the stress response to ROS (2011)",
+   "doi": "10.1038/nature10167",
+   "retracted": 2018,
+   "cites": 1094,
+   "terms": [
+    "ROS",
+    "killing",
+    "targeting",
+    "small"
+   ],
+   "direct": 40,
+   "chains3": 6,
+   "chains4plus": 0,
+   "relay": 5,
+   "relay_after": 5,
+   "relay_after_silent": 5,
+   "longest": 3
+  },
+  {
+   "id": "W2054939637",
+   "label": "Generation of pluripotent stem cells from adult human testis (2008)",
+   "doi": "10.1038/nature07404",
+   "retracted": 2014,
+   "cites": 546,
+   "terms": [
+    "testis",
+    "pluripotent",
+    "Generation",
+    "adult"
+   ],
+   "direct": 26,
+   "chains3": 25,
+   "chains4plus": 13,
+   "relay": 12,
+   "relay_after": 7,
+   "relay_after_silent": 5,
+   "longest": 5
+  },
+  {
+   "id": "W2158048826",
+   "label": "Pluripotency of mesenchymal stem cells derived from adult marrow (2002)",
+   "doi": "10.1038/nature00870",
+   "retracted": 2024,
+   "cites": 6255,
+   "terms": [
+    "Pluripotency",
+    "marrow",
+    "derived",
+    "mesenchymal"
+   ],
+   "direct": 43,
+   "chains3": 51,
+   "chains4plus": 30,
+   "relay": 51,
+   "relay_after": 5,
+   "relay_after_silent": 5,
+   "longest": 5
+  },
+  {
+   "id": "W2045855955",
+   "label": "APP binds DR6 to trigger axon pruning and neuron death via distinct caspases (2009)",
+   "doi": "10.1038/nature07767",
+   "retracted": 2023,
+   "cites": 1225,
+   "terms": [
+    "DR6",
+    "pruning",
+    "APP",
+    "axon"
+   ],
+   "direct": 141,
+   "chains3": 28,
+   "chains4plus": 15,
+   "relay": 19,
+   "relay_after": 4,
+   "relay_after_silent": 4,
+   "longest": 4
+  },
+  {
+   "id": "W2103743117",
+   "label": "Probing the MicroRNA and Small Interfering RNA Pathways with Virus-Encoded Suppressors of RNA Silencing (2004)",
+   "doi": "10.1105/tpc.020719",
+   "retracted": 2015,
+   "cites": 529,
+   "terms": [
+    "Virus-Encoded",
+    "Probing",
+    "Silencing",
+    "Interfering"
+   ],
+   "direct": 4,
+   "chains3": 15,
+   "chains4plus": 8,
+   "relay": 7,
+   "relay_after": 4,
+   "relay_after_silent": 4,
+   "longest": 4
+  },
+  {
+   "id": "W2107515803",
+   "label": "Genomic signatures to guide the use of chemotherapeutics (2006)",
+   "doi": "10.1038/nm1491",
+   "retracted": 2011,
+   "cites": 610,
+   "terms": [
+    "signatures",
+    "guide",
+    "chemotherapeutics",
+    "Genomic"
+   ],
+   "direct": 24,
+   "chains3": 6,
+   "chains4plus": 0,
+   "relay": 5,
+   "relay_after": 4,
+   "relay_after_silent": 4,
+   "longest": 3
+  },
+  {
+   "id": "W2160675481",
+   "label": "Detection of an Infectious Retrovirus, XMRV, in Blood Cells of Patients with Chronic Fatigue Syndrome (2009)",
+   "doi": "10.1126/science.1179052",
+   "retracted": 2011,
+   "cites": 578,
+   "terms": [
+    "XMRV",
+    "Retrovirus",
+    "Fatigue",
+    "Blood"
+   ],
+   "direct": 115,
+   "chains3": 4,
+   "chains4plus": 0,
+   "relay": 4,
+   "relay_after": 4,
+   "relay_after_silent": 4,
+   "longest": 3
+  },
+  {
+   "id": "W2202899490",
+   "label": "A mechanism for the suppression of homologous recombination in G1 cells (2015)",
+   "doi": "10.1038/nature16142",
+   "retracted": 2025,
+   "cites": 532,
+   "terms": [
+    "homologous",
+    "recombination",
+    "suppression",
+    "mechanism"
+   ],
+   "direct": 33,
+   "chains3": 78,
+   "chains4plus": 21,
+   "relay": 73,
+   "relay_after": 4,
+   "relay_after_silent": 4,
+   "longest": 4
+  },
+  {
+   "id": "W2035844407",
+   "label": "MicroRNA signatures of tumor-derived exosomes as diagnostic biomarkers of ovarian cancer (2008)",
+   "doi": "10.1016/j.ygyno.2008.04.033",
+   "retracted": 2023,
+   "cites": 2555,
+   "terms": [
+    "tumor-derived",
+    "signatures",
+    "exosomes",
+    "ovarian"
+   ],
+   "direct": 102,
+   "chains3": 34,
+   "chains4plus": 18,
+   "relay": 24,
+   "relay_after": 3,
+   "relay_after_silent": 3,
+   "longest": 5
+  },
+  {
+   "id": "W2100948166",
+   "label": "Proapoptotic BAX and BAK Modulate the Unfolded Protein Response by a Direct Interaction with IRE1\u03b1 (2006)",
+   "doi": "10.1126/science.1123480",
+   "retracted": 2024,
+   "cites": 752,
+   "terms": [
+    "IRE1\u03b1",
+    "Proapoptotic",
+    "BAK",
+    "Unfolded"
+   ],
+   "direct": 68,
+   "chains3": 9,
+   "chains4plus": 4,
+   "relay": 9,
+   "relay_after": 3,
+   "relay_after_silent": 3,
+   "longest": 4
+  },
+  {
+   "id": "W1993932802",
+   "label": "Microtubule-associated protein 1 light chain 3 alpha (LC3)-associated phagocytosis is required for the efficient clearance of dead cells (2011)",
+   "doi": "10.1073/pnas.1113421108",
+   "retracted": 2025,
+   "cites": 708,
+   "terms": [
+    "-associated",
+    "LC3",
+    "dead",
+    "phagocytosis"
+   ],
+   "direct": 132,
+   "chains3": 60,
+   "chains4plus": 14,
+   "relay": 59,
+   "relay_after": 2,
+   "relay_after_silent": 2,
+   "longest": 5
+  },
+  {
+   "id": "W2012300945",
+   "label": "BRCA1 Required for Transcription-Coupled Repair of Oxidative DNA Damage (1998)",
+   "doi": "10.1126/science.281.5379.1009",
+   "retracted": 2003,
+   "cites": 543,
+   "terms": [
+    "BRCA1",
+    "Repair",
+    "Damage",
+    "Oxidative"
+   ],
+   "direct": 16,
+   "chains3": 133,
+   "chains4plus": 96,
+   "relay": 2,
+   "relay_after": 2,
+   "relay_after_silent": 2,
+   "longest": 5
+  },
+  {
+   "id": "W2108733083",
+   "label": "An enhanced transient expression system in plants based on suppression of gene silencing by the p19 protein of tomato bushy stunt virus (2003)",
+   "doi": "10.1046/j.1365-313x.2003.01676.x",
+   "retracted": 2015,
+   "cites": 2048,
+   "terms": [
+    "bushy",
+    "stunt",
+    "p19",
+    "tomato"
+   ],
+   "direct": 47,
+   "chains3": 2,
+   "chains4plus": 0,
+   "relay": 2,
+   "relay_after": 2,
+   "relay_after_silent": 2,
+   "longest": 3
+  },
+  {
+   "id": "W2151498098",
+   "label": "TGF-\u03b2 signaling regulates neuronal C1q expression and developmental synaptic refinement (2013)",
+   "doi": "10.1038/nn.3560",
+   "retracted": 2022,
+   "cites": 623,
+   "terms": [
+    "C1q",
+    "TGF-\u03b2",
+    "refinement",
+    "synaptic"
+   ],
+   "direct": 99,
+   "chains3": 23,
+   "chains4plus": 13,
+   "relay": 12,
+   "relay_after": 2,
+   "relay_after_silent": 2,
+   "longest": 5
+  },
+  {
+   "id": "W2171694875",
+   "label": "Carbon Nanotubes Are Able To Penetrate Plant Seed Coat and Dramatically Affect Seed Germination and Plant Growth (2009)",
+   "doi": "10.1021/nn900887m",
+   "retracted": 2012,
+   "cites": 1213,
+   "terms": [
+    "Coat",
+    "Able",
+    "Dramatically",
+    "Germination"
+   ],
+   "direct": 19,
+   "chains3": 4,
+   "chains4plus": 0,
+   "relay": 2,
+   "relay_after": 2,
+   "relay_after_silent": 2,
+   "longest": 3
+  },
+  {
+   "id": "W3093425386",
+   "label": "Room-temperature superconductivity in a carbonaceous sulfur hydride (2020)",
+   "doi": "10.1038/s41586-020-2801-z",
+   "retracted": 2022,
+   "cites": 638,
+   "terms": [
+    "hydride",
+    "Room-temperature",
+    "carbonaceous",
+    "superconductivity"
+   ],
+   "direct": 25,
+   "chains3": 31,
+   "chains4plus": 7,
+   "relay": 2,
+   "relay_after": 2,
+   "relay_after_silent": 2,
+   "longest": 5
+  },
+  {
+   "id": "W2033363278",
+   "label": "Lysyl oxidase is essential for hypoxia-induced metastasis (2006)",
+   "doi": "10.1038/nature04695",
+   "retracted": 2020,
+   "cites": 1472,
+   "terms": [
+    "Lysyl",
+    "oxidase",
+    "hypoxia-induced",
+    "essential"
+   ],
+   "direct": 100,
+   "chains3": 3,
+   "chains4plus": 0,
+   "relay": 3,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W2132735690",
+   "label": "Cardiac stem cells in patients with ischaemic cardiomyopathy (SCIPIO): initial results of a randomised phase 1 trial (2011)",
+   "doi": "10.1016/s0140-6736(11)61590-0",
+   "retracted": 2019,
+   "cites": 1401,
+   "terms": [
+    "SCIPIO",
+    "ischaemic",
+    "cardiomyopathy",
+    "initial"
+   ],
+   "direct": 44,
+   "chains3": 2,
+   "chains4plus": 0,
+   "relay": 2,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W2140607197",
+   "label": "Hypoxia-inducible Factor 1 (HIF-1) Promotes Extracellular Matrix Remodeling under Hypoxic Conditions by Inducing P4HA1, P4HA2, and PLOD2 Expression in Fibroblasts (2013)",
+   "doi": "10.1074/jbc.m112.442939",
+   "retracted": 2023,
+   "cites": 515,
+   "terms": [
+    "P4HA1",
+    "P4HA2",
+    "PLOD2",
+    "HIF-1"
+   ],
+   "direct": 54,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W2143144750",
+   "label": "Combination treatment of angiotensin-II receptor blocker and angiotensin-converting-enzyme inhibitor in non-diabetic renal disease (COOPERATE): a randomised controlled trial (2003)",
+   "doi": "10.1016/s0140-6736(03)12229-5",
+   "retracted": 2009,
+   "cites": 917,
+   "terms": [
+    "non-diabetic",
+    "blocker",
+    "angiotensin-II",
+    "COOPERATE"
+   ],
+   "direct": 8,
+   "chains3": 3,
+   "chains4plus": 1,
+   "relay": 1,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 4
+  },
+  {
+   "id": "W2144717644",
+   "label": "DEAD-box RNA helicase subunits of the Drosha complex are required for processing of rRNA and a subset of microRNAs (2007)",
+   "doi": "10.1038/ncb1577",
+   "retracted": 2014,
+   "cites": 523,
+   "terms": [
+    "DEAD-box",
+    "Drosha",
+    "helicase",
+    "subset"
+   ],
+   "direct": 42,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W2163656090",
+   "label": "Safety Evaluation and Risk Assessment of the Herbicide Roundup and Its Active Ingredient, Glyphosate, for Humans (2000)",
+   "doi": "10.1006/rtph.1999.1371",
+   "retracted": 2025,
+   "cites": 1113,
+   "terms": [
+    "Roundup",
+    "Glyphosate",
+    "Herbicide",
+    "Ingredient"
+   ],
+   "direct": 25,
+   "chains3": 69,
+   "chains4plus": 29,
+   "relay": 10,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 5
+  },
+  {
+   "id": "W2473078624",
+   "label": "Chiral Majorana fermion modes in a quantum anomalous Hall insulator\u2013superconductor structure (2017)",
+   "doi": "10.1126/science.aag2792",
+   "retracted": 2022,
+   "cites": 596,
+   "terms": [
+    "Majorana",
+    "fermion",
+    "Hall",
+    "Chiral"
+   ],
+   "direct": 14,
+   "chains3": 2,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W2795546864",
+   "label": "CircHIPK3 promotes colorectal cancer growth and metastasis by sponging miR-7 (2018)",
+   "doi": "10.1038/s41419-018-0454-8",
+   "retracted": 2024,
+   "cites": 552,
+   "terms": [
+    "CircHIPK3",
+    "sponging",
+    "miR-7",
+    "colorectal"
+   ],
+   "direct": 114,
+   "chains3": 3,
+   "chains4plus": 0,
+   "relay": 3,
+   "relay_after": 1,
+   "relay_after_silent": 1,
+   "longest": 3
+  },
+  {
+   "id": "W1593145356",
+   "label": "The hypoxic cancer secretome induces pre-metastatic bone lesions through lysyl oxidase (2015)",
+   "doi": "10.1038/nature14492",
+   "retracted": 2023,
+   "cites": 558,
+   "terms": [
+    "lysyl",
+    "pre-metastatic",
+    "secretome",
+    "hypoxic"
+   ],
+   "direct": 27,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W1769686661",
+   "label": "Regression of human metastatic renal cell carcinoma after vaccination with tumor cell\u2013dendritic cell hybrids (2000)",
+   "doi": "10.1038/73193",
+   "retracted": 2003,
+   "cites": 695,
+   "terms": [
+    "hybrids",
+    "vaccination",
+    "Regression",
+    "dendritic"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1970590929",
+   "label": "Purification and ex vivo expansion of postnatal human marrow mesodermal progenitor cells (2001)",
+   "doi": "10.1182/blood.v98.9.2615",
+   "retracted": 2009,
+   "cites": 1308,
+   "terms": [
+    "mesodermal",
+    "Purification",
+    "postnatal",
+    "expansion"
+   ],
+   "direct": 0,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W1978944350",
+   "label": "A Pleiotropically Acting MicroRNA, miR-31, Inhibits Breast Cancer Metastasis (2009)",
+   "doi": "10.1016/j.cell.2009.03.047",
+   "retracted": 2015,
+   "cites": 855,
+   "terms": [
+    "miR-31",
+    "Pleiotropically",
+    "Acting",
+    "MicroRNA"
+   ],
+   "direct": 15,
+   "chains3": 11,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W1985634754",
+   "label": "Methyl-CpG Binding Protein MBD1 Couples Histone H3 Methylation at Lysine 9 by SETDB1 to DNA Replication and Chromatin Assembly (2004)",
+   "doi": "10.1016/j.molcel.2004.06.043",
+   "retracted": 2019,
+   "cites": 621,
+   "terms": [
+    "MBD1",
+    "SETDB1",
+    "Methyl-CpG",
+    "Couples"
+   ],
+   "direct": 47,
+   "chains3": 9,
+   "chains4plus": 1,
+   "relay": 9,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 4
+  },
+  {
+   "id": "W2000131570",
+   "label": "Worlds Apart? The Reception of Genetically Modified Foods in Europe and the U.S. (1999)",
+   "doi": "10.1126/science.285.5426.384",
+   "retracted": 2000,
+   "cites": 695,
+   "terms": [
+    "Apart",
+    "Reception",
+    "Worlds",
+    "Foods"
+   ],
+   "direct": 0,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2024182816",
+   "label": "Activation of the AMP-activated Protein Kinase by the Anti-diabetic Drug Metformin in Vivo. Role of mitochondrial reactive nitrogen species (2004)",
+   "doi": "10.1074/jbc.m404421200",
+   "retracted": 2019,
+   "cites": 529,
+   "terms": [
+    "Anti-diabetic",
+    "nitrogen",
+    "AMP-activated",
+    "Metformin"
+   ],
+   "direct": 7,
+   "chains3": 4,
+   "chains4plus": 1,
+   "relay": 1,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 4
+  },
+  {
+   "id": "W2035159051",
+   "label": "DNA barcoding detects contamination and substitution in North American herbal products (2013)",
+   "doi": "10.1186/1741-7015-11-222",
+   "retracted": 2024,
+   "cites": 531,
+   "terms": [
+    "barcoding",
+    "detects",
+    "herbal",
+    "contamination"
+   ],
+   "direct": 35,
+   "chains3": 22,
+   "chains4plus": 3,
+   "relay": 4,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 4
+  },
+  {
+   "id": "W2044161294",
+   "label": "Non-blinking semiconductor nanocrystals (2009)",
+   "doi": "10.1038/nature08072",
+   "retracted": 2015,
+   "cites": 734,
+   "terms": [
+    "Non-blinking",
+    "semiconductor",
+    "nanocrystals"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2045117117",
+   "label": "Rescue of the spinal muscular atrophy phenotype in a mouse model by early postnatal delivery of SMN (2010)",
+   "doi": "10.1038/nbt.1610",
+   "retracted": 2022,
+   "cites": 766,
+   "terms": [
+    "SMN",
+    "Rescue",
+    "muscular",
+    "postnatal"
+   ],
+   "direct": 35,
+   "chains3": 7,
+   "chains4plus": 3,
+   "relay": 4,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 4
+  },
+  {
+   "id": "W2052606906",
+   "label": "Ammonia synthesis by N 2 and steam electrolysis in molten hydroxide suspensions of nanoscale Fe 2 O 3 (2014)",
+   "doi": "10.1126/science.1254234",
+   "retracted": 2020,
+   "cites": 795,
+   "terms": [
+    "molten",
+    "hydroxide",
+    "steam",
+    "Ammonia"
+   ],
+   "direct": 3,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2063905114",
+   "label": "Identification of a Novel Gammaretrovirus in Prostate Tumors of Patients Homozygous for R462Q RNASEL Variant (2006)",
+   "doi": "10.1371/journal.ppat.0020025",
+   "retracted": 2012,
+   "cites": 608,
+   "terms": [
+    "Gammaretrovirus",
+    "R462Q",
+    "RNASEL",
+    "Homozygous"
+   ],
+   "direct": 35,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W2072594041",
+   "label": "Changes in Energy Balance and Body Composition at Menopause: A Controlled Longitudinal Study (1995)",
+   "doi": "10.7326/0003-4819-123-9-199511010-00005",
+   "retracted": 2003,
+   "cites": 633,
+   "terms": [
+    "Menopause",
+    "Balance",
+    "Energy",
+    "Composition"
+   ],
+   "direct": 8,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2075481535",
+   "label": "A specific amyloid-\u03b2 protein assembly in the brain impairs memory (2006)",
+   "doi": "10.1038/nature04533",
+   "retracted": 2024,
+   "cites": 3141,
+   "terms": [
+    "impairs",
+    "assembly",
+    "amyloid-\u03b2",
+    "memory"
+   ],
+   "direct": 23,
+   "chains3": 12,
+   "chains4plus": 4,
+   "relay": 8,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 4
+  },
+  {
+   "id": "W2097679827",
+   "label": "Patient-Specific Embryonic Stem Cells Derived from Human SCNT Blastocysts (2005)",
+   "doi": "10.1126/science.1112286",
+   "retracted": 2006,
+   "cites": 532,
+   "terms": [
+    "SCNT",
+    "Blastocysts",
+    "Embryonic",
+    "Derived"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2102744645",
+   "label": "Novel Role of gp91 phox -Containing NAD(P)H Oxidase in Vascular Endothelial Growth Factor\u2013Induced Signaling and Angiogenesis (2002)",
+   "doi": "10.1161/01.res.0000046227.65158.f8",
+   "retracted": 2014,
+   "cites": 519,
+   "terms": [
+    "gp91",
+    "phox",
+    "-Containing",
+    "NAD"
+   ],
+   "direct": 7,
+   "chains3": 5,
+   "chains4plus": 1,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 4
+  },
+  {
+   "id": "W2116397695",
+   "label": "Clinical transplantation of a tissue-engineered airway (2008)",
+   "doi": "10.1016/s0140-6736(08)61598-6",
+   "retracted": 2023,
+   "cites": 1596,
+   "terms": [
+    "tissue-engineered",
+    "airway",
+    "transplantation"
+   ],
+   "direct": 28,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 1,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W2117847125",
+   "label": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children (1998)",
+   "doi": "10.1016/s0140-6736(97)11096-0",
+   "retracted": 2010,
+   "cites": 3602,
+   "terms": [
+    "Ileal-lymphoid-nodular",
+    "non-specific",
+    "pervasive",
+    "hyperplasia"
+   ],
+   "direct": 4,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2121277505",
+   "label": "A Genomic Strategy to Refine Prognosis in Early-Stage Non\u2013Small-Cell Lung Cancer (2006)",
+   "doi": "10.1056/nejmoa060467",
+   "retracted": 2011,
+   "cites": 606,
+   "terms": [
+    "Refine",
+    "Early-Stage",
+    "Small-Cell",
+    "Non"
+   ],
+   "direct": 1,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2126983686",
+   "label": "Signing at the beginning makes ethics salient and decreases dishonest self-reports in comparison to signing at the end (2012)",
+   "doi": "10.1073/pnas.1209746109",
+   "retracted": 2021,
+   "cites": 517,
+   "terms": [
+    "Signing",
+    "dishonest",
+    "salient",
+    "beginning"
+   ],
+   "direct": 3,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W2135819747",
+   "label": "A Bacterium That Can Grow by Using Arsenic Instead of Phosphorus (2010)",
+   "doi": "10.1126/science.1197258",
+   "retracted": 2025,
+   "cites": 530,
+   "terms": [
+    "Instead",
+    "Grow",
+    "Arsenic",
+    "Phosphorus"
+   ],
+   "direct": 17,
+   "chains3": 3,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W2136905998",
+   "label": "5-Aza-Deoxycytidine Induces Selective Degradation of DNA Methyltransferase 1 by a Proteasomal Pathway That Requires the KEN Box, Bromo-Adjacent Homology Domain, and Nuclear Localization Signal (2005)",
+   "doi": "10.1128/mcb.25.11.4727-4741.2005",
+   "retracted": 2022,
+   "cites": 494,
+   "terms": [
+    "5-Aza-Deoxycytidine",
+    "Bromo-Adjacent",
+    "KEN",
+    "Box"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2155143410",
+   "label": "Evidence of a Pluripotent Human Embryonic Stem Cell Line Derived from a Cloned Blastocyst (2004)",
+   "doi": "10.1126/science.1094515",
+   "retracted": 2006,
+   "cites": 823,
+   "terms": [
+    "Cloned",
+    "Blastocyst",
+    "Line",
+    "Pluripotent"
+   ],
+   "direct": 7,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2167263616",
+   "label": "Ocean acidification disrupts the innate ability of fish to detect predator olfactory cues (2009)",
+   "doi": "10.1111/j.1461-0248.2009.01400.x",
+   "retracted": 2026,
+   "cites": 632,
+   "terms": [
+    "acidification",
+    "predator",
+    "Ocean",
+    "fish"
+   ],
+   "direct": 24,
+   "chains3": 42,
+   "chains4plus": 11,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 5
+  },
+  {
+   "id": "W2288271511",
+   "label": "A mathematical model explains saturating axon guidance responses to molecular gradients (2016)",
+   "doi": "10.7554/elife.12248",
+   "retracted": 2018,
+   "cites": 1137,
+   "terms": [
+    "axon",
+    "saturating",
+    "gradients",
+    "guidance"
+   ],
+   "direct": 1,
+   "chains3": 2,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W2479048415",
+   "label": "Magnetic carbon (2001)",
+   "doi": "10.1038/35099527",
+   "retracted": 2006,
+   "cites": 606,
+   "terms": [
+    "carbon",
+    "Magnetic"
+   ],
+   "direct": 2,
+   "chains3": 0,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 0
+  },
+  {
+   "id": "W2554324297",
+   "label": "High-Capacitance Mechanism for Ti 3 C 2 T x MXene by in Situ Electrochemical Raman Spectroscopy Investigation (2016)",
+   "doi": "10.1021/acsnano.6b06597",
+   "retracted": 2021,
+   "cites": 564,
+   "terms": [
+    "MXene",
+    "High-Capacitance",
+    "Raman",
+    "Situ"
+   ],
+   "direct": 1,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W2766253867",
+   "label": "Quantized Majorana conductance (2018)",
+   "doi": "10.1038/nature26142",
+   "retracted": 2021,
+   "cites": 624,
+   "terms": [
+    "Quantized",
+    "Majorana",
+    "conductance"
+   ],
+   "direct": 3,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W2910441369",
+   "label": "Incorporation of UiO-66-NH2 MOF into the PAN/chitosan nanofibers for adsorption and membrane filtration of Pb(II), Cd(II) and Cr(VI) ions from aqueous solutions (2019)",
+   "doi": "10.1016/j.jhazmat.2019.01.024",
+   "retracted": 2026,
+   "cites": 541,
+   "terms": [
+    "UiO-66-NH2",
+    "MOF",
+    "nanofibers",
+    "PAN"
+   ],
+   "direct": 11,
+   "chains3": 2,
+   "chains4plus": 0,
+   "relay": 2,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  },
+  {
+   "id": "W2963673177",
+   "label": "Viral pathogenicity determinants are suppressors of transgene silencing in Nicotiana benthamiana (1998)",
+   "doi": "10.1093/emboj/17.22.6739",
+   "retracted": 2015,
+   "cites": 1202,
+   "terms": [
+    "Nicotiana",
+    "benthamiana",
+    "silencing",
+    "Viral"
+   ],
+   "direct": 19,
+   "chains3": 70,
+   "chains4plus": 29,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 5
+  },
+  {
+   "id": "W3010930696",
+   "label": "Hydroxychloroquine and azithromycin as a treatment of COVID-19: results of an open-label non-randomized clinical trial (2020)",
+   "doi": "10.1016/j.ijantimicag.2020.105949",
+   "retracted": 2024,
+   "cites": 5557,
+   "terms": [
+    "COVID-19",
+    "non-randomized",
+    "azithromycin",
+    "open-label"
+   ],
+   "direct": 115,
+   "chains3": 11,
+   "chains4plus": 5,
+   "relay": 8,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 4
+  },
+  {
+   "id": "W4411023767",
+   "label": "Warming accelerates global drought severity (2025)",
+   "doi": "10.1038/s41586-025-09047-2",
+   "retracted": 2026,
+   "cites": 589,
+   "terms": [
+    "drought",
+    "Warming",
+    "accelerates",
+    "severity"
+   ],
+   "direct": 24,
+   "chains3": 1,
+   "chains4plus": 0,
+   "relay": 0,
+   "relay_after": 0,
+   "relay_after_silent": 0,
+   "longest": 3
+  }
+ ],
+ "examples": [
+  {
+   "case": "Cockayne Syndrome A and B Proteins Differentially Regulate Recruitment of Chromatin Remodeling and Repair Factors to Stalled RNA Polymerase II In Vivo (2006)",
+   "retracted": 2021,
+   "steps": [
+    {
+     "year": 2006,
+     "type": null,
+     "title": "RETRACTED: Cockayne Syndrome A and B Proteins Differentially Regulate Recruitment of Chromatin Remodeling and Repair Factors to Stalled RNA Polymerase II In Vivo",
+     "doi": "10.1016/j.molcel.2006.06.029",
+     "sentence": null
+    },
+    {
+     "year": 2012,
+     "type": "review",
+     "title": "ATP-dependent chromatin remodeling in the DNA-damage response",
+     "doi": "10.1186/1756-8935-5-4",
+     "sentence": "CSB is able to remodel chromatin in vitro in an ATP-dependent fashion [ ], and is required for the recruitment of NER factors to sites of TC-NER [ ], but its precise activity and whether it remodels nucleosomes during TC-NER in vivo remains unknown."
+    },
+    {
+     "year": 2015,
+     "type": "review",
+     "title": "Chromatin dynamics after DNA damage: The legacy of the access\u2013repair\u2013restore model",
+     "doi": "10.1016/j.dnarep.2015.09.014",
+     "sentence": "Future studies will determine if DDB2 acts in association with nucleosome remodelers to promote chromatin rearrangement, many of which are know to be recruited to UVC-damaged chromatin and, or, to facilitate repair (reviewed in [ ])."
+    },
+    {
+     "year": 2026,
+     "type": "article",
+     "title": "Daxx-Dependent H3.3 Deposition Promotes Double-Strand Breaks Repair by Homologous Recombination",
+     "doi": "10.3390/cells15020162",
+     "sentence": "H3.3 Deposition at Damage Sites Influences 53BP1 Relocalization on DNA Lesions Since chromatin remodelling is a critical early event during the DDR [ ], we decided to evaluate if and how DAXX affects the apical steps of this signalling cascade."
+    }
+   ]
+  },
+  {
+   "case": "Predictive Validity of a Medication Adherence Measure in an Outpatient Setting (2008)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2008,
+     "type": null,
+     "title": "Retracted: Predictive Validity of a Medication Adherence Measure in an Outpatient Setting",
+     "doi": "10.1111/j.1751-7176.2008.07572.x",
+     "sentence": null
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Factors associated with medication adherence of hypertensive patients in the Philippines: a systematic review",
+     "doi": "10.1186/s40885-021-00176-0",
+     "sentence": "Morisky Medication Adherence Scale [ ] MMAS-8 [ ] MMAS-8 is a series of eight binary questions, a \u201cNo\u201d is one point."
+    },
+    {
+     "year": 2024,
+     "type": "article",
+     "title": "Is Satisfaction with the Medication Provisions of the Senior Citizens Act and Frequency of Senior Identification Card Use Associated with Medication Compliance among Hypertensive Patients in the Philippines?",
+     "doi": "10.47895/amp.vi0.10732",
+     "sentence": "Additionally, a study on the effects of patient education interventions reveals that educational programs significantly improve adherence rates and blood pressure control among hypertensive Filipino patients, suggesting that integrating educational initiatives into healthcare services can enhance medication compliance."
+    }
+   ]
+  },
+  {
+   "case": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation (2012)",
+   "retracted": 2019,
+   "steps": [
+    {
+     "year": 2012,
+     "type": null,
+     "title": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation",
+     "doi": "10.1021/am300292v",
+     "sentence": null
+    },
+    {
+     "year": 2017,
+     "type": "review",
+     "title": "Chitosan based metallic nanocomposite scaffolds as antimicrobial wound dressings",
+     "doi": "10.1016/j.bioactmat.2017.11.003",
+     "sentence": "Sudheesh Kumar et al., developed flexible and microporous chitosan hydrogel/nZnO composite bandages (CZBs) using nZnO and chitosan hydrogel ."
+    },
+    {
+     "year": 2026,
+     "type": "review",
+     "title": "Seed Mucilage Polysaccharides: A Comprehensive Review of Molecular Architecture, Green Extraction Technologies, Bioactivities, and Industrial Applications",
+     "doi": "10.3390/foods15152616",
+     "sentence": "This property has been exploited in composite antimicrobial materials: antibacterial zinc oxide nanoparticles (ZnO-NPs) combined with xanthan gum, chitosan, or cellulose produce antagonistic action against harmful microbes while improving structural properties in various product formats [ , , ]."
+    }
+   ]
+  },
+  {
+   "case": "Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality (2018)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2018,
+     "type": null,
+     "title": "RETRACTED: Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality",
+     "doi": "10.1056/nejmoa1712231",
+     "sentence": null
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "Prognostic Value of Masked Uncontrolled Hypertension: Systematic Review and Meta-Analysis",
+     "doi": "10.1161/hypertensionaha.118.11499",
+     "sentence": "In addition, MUCH can be detected by using either ambulatory BP monitoring , \u2013 , , , , , , \u2013 or home BP measurement , , , , ."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Association of clinic and ambulatory blood pressure with new\u2010onset atrial fibrillation: A meta\u2010analysis of observational studies",
+     "doi": "10.1111/jch.14256",
+     "sentence": ", , , , , , In such a context, some studies have also evaluated whether ambulatory BP is superior to clinic BP in predicting new\u2010onset AF."
+    },
+    {
+     "year": 2022,
+     "type": "review",
+     "title": "Obstructive Sleep Apnea and Atrial Fibrillation",
+     "doi": "10.3390/jcm11051242",
+     "sentence": "A recent meta-analysis showed that daytime, nighttime, and 24-h systolic blood pressure (BP) are similarly associated with future AF and that ambulatory systolic BP is a better predictor than clinic BP [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Predictive Validity of a Medication Adherence Measure in an Outpatient Setting (2008)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2008,
+     "type": null,
+     "title": "Retracted: Predictive Validity of a Medication Adherence Measure in an Outpatient Setting",
+     "doi": "10.1111/j.1751-7176.2008.07572.x",
+     "sentence": null
+    },
+    {
+     "year": 2015,
+     "type": "review",
+     "title": "Medication Adherence Measures: An Overview",
+     "doi": "10.1155/2015/217047",
+     "sentence": "The additional items focus on medication-taking behaviors, especially related to underuse, such as forgetfulness, so barriers to adherence can be identified more clearly [ ]. 93% sensitivity and 53% specificity were reported while validating in \u201cvery low income minority patients treated for hypertension seeking routine care in a clinic setting\u201d [ ]."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Artificial Intelligence Solutions to Increase Medication Adherence in Patients With Non-communicable Diseases",
+     "doi": "10.3389/fdgth.2021.669869",
+     "sentence": "There are several ways to assess medication adherence; subjective measures can be useful for providing explanations about a patient's non-adherence, whereas objective measures may help to more precisely record an individual's medication-taking behavior ( )."
+    },
+    {
+     "year": 2025,
+     "type": "review",
+     "title": "Artificial Intelligence in Medication Management for Older Adults in Low\u2010 and Middle\u2010Income Countries: A Narrative Review",
+     "doi": "10.1002/agm2.70051",
+     "sentence": "AI\u2010driven interventions have demonstrated the capacity to enhance medication safety, adherence, and polypharmacy reduction, yet their application remains fragmented [ , ]."
+    }
+   ]
+  },
+  {
+   "case": "Characterization of enhanced antibacterial effects of novel silver nanoparticles (2007)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2007,
+     "type": null,
+     "title": "Retracted: Characterization of enhanced antibacterial effects of novel silver nanoparticles",
+     "doi": "10.1088/0957-4484/18/22/225103",
+     "sentence": null
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "Similarities and Differences between Silver Ions and Silver in Nanoforms as Antibacterial Agents",
+     "doi": "10.3390/ijms19020444",
+     "sentence": "At present, more and more publications concerning the synthesis and antibacterial activity of silver nanoforms are being published [ , , , , , , , , , , , , , , , , , , , , , , ]."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Silver Nanoparticles and Their Antibacterial Applications",
+     "doi": "10.3390/ijms22137202",
+     "sentence": "Because of the knowledge and evidence existing of the antibacterial activity of silver [ ], with the emergence of nanotechnology, the exploration of the antibacterial capacity of AgNPs was an evident path."
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "Silver Nanoparticles: A Comprehensive Review of Synthesis Methods and Chemical and Physical Properties",
+     "doi": "10.3390/nano14181527",
+     "sentence": "This avoids premature disintegration and enhances the antibacterial activity of the NPs [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Cell\u2013cell signaling in Xanthomonas campestris involves an HD-GYP domain protein that functions in cyclic di-GMP turnover (2006)",
+   "retracted": 2017,
+   "steps": [
+    {
+     "year": 2006,
+     "type": null,
+     "title": "RETRACTED: Cell\u2013cell signaling in Xanthomonas campestris involves an HD-GYP domain protein that functions in cyclic di-GMP turnover",
+     "doi": "10.1073/pnas.0600345103",
+     "sentence": null
+    },
+    {
+     "year": 2015,
+     "type": "review",
+     "title": "The DSF Family of Cell\u2013Cell Signals: An Expanding Class of Bacterial Virulence Regulators",
+     "doi": "10.1371/journal.ppat.1004986",
+     "sentence": "Perception of DSF by RpfC is linked to phosphorylation of the HD-GYP domain regulator RpfG and alteration in the cellular level of the second messenger cyclic di-GMP [ , ]."
+    },
+    {
+     "year": 2020,
+     "type": "article",
+     "title": "Characterization of a Novel Quorum-Quenching Bacterial Strain, Burkholderia anthina HN-8, and Its Biocontrol Potential against Black Rot Disease Caused by Xanthomonas campestris pv. campestris",
+     "doi": "10.3390/microorganisms8101485",
+     "sentence": "Introduction Diffusible signal factor (DSF), a signal molecule produced by Xanthomonas campestris pv. campestris ( Xcc ), is a type of cis unsaturated fatty acid with a chemical structure of 11-methyl-2-dodecylene acid [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation (2012)",
+   "retracted": 2019,
+   "steps": [
+    {
+     "year": 2012,
+     "type": null,
+     "title": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation",
+     "doi": "10.1021/am300292v",
+     "sentence": null
+    },
+    {
+     "year": 2022,
+     "type": "review",
+     "title": "ZnO nanostructured materials and their potential applications: progress, challenges and perspectives",
+     "doi": "10.1039/d1na00880c",
+     "sentence": "The nanocomposite bandage characterized by biodegradability, microporosity and biocompatibility produced elevated wound healing in Sprague-Dawley rats and boosted re-epithelialization and collagen deposition at a remarkable pace."
+    },
+    {
+     "year": 2023,
+     "type": "review",
+     "title": "Advances in Organic\u2013Inorganic Hybrid Latex Particles via In Situ Emulsion Polymerization",
+     "doi": "10.3390/polym15142995",
+     "sentence": "The multifunctional zinc oxide (ZnO) nanoparticles have drawn considerable attention in recent years [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Predictive Validity of a Medication Adherence Measure in an Outpatient Setting (2008)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2008,
+     "type": null,
+     "title": "Retracted: Predictive Validity of a Medication Adherence Measure in an Outpatient Setting",
+     "doi": "10.1111/j.1751-7176.2008.07572.x",
+     "sentence": null
+    },
+    {
+     "year": 2019,
+     "type": "review",
+     "title": "Self-Reported Medication Adherence Measured With Morisky Medication Adherence Scales and Its Determinants in Hypertensive Patients Aged \u226560 Years: A Systematic Review and Meta-Analysis",
+     "doi": "10.3389/fphar.2019.00168",
+     "sentence": "Originally designed as a four-item scale, the Morisky, Green and Levine (MGL) Medication Adherence Scale, with \u201cyes\u201d or \u201cno\u201d response categories, since 2008 it is also available in an eight-item version (MMAS-8), which aside from seven dichotomous statements, includes also one scored on a five-point Likert-type scale (Morisky et al., )."
+    },
+    {
+     "year": 2024,
+     "type": "article",
+     "title": "Construct Validation and Reliability Assessment of Tamil Translated Hill-Bone\u2013Compliance to High Blood Pressure Therapy Scale Among Hypertensive Patients in Rural Puducherry, South India",
+     "doi": "10.4103/ijcm.ijcm_334_23",
+     "sentence": "Furthermore, the use of MMAS questionnaires requires licensing that is high priced.[ ] Recently, the Hill-Bone\u2013Compliance to High Blood Pressure Therapy Scale (HB-HBP) has gained importance among clinicians for the measurement of hypertensive medication adherence in outpatient settings.[ ] In addition to medication adherence, HB-HBP has additional items that measure the shortcomings of the MMAS scale."
+    }
+   ]
+  },
+  {
+   "case": "Predictive Validity of a Medication Adherence Measure in an Outpatient Setting (2008)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2008,
+     "type": null,
+     "title": "Retracted: Predictive Validity of a Medication Adherence Measure in an Outpatient Setting",
+     "doi": "10.1111/j.1751-7176.2008.07572.x",
+     "sentence": null
+    },
+    {
+     "year": 2019,
+     "type": "review",
+     "title": "Self-Reported Medication Adherence Measured With Morisky Medication Adherence Scales and Its Determinants in Hypertensive Patients Aged \u226560 Years: A Systematic Review and Meta-Analysis",
+     "doi": "10.3389/fphar.2019.00168",
+     "sentence": "Originally designed as a four-item scale, the Morisky, Green and Levine (MGL) Medication Adherence Scale, with \u201cyes\u201d or \u201cno\u201d response categories, since 2008 it is also available in an eight-item version (MMAS-8), which aside from seven dichotomous statements, includes also one scored on a five-point Likert-type scale (Morisky et al., )."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "How can we improve antidepressant adherence in the management of depression? A targeted review and 10 clinical recommendations",
+     "doi": "10.1590/1516-4446-2020-0935",
+     "sentence": "In another RCT exploring the impact of pharmacist interventions on adherence and measurable patient outcomes among depressed patients, the self-report Morisky Medication Adherence Scale (MMAS) was used."
+    },
+    {
+     "year": 2025,
+     "type": "article",
+     "title": "A Multicentre Clinical Trial Protocol of Shuganjieyu Capsules Combined With Fluoxetine in the Treatment of Depression",
+     "doi": "10.7759/cureus.84280",
+     "sentence": "Additionally, due to numerous adverse reactions, especially in the early stage of treatment, patient adherence to medication is severely affected [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Cockayne Syndrome A and B Proteins Differentially Regulate Recruitment of Chromatin Remodeling and Repair Factors to Stalled RNA Polymerase II In Vivo (2006)",
+   "retracted": 2021,
+   "steps": [
+    {
+     "year": 2006,
+     "type": null,
+     "title": "RETRACTED: Cockayne Syndrome A and B Proteins Differentially Regulate Recruitment of Chromatin Remodeling and Repair Factors to Stalled RNA Polymerase II In Vivo",
+     "doi": "10.1016/j.molcel.2006.06.029",
+     "sentence": null
+    },
+    {
+     "year": 2012,
+     "type": "review",
+     "title": "ATP-dependent chromatin remodeling in the DNA-damage response",
+     "doi": "10.1186/1756-8935-5-4",
+     "sentence": "CSB is able to remodel chromatin in vitro in an ATP-dependent fashion [ ], and is required for the recruitment of NER factors to sites of TC-NER [ ], but its precise activity and whether it remodels nucleosomes during TC-NER in vivo remains unknown."
+    },
+    {
+     "year": 2023,
+     "type": "article",
+     "title": "Unnatural Amino Acid Crosslinking for Increased Spatiotemporal Resolution of Chromatin Dynamics",
+     "doi": "10.3390/ijms241612879",
+     "sentence": "Moreover, it is increasingly clear that chromatin remodeling complexes partake in essential roles in the DNA damage response pathways [ , , , ]."
+    }
+   ]
+  },
+  {
+   "case": "Bacterial persistence by RNA endonucleases (2011)",
+   "retracted": 2018,
+   "steps": [
+    {
+     "year": 2011,
+     "type": null,
+     "title": "RETRACTED: Bacterial persistence by RNA endonucleases",
+     "doi": "10.1073/pnas.1100186108",
+     "sentence": null
+    },
+    {
+     "year": 2017,
+     "type": "review",
+     "title": "The Importance of the Expendable: Toxin\u2013Antitoxin Genes in Plasmids and Chromosomes",
+     "doi": "10.3389/fmicb.2017.01479",
+     "sentence": "In addition to its role in plasmid maintenance, ccdAB F was shown to contribute to bacterial persistence ( ), a role that was also proposed for several chromosomal TA systems ( ) and that has been questioned as reductionist recently ( ; )."
+    },
+    {
+     "year": 2020,
+     "type": "article",
+     "title": "hipBA toxin-antitoxin systems mediate persistence in Caulobacter crescentus",
+     "doi": "10.1038/s41598-020-59283-x",
+     "sentence": "TA systems can provide stability to mobile genetic elements in bacterial chromosomes, but a growing body of work indicates that TA modules are involved in additional processes including biofilm formation, phage resistance, stress responses, and antibiotic persistence \u2013 ."
+    }
+   ]
+  },
+  {
+   "case": "Predictive Validity of a Medication Adherence Measure in an Outpatient Setting (2008)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2008,
+     "type": null,
+     "title": "Retracted: Predictive Validity of a Medication Adherence Measure in an Outpatient Setting",
+     "doi": "10.1111/j.1751-7176.2008.07572.x",
+     "sentence": null
+    },
+    {
+     "year": 2017,
+     "type": "review",
+     "title": "Accuracy of a screening tool for medication adherence: A systematic review and meta-analysis of the Morisky Medication Adherence Scale-8",
+     "doi": "10.1371/journal.pone.0187139",
+     "sentence": "This threshold was suggested by Morisky, developer of MMAS-8, as a criterion of good adherence to medication [ ]."
+    },
+    {
+     "year": 2024,
+     "type": "article",
+     "title": "Quality of life and associated factors among patients with glaucoma attending at Boru Meda General Hospital, Northeast Ethiopia",
+     "doi": "10.1038/s41598-024-77422-6",
+     "sentence": "Nonadherent A person with glaucoma and using antiglaucoma drugs and scoring 3 or more on the 8-item Morisky medication adherence screening tool ."
+    }
+   ]
+  },
+  {
+   "case": "Multiple Atherosclerotic Plaque Rupture in Acute Coronary Syndrome: A Three-Vessel Intravascular Ultrasound Study (2002)",
+   "retracted": 2012,
+   "steps": [
+    {
+     "year": 2002,
+     "type": null,
+     "title": "Multiple Atherosclerotic Plaque Rupture in Acute Coronary Syndrome: A Three-Vessel Intravascular Ultrasound Study",
+     "doi": "10.1161/01.cir.0000025609.13806.31",
+     "sentence": null
+    },
+    {
+     "year": 2013,
+     "type": "review",
+     "title": "Biomechanics of Atherosclerotic Coronary Plaque: Site, Stability and In Vivo Elasticity Modeling",
+     "doi": "10.1007/s10439-013-0888-1",
+     "sentence": ", Such vulnerable plaques can be directly or indirectly visualized by various techniques, including intravascular ultrasound (IVUS), , optical coherence tomography, , computed tomography and magnetic resonance imaging."
+    },
+    {
+     "year": 2025,
+     "type": "article",
+     "title": "Evaluating Carotid Plaque Stiffness with Ultrasound 2D Shear-Wave Elastography in Patients Undergoing Coronary Artery Bypass Grafting",
+     "doi": "10.3390/diagnostics15030338",
+     "sentence": "The composition and morphology of plaques significantly affect their biomechanical characteristics and susceptibility to rupture [ , ]."
+    }
+   ]
+  },
+  {
+   "case": "Loss-of-Function Mutation in Toll-Like Receptor 4 Prevents Diet-Induced Obesity and Insulin Resistance (2007)",
+   "retracted": 2016,
+   "steps": [
+    {
+     "year": 2007,
+     "type": null,
+     "title": "Loss-of-Function Mutation in Toll-Like Receptor 4 Prevents Diet-Induced Obesity and Insulin Resistance",
+     "doi": "10.2337/db06-1595",
+     "sentence": null
+    },
+    {
+     "year": 2011,
+     "type": "review",
+     "title": "Vagal afferent neurons in high fat diet-induced obesity; intestinal microflora, gut inflammation and cholecystokinin",
+     "doi": "10.1016/j.physbeh.2011.02.040",
+     "sentence": "Similarly, TLR-4 KO mice are also relatively resistant to diet-induced obesity [ \u2013 ]."
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Brain\u2013gut\u2013microbiome interactions in obesity and food addiction",
+     "doi": "10.1038/s41575-020-0341-5",
+     "sentence": "In addition to changes in ingestive behavior, there are likely numerous other mechanisms contributing to high-fat diet-induced obesity, such as gut microbiota-driven remodeling of the intestinal transcriptome to favor an obesogenic signaling cascade."
+    }
+   ]
+  },
+  {
+   "case": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation (2012)",
+   "retracted": 2019,
+   "steps": [
+    {
+     "year": 2012,
+     "type": null,
+     "title": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation",
+     "doi": "10.1021/am300292v",
+     "sentence": null
+    },
+    {
+     "year": 2014,
+     "type": "review",
+     "title": "Nanomedicine in the management of microbial infection \u2013 Overview and perspectives",
+     "doi": "10.1016/j.nantod.2014.06.003",
+     "sentence": "For example, chitosan was shown to greatly enhance the antimicrobial properties of incorporated TiO 2 , ZnO, and Ag nanoparticles by forming membranes or nanogels[ , ]."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "NanoZnO-modified titanium implants for enhanced anti-bacterial activity, osteogenesis and corrosion resistance",
+     "doi": "10.1186/s12951-021-01099-6",
+     "sentence": "In particular, inorganic nanoparticles, such as ZnO, CuO, and Ag nanoparticles, have shown effective antimicrobial activity against pathogenic microorganisms and have been widely used on implants [ , ]."
+    },
+    {
+     "year": 2026,
+     "type": "review",
+     "title": "Metal Oxide and Nanozeolite\u2013Biopolymer Bionanocomposites: Interfacial Stabilization, Functional Properties, and Biomedical Applications",
+     "doi": "10.3390/ijms272310662",
+     "sentence": "Within such coatings, ZnO and TiO 2 contribute broad-spectrum antimicrobial protection, SiO 2 refines structural integrity and surface properties, and redox-active nanoparticles regulate local oxidative conditions to support a pro-regenerative peri-implant environment [ , , ]."
+    }
+   ]
+  },
+  {
+   "case": "The economic commitment of climate change (2024)",
+   "retracted": 2025,
+   "steps": [
+    {
+     "year": 2024,
+     "type": null,
+     "title": "RETRACTED ARTICLE: The economic commitment of climate change",
+     "doi": "10.1038/s41586-024-07219-0",
+     "sentence": null
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "The 2024 report of the Lancet Countdown on health and climate change: facing record-breaking threats from delayed action",
+     "doi": "10.1016/s0140-6736(24)01822-1",
+     "sentence": "The health impacts of climate change contribute to economic losses, increase health system costs, limit labour productivity, and threaten important economic sectors, including tourism."
+    },
+    {
+     "year": 2025,
+     "type": "review",
+     "title": "Effects of Climate Change on Health and Health Systems: A Systematic Review of Preparedness, Resilience, and Challenges",
+     "doi": "10.3390/ijerph22020232",
+     "sentence": "First and foremost, political will is required and putting health at the center through cross-sectoral collaboration in all climate change policies at international, national, and local levels [ ]."
+    },
+    {
+     "year": 2026,
+     "type": "article",
+     "title": "The need for adjusting the script; characteristics and future directions of deployable healthcare facilities for climate-change-induced disasters",
+     "doi": "10.3389/fpubh.2026.1872329",
+     "sentence": "> Introduction The World Health Organization defines climate change as the greatest challenge to health in the current century, as it affects all aspects of human health at the individual and population level ( ), and therefore calls upon healthcare systems to prepare accordingly ( )."
+    }
+   ]
+  },
+  {
+   "case": "Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction (2018)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2018,
+     "type": null,
+     "title": "RETRACTED: Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction",
+     "doi": "10.1001/jamainternmed.2018.3713",
+     "sentence": null
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Effect of burnout among physicians on observed adverse patient outcomes: a literature review",
+     "doi": "10.1186/s12913-021-06371-x",
+     "sentence": "Recent reviews suggest a link between physician burnout and negative impact on patient care, including increased medical errors [ \u2013 ]."
+    },
+    {
+     "year": 2026,
+     "type": "article",
+     "title": "Adverse childhood experiences and burnout among health care providers in primary care: the moderating role of resilience",
+     "doi": "10.1017/s1463423626100851",
+     "sentence": "High levels of HCP burnout are concerning in that they threaten healthcare quality (Khullar, ) and safety (Dewa et al ., ); specifically, burnout is associated with increased medical errors (Tawfik et al ., ; Owoe et al ., ; Li et al ., ), reduced patient satisfaction (Anagnostopoulos et al ., ), and poorer clinical outcomes (Mangory et al ., )."
+    }
+   ]
+  },
+  {
+   "case": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation (2012)",
+   "retracted": 2019,
+   "steps": [
+    {
+     "year": 2012,
+     "type": null,
+     "title": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation",
+     "doi": "10.1021/am300292v",
+     "sentence": null
+    },
+    {
+     "year": 2022,
+     "type": "review",
+     "title": "ZnO nanostructured materials and their potential applications: progress, challenges and perspectives",
+     "doi": "10.1039/d1na00880c",
+     "sentence": "The nanocomposite bandage characterized by biodegradability, microporosity and biocompatibility produced elevated wound healing in Sprague-Dawley rats and boosted re-epithelialization and collagen deposition at a remarkable pace."
+    },
+    {
+     "year": 2026,
+     "type": "review",
+     "title": "Environmental classification of synthetic methods for zinc oxide nanoparticles: a comparative review of sustainable green and conventional approaches with their diverse applications",
+     "doi": "10.1039/d5na00954e",
+     "sentence": "Based upon previous findings and in the continuation of review articles on ZnO nanoparticles, this review classifies the synthesis of ZnO nanoparticles into two primary categories: conventional chemical methods and eco-friendly or biological (green) methods."
+    }
+   ]
+  },
+  {
+   "case": "Predictive Validity of a Medication Adherence Measure in an Outpatient Setting (2008)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2008,
+     "type": null,
+     "title": "Retracted: Predictive Validity of a Medication Adherence Measure in an Outpatient Setting",
+     "doi": "10.1111/j.1751-7176.2008.07572.x",
+     "sentence": null
+    },
+    {
+     "year": 2015,
+     "type": "review",
+     "title": "Improving diabetes medication adherence: successful, scalable interventions",
+     "doi": "10.2147/ppa.s69651",
+     "sentence": "At the conclusion of the 3-week study the mean scores for knowledge, adherence to medication (measured using the 8-item Morisky Medication Adherence Scale), and diet were significantly improved in the intervention relative to the control groups; these differences persisted 6 weeks after the intervention."
+    },
+    {
+     "year": 2017,
+     "type": "review",
+     "title": "Cost of medication adherence and persistence in type 2 diabetes mellitus: a literature review",
+     "doi": "10.2147/ppa.s136639",
+     "sentence": ", A recent systematic review evaluating interventions for DM medication adherence improvement concluded that telephone interventions performed by nurses, pharmacists, and other health care professionals did result in greater adherence, and that patients were also more likely to take medication when laboratory results were available through point-of-care HbA 1c testing."
+    },
+    {
+     "year": 2023,
+     "type": "review",
+     "title": "Gender-Related Factors in Medication Adherence for Metabolic and Cardiovascular Health",
+     "doi": "10.3390/metabo13101087",
+     "sentence": "Indeed, low medication adherence can have a powerful impact on morbidity and mortality in the management of chronic diseases [ , , , , , ]."
+    },
+    {
+     "year": 2026,
+     "type": "article",
+     "title": "Gender-based comparison of clinical, epidemiological, and laboratory characteristics in hemodialysis patients: a retrospective analysis",
+     "doi": "10.1590/1806-9282.20250982",
+     "sentence": "In addition, poor adherence to dietary phosphate restrictions and phosphate binder use, previously reported more frequently among men in other settings , , may contribute to our findings."
+    }
+   ]
+  },
+  {
+   "case": "Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction (2018)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2018,
+     "type": null,
+     "title": "RETRACTED: Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction",
+     "doi": "10.1001/jamainternmed.2018.3713",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Interventions to reduce burnout of physicians and nurses: An overview of systematic reviews and meta-analyses",
+     "doi": "10.1097/md.0000000000020992",
+     "sentence": "[ \u2013 ] Reducing burnout has been recognized as a fundamental health care policy goal across the globe, and health care organizations are encouraged to invest efforts to improve physicians\u2019 and nurses\u2019 wellness, particularly for early-career physicians and nurses."
+    },
+    {
+     "year": 2021,
+     "type": "article",
+     "title": "Factors Affecting Occupational Burnout Among Nurses Including Job Satisfaction, Life Satisfaction, and Life Orientation: A Cross-Sectional Study",
+     "doi": "10.2147/prbm.s325325",
+     "sentence": "According to Zhang et al, comprehensive interventions based on current knowledge are needed to reduce occupational burnout in healthcare professionals, especially doctors and nurses."
+    }
+   ]
+  },
+  {
+   "case": "Characterization of enhanced antibacterial effects of novel silver nanoparticles (2007)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2007,
+     "type": null,
+     "title": "Retracted: Characterization of enhanced antibacterial effects of novel silver nanoparticles",
+     "doi": "10.1088/0957-4484/18/22/225103",
+     "sentence": null
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "Similarities and Differences between Silver Ions and Silver in Nanoforms as Antibacterial Agents",
+     "doi": "10.3390/ijms19020444",
+     "sentence": "At present, more and more publications concerning the synthesis and antibacterial activity of silver nanoforms are being published [ , , , , , , , , , , , , , , , , , , , , , , ]."
+    },
+    {
+     "year": 2023,
+     "type": "review",
+     "title": "Effect of Size, Shape and Surface Functionalization on the Antibacterial Activity of Silver Nanoparticles",
+     "doi": "10.3390/jfb14050244",
+     "sentence": "Silver nanoparticles (AgNPs) have been extensively studied, and they have been reported to have an effect against both Gram-negative and Gram-positive bacteria, although Gram-positive bacteria are less sensitive to the action of AgNPs than Gram-negative ones [ , , ]."
+    },
+    {
+     "year": 2024,
+     "type": "article",
+     "title": "Viability and antibacterial properties of Ba2-x AgxFeMoO6(x=0.0, 0.05) double perovskite oxides",
+     "doi": "10.1016/j.heliyon.2024.e38869",
+     "sentence": "Silver nanoparticles can adhere to the bacterial cell membrane, disrupting essential functions such as respiration and diffusion [ , ]."
+    }
+   ]
+  },
+  {
+   "case": "Microbiome analyses of blood and tissues suggest cancer diagnostic approach (2020)",
+   "retracted": 2024,
+   "steps": [
+    {
+     "year": 2020,
+     "type": null,
+     "title": "RETRACTED ARTICLE: Microbiome analyses of blood and tissues suggest cancer diagnostic approach",
+     "doi": "10.1038/s41586-020-2095-1",
+     "sentence": null
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "The microbiome and human cancer",
+     "doi": "10.1126/science.abc4552",
+     "sentence": "Nejman et al. ( ) and Poore et al. ( ) suggest distinct intratumoral microbiomes among >30 cancer types ( ), proposing their applicability to blood-based diagnostics and providing imaging evidence of these microbes\u2019 intratumoral spatial distribution and intracellular localization in seven cancer types, although imaging evidence remains lacking for most cancer types."
+    },
+    {
+     "year": 2023,
+     "type": "review",
+     "title": "Triangulating nutrigenomics, metabolomics and microbiomics toward personalized nutrition and healthy living",
+     "doi": "10.1186/s40246-023-00561-w",
+     "sentence": "While only a few microorganisms have been officially recognized as causes of cancer in humans, recent research suggests that numerous microbial species may influence or participate in cancer development [ \u2013 ]."
+    },
+    {
+     "year": 2026,
+     "type": "review",
+     "title": "Carob (Ceratonia siliqua L.) as a functional synbiotic matrix: biochemical composition, probiotic compatibility, and gut microbiota modulation in food systems",
+     "doi": "10.3389/fnut.2026.1959688",
+     "sentence": "The rationale is well grounded, since the FUT2 non-secretor phenotype goes with lower bifidobacterial abundance and reduced SCFA production, and current personalised nutrition frameworks recommend combining microbiota data, host genotyping and multi-omic analyses to identify probable responders and non-responders in advance ( , , )."
+    }
+   ]
+  },
+  {
+   "case": "Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19 (2020)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2020,
+     "type": null,
+     "title": "RETRACTED: Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19",
+     "doi": "10.1056/nejmoa2007621",
+     "sentence": null
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Type 2 Diabetes Mellitus and COVID-19: A Narrative Review",
+     "doi": "10.3389/fendo.2021.609470",
+     "sentence": "According to a recent study ( ), the use of A.C.E. inhibitors in COVID-19 patients, was associated with lower mortality after hospital discharge (no association was found for the use of A.R.B.s)."
+    },
+    {
+     "year": 2022,
+     "type": "review",
+     "title": "GLP-1 receptor agonists and renal outcomes in patients with diabetes mellitus type 2 and diabetic kidney disease: state of the art",
+     "doi": "10.1093/ckj/sfac069",
+     "sentence": "Although it is not possible at present to make recommendations on this specific use, the metabolic and anti-inflammation beneficial effects might identify GLP-1-based drugs as fundamental tools for treating COVID-19 patients [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Characterization of enhanced antibacterial effects of novel silver nanoparticles (2007)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2007,
+     "type": null,
+     "title": "Retracted: Characterization of enhanced antibacterial effects of novel silver nanoparticles",
+     "doi": "10.1088/0957-4484/18/22/225103",
+     "sentence": null
+    },
+    {
+     "year": 2019,
+     "type": "review",
+     "title": "Synthesis of Silver Nanoparticles Mediated by Fungi: A Review",
+     "doi": "10.3389/fbioe.2019.00287",
+     "sentence": "The lower effects of silver nanoparticles toward gram-positive bacteria may be because the peptidoglycans that compose the cell wall act as a barrier that prevents internalization of the nanoparticles (Shrivastava et al., )."
+    },
+    {
+     "year": 2025,
+     "type": "review",
+     "title": "Silver Nanoparticles (AgNPs): Comprehensive Insights into Bio/Synthesis, Key Influencing Factors, Multifaceted Applications, and Toxicity\u2500A 2024 Update",
+     "doi": "10.1021/acsomega.4c11045",
+     "sentence": "\u2212 3.2.2 pH The synthesis of silver nanoparticles (AgNPs) is significantly influenced by pH levels."
+    },
+    {
+     "year": 2026,
+     "type": "article",
+     "title": "Eco-Friendly In Situ Fabrication of Silver Nanoparticle-Loaded Chitosan Nanogels for Antibacterial Applications",
+     "doi": "10.3390/gels12020135",
+     "sentence": "Silver nanoparticles can be synthesized through various physical and chemical methods [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Effect of vitamin and trace-element supplementation on immune responses and infection in elderly subjects (1992)",
+   "retracted": 2016,
+   "steps": [
+    {
+     "year": 1992,
+     "type": null,
+     "title": "RETRACTED: Effect of vitamin and trace-element supplementation on immune responses and infection in elderly subjects",
+     "doi": "10.1016/0140-6736(92)93151-c",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Antiviral Functional Foods and Exercise Lifestyle Prevention of Coronavirus",
+     "doi": "10.3390/nu12092633",
+     "sentence": "Selected food supplements and micronutrient vitamins and trace elements have been reviewed elsewhere in terms of optimizing the immune responses [ , , ]."
+    },
+    {
+     "year": 2022,
+     "type": "review",
+     "title": "Immunonutrition and SARS-CoV-2 Infection in Children with Obesity",
+     "doi": "10.3390/nu14091701",
+     "sentence": "In fact, a recent review showed how viral infections can be caused by a compromised immune system, resulting in an insufficient reserve of micronutrients (both vitamins and trace elements) [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Cellular APOBEC3G restricts HIV-1 infection in resting CD4+ T cells (2005)",
+   "retracted": 2010,
+   "steps": [
+    {
+     "year": 2005,
+     "type": null,
+     "title": "Cellular APOBEC3G restricts HIV-1 infection in resting CD4+ T cells",
+     "doi": "10.1038/nature03493",
+     "sentence": null
+    },
+    {
+     "year": 2013,
+     "type": "review",
+     "title": "Multiple APOBEC3 Restriction Factors for HIV-1 and One Vif to Rule Them All",
+     "doi": "10.1016/j.jmb.2013.10.033",
+     "sentence": "Anti-HIV activities of other APOBEC3 proteins: A3DE, A3F and A3H A3G has been identified as a potent restriction factor of HIV-1\u0394 vif in the natural target cells of infection - PBMCs, monocyte-derived macrophages, and dendritic cells; however, the role of A3DE, A3F, and A3H in HIV-1 restriction is more controversial."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "PP2A Phosphatase as an Emerging Viral Host Factor",
+     "doi": "10.3389/fcimb.2021.725615",
+     "sentence": "Although mostly known for its ability to target APOBEC3 restriction factors for proteasomal degradation ( ; ), intense studies on the HIV-1 Vif accessory protein revealed that the cell cycle arrest induced by Vif occurs through its targeted degradation of B56 ( ; ; ; )."
+    }
+   ]
+  },
+  {
+   "case": "Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19 (2020)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2020,
+     "type": null,
+     "title": "RETRACTED: Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19",
+     "doi": "10.1056/nejmoa2007621",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Effect of Renin-Angiotensin-Aldosterone System Inhibitors in Patients with COVID-19: a Systematic Review and Meta-analysis of 28,872 Patients",
+     "doi": "10.1007/s11883-020-00880-6",
+     "sentence": "The patients with cardiovascular diseases are at particular risk of COVID-19 infections [ , ]."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Comorbidities in rheumatic diseases need special consideration during the COVID-19 pandemic",
+     "doi": "10.1007/s00296-020-04764-5",
+     "sentence": "A good number of meta-analyses have been carried out looking at the effects of renin\u2013angiotensin inhibitors in COVID-19, and now there is sufficient proof that the use of ACE-inhibitors for any indication reduces mortality in COVID-19 [ ]."
+    },
+    {
+     "year": 2022,
+     "type": "review",
+     "title": "Diabetes-Modifying Antirheumatic Drugs: The Roles of DMARDs as Glucose-Lowering Agents",
+     "doi": "10.3390/medicina58050571",
+     "sentence": "Initially, there was also a concern among rheumatologists that patients with rheumatic diseases may be at increased risk for COVID-19-related morbidity and mortality; however, data have shown that the main drivers for worse clinical outcomes in patients with rheumatic diseases are male sex, age, and comorbidities such as diabetes and CVD [ , ]."
+    }
+   ]
+  },
+  {
+   "case": "Characterization of enhanced antibacterial effects of novel silver nanoparticles (2007)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2007,
+     "type": null,
+     "title": "Retracted: Characterization of enhanced antibacterial effects of novel silver nanoparticles",
+     "doi": "10.1088/0957-4484/18/22/225103",
+     "sentence": null
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "Similarities and Differences between Silver Ions and Silver in Nanoforms as Antibacterial Agents",
+     "doi": "10.3390/ijms19020444",
+     "sentence": "At present, more and more publications concerning the synthesis and antibacterial activity of silver nanoforms are being published [ , , , , , , , , , , , , , , , , , , , , , , ]."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Silver Nanoparticles and Their Antibacterial Applications",
+     "doi": "10.3390/ijms22137202",
+     "sentence": "Because of the knowledge and evidence existing of the antibacterial activity of silver [ ], with the emergence of nanotechnology, the exploration of the antibacterial capacity of AgNPs was an evident path."
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "Advances in smart nanotechnology-supported photodynamic therapy for cancer",
+     "doi": "10.1038/s41420-024-02236-4",
+     "sentence": "In recent years, Silver nanoparticles (AgNPs) have emerged as pivotal agents in antimicrobial therapy owing to their large surface area, minimal dosage requirements, and notable antibacterial effects [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Structure of MsbA from E. coli: A Homolog of the Multidrug Resistance ATP Binding Cassette (ABC) Transporters (2001)",
+   "retracted": 2006,
+   "steps": [
+    {
+     "year": 2001,
+     "type": null,
+     "title": "Structure of MsbA from E. coli: A Homolog of the Multidrug Resistance ATP Binding Cassette (ABC) Transporters",
+     "doi": "10.1126/science.293.5536.1793",
+     "sentence": null
+    },
+    {
+     "year": 2019,
+     "type": "review",
+     "title": "Insect ATP-Binding Cassette (ABC) Transporters: Roles in Xenobiotic Detoxification and Bt Insecticidal Activity",
+     "doi": "10.3390/ijms20112829",
+     "sentence": "Structure and Mechanism of ABC Transporters Structural models of ABC transporters are based on the crystal structure of different bacterial proteins that act as importers such as vitamin B12 transporter BtuCDF from E. coli and exporters such as the multidrug exporter Sav1866 from Staphylococcus aureus or related flippases such as MsbA lipid flippase from E. coli [ , , ]."
+    },
+    {
+     "year": 2025,
+     "type": "article",
+     "title": "Genome-Wide Identification, Function, and Expression Analysis of the ABC Transporter Gene Family in Forest Musk Deer (Moschus berezovskii) Under Musk Secretion Stage",
+     "doi": "10.3390/ani15243630",
+     "sentence": "Discussion The ABC transporter superfamily represents one of the most ancient and evolutionarily conserved protein families, facilitating the ATP-dependent translocation of a diverse array of substrates across biological membranes [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis (2020)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2020,
+     "type": null,
+     "title": "RETRACTED: Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis",
+     "doi": "10.1016/s0140-6736(20)31180-6",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Macrolides and viral infections: focus on azithromycin in COVID-19 pathology",
+     "doi": "10.1016/j.ijantimicag.2020.106053",
+     "sentence": "The authors compared in-hospital mortality of patients treated with the combination macrolide/quinoline derivatives with those of patients receiving no treatments for COVID-19; they found that the combinations where associated with an increased risk of mortality ."
+    },
+    {
+     "year": 2021,
+     "type": "article",
+     "title": "Comparison of clinical features and laboratory findings of coronavirus disease 2019 and influenza A and B infections in children: a single-center study",
+     "doi": "10.3345/cep.2021.00066",
+     "sentence": "Macrolides were the mainstay treatment for COVID-19 infection in our study due to their possible immunomodulatory, anti-inflammatory, and antiviral effects shown in previous studies [ , ]."
+    }
+   ]
+  },
+  {
+   "case": "Predictive Validity of a Medication Adherence Measure in an Outpatient Setting (2008)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2008,
+     "type": null,
+     "title": "Retracted: Predictive Validity of a Medication Adherence Measure in an Outpatient Setting",
+     "doi": "10.1111/j.1751-7176.2008.07572.x",
+     "sentence": null
+    },
+    {
+     "year": 2017,
+     "type": "review",
+     "title": "Nonadherence to antihypertensive drugs: A systematic review and meta-analysis",
+     "doi": "10.1097/md.0000000000005641",
+     "sentence": "Some of the scales suitable for measuring adherence in hypertension patients include Morisky medication adherence scale-8 (MMAS-8), [ ] Brief Medication Questionnaire by Svarstad et al, [ ] the Hill-Bone Compliance scale, [ ] and the most recent Adherence scale by Culig et al."
+    },
+    {
+     "year": 2022,
+     "type": "review",
+     "title": "Global Burden, Regional Differences, Trends, and Health Consequences of Medication Nonadherence for Hypertension During 2010 to 2020: A Meta\u2010Analysis Involving 27 Million Patients",
+     "doi": "10.1161/jaha.122.026582",
+     "sentence": ", , , , Moreover, the high heterogeneity of results from previous meta\u2010analyses has not been adequately investigated using subgroup analyses or meta\u2010regressions, despite the presence of multiple and complex factors associated with medication adherence."
+    },
+    {
+     "year": 2025,
+     "type": "review",
+     "title": "Improving medication adherence in type 2 diabetes: strategies for better clinical and economic outcomes",
+     "doi": "10.1007/s00125-025-06617-x",
+     "sentence": "Although data are typically less readily available in low- and middle-income countries, available evidence suggests that the prevalence of non-adherence may be higher than in high-income countries, potentially due to barriers such as limited healthcare access, cost of medications and lower health literacy [ ]."
+    }
+   ]
+  },
+  {
+   "case": "A Ligand-Gated Association between Cytoplasmic Domains of UNC5 and DCC Family Receptors Converts Netrin-Induced Growth Cone Attraction to Repulsion (1999)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 1999,
+     "type": null,
+     "title": "RETRACTED: A Ligand-Gated Association between Cytoplasmic Domains of UNC5 and DCC Family Receptors Converts Netrin-Induced Growth Cone Attraction to Repulsion",
+     "doi": "10.1016/s0092-8674(00)80804-1",
+     "sentence": null
+    },
+    {
+     "year": 2017,
+     "type": "review",
+     "title": "DCC mutation update: Congenital mirror movements, isolated agenesis of the corpus callosum, and developmental split brain syndrome",
+     "doi": "10.1002/humu.23361",
+     "sentence": "DCC is required for the transduction of NTN1-induced attractive and long-range repulsive signaling in the coordinated outgrowth and guidance of commissural axons that cross the anatomical midline of the body [ ; ; ]."
+    },
+    {
+     "year": 2024,
+     "type": "article",
+     "title": "Paroxysmal Dystonic Posturing Mimicking Nocturnal Leg Cramps as a Presenting Sign in an Infant with DCC Mutation, Callosal Agenesis and Mirror Movements",
+     "doi": "10.3390/jcm13041109",
+     "sentence": "The deleted in colorectal carcinoma (DCC) gene (MIM *120470) located in chromosome region 18q21.2 encodes the receptor for netrin-1 (NTN1) which promotes neuronal growth in the developing nervous system [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19 (2020)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2020,
+     "type": null,
+     "title": "RETRACTED: Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19",
+     "doi": "10.1056/nejmoa2007621",
+     "sentence": null
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Type 2 Diabetes Mellitus and COVID-19: A Narrative Review",
+     "doi": "10.3389/fendo.2021.609470",
+     "sentence": "According to a recent study ( ), the use of A.C.E. inhibitors in COVID-19 patients, was associated with lower mortality after hospital discharge (no association was found for the use of A.R.B.s)."
+    },
+    {
+     "year": 2026,
+     "type": "article",
+     "title": "Dysfunctional endogenous antibodies in type 2 diabetes mellitus mediate worse COVID-19 outcomes",
+     "doi": "10.1136/bmjdrc-2026-006069",
+     "sentence": "In addition, normoglycemia is linked to benefits for hospitalized people with COVID-19 with and without diabetes mellitus, whereas diabetes mellitus and uncontrolled hyperglycemia are linked to longer hospital stays and to mortality rates four times higher than those for people without diabetes or hyperglycemia."
+    }
+   ]
+  },
+  {
+   "case": "Cockayne Syndrome A and B Proteins Differentially Regulate Recruitment of Chromatin Remodeling and Repair Factors to Stalled RNA Polymerase II In Vivo (2006)",
+   "retracted": 2021,
+   "steps": [
+    {
+     "year": 2006,
+     "type": null,
+     "title": "RETRACTED: Cockayne Syndrome A and B Proteins Differentially Regulate Recruitment of Chromatin Remodeling and Repair Factors to Stalled RNA Polymerase II In Vivo",
+     "doi": "10.1016/j.molcel.2006.06.029",
+     "sentence": null
+    },
+    {
+     "year": 2012,
+     "type": "review",
+     "title": "ATP-dependent chromatin remodeling in the DNA-damage response",
+     "doi": "10.1186/1756-8935-5-4",
+     "sentence": "CSB is able to remodel chromatin in vitro in an ATP-dependent fashion [ ], and is required for the recruitment of NER factors to sites of TC-NER [ ], but its precise activity and whether it remodels nucleosomes during TC-NER in vivo remains unknown."
+    },
+    {
+     "year": 2019,
+     "type": "review",
+     "title": "Chromatin Remodeling and Epigenetic Regulation in Plant DNA Damage Repair",
+     "doi": "10.3390/ijms20174093",
+     "sentence": "The major DNA repair mechanisms such as HR, non-homologous end-joining (NHEJ), base excision repair (BER), nucleotide-excision repair (NER), and mismatch repair (MMR) are subject to a variety of chromatin remodeling in eukaryotic cells as follows ( ) [ ]."
+    },
+    {
+     "year": 2023,
+     "type": "article",
+     "title": "Application of ionizing radiation as an elicitor to enhance the growth and metabolic activities in Chlamydomonas reinhardtii",
+     "doi": "10.3389/fpls.2023.1087070",
+     "sentence": "Ionizing radiation influences the expression of DDR genes via chromatin remodeling and epigenetic regulation ( ; )."
+    }
+   ]
+  },
+  {
+   "case": "Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction (2018)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2018,
+     "type": null,
+     "title": "RETRACTED: Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction",
+     "doi": "10.1001/jamainternmed.2018.3713",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Burnout in emergency medicine physicians: A meta-analysis and systematic review",
+     "doi": "10.1097/md.0000000000021462",
+     "sentence": "[ , ] Burnout is the most common chronic work-related stress exposure, and it has an especially high occurrence rate in emergency medicine (EM) physicians."
+    },
+    {
+     "year": 2023,
+     "type": "review",
+     "title": "The Global Prevalence and Associated Factors of Burnout among Emergency Department Healthcare Workers and the Impact of the COVID-19 Pandemic: A Systematic Review and Meta-Analysis",
+     "doi": "10.3390/healthcare11152220",
+     "sentence": "[ ] conducted a systematic review and included studies that only reported burnout among physicians."
+    },
+    {
+     "year": 2025,
+     "type": "article",
+     "title": "A quality improvement initiative aimed at reducing service strain and improving physician wellness in internal medicine",
+     "doi": "10.1186/s12909-025-06656-3",
+     "sentence": "Notably, these comparison studies were conducted prior to the COVID-19 pandemic, and it has been shown that physician burnout has generally increased since the pandemic [ , ]."
+    }
+   ]
+  },
+  {
+   "case": "Spontaneous Human Adult Stem Cell Transformation (2005)",
+   "retracted": 2010,
+   "steps": [
+    {
+     "year": 2005,
+     "type": null,
+     "title": "Spontaneous Human Adult Stem Cell Transformation",
+     "doi": "10.1158/0008-5472.can-04-4194",
+     "sentence": null
+    },
+    {
+     "year": 2012,
+     "type": "review",
+     "title": "Safety of Mesenchymal Stem Cells for Clinical Application",
+     "doi": "10.1155/2012/652034",
+     "sentence": "Actually, most of the spontaneous malignant transformed MSCs are cross-contained by HT1080, HEla, or other tumor cell lines [ , , , , \u2013 ]."
+    },
+    {
+     "year": 2016,
+     "type": "article",
+     "title": "Safety and feasibility of cell-based therapy of autologous bone marrow-derived mononuclear cells in plate-stabilized proximal humeral fractures in humans",
+     "doi": "10.1186/s12967-016-1066-7",
+     "sentence": "Thus, the advantages of using minimally manipulated cell drugs as opposed to ex vivo cultivated stem cells are apparent; these include the risk of transmitting infectious agents with the cells, high laboratory costs and the risk, although probably small, of malignant transformation of long term cultured cells [ \u2013 ]."
+    }
+   ]
+  },
+  {
+   "case": "Acriflavine inhibits HIF-1 dimerization, tumor growth, and vascularization (2009)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2009,
+     "type": null,
+     "title": "RETRACTED: Acriflavine inhibits HIF-1 dimerization, tumor growth, and vascularization",
+     "doi": "10.1073/pnas.0909353106",
+     "sentence": null
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "Targeting Hypoxia-Inducible Factor-1 (HIF-1) in Cancer: Emerging Therapeutic Strategies and Pathway Regulation",
+     "doi": "10.3390/ph17020195",
+     "sentence": "Likewise, acriflavine, an antibacterial drug that was clinically used before penicillin, was noticed to directly bind to the HIF-1\u03b1 and HIF-2\u03b1 PAS-B subdomain and prevents them from interacting with HIF-1\u03b2, preventing the transcription of genes controlled by HIF and impairing the development and vascularization of the tumor [ , , ]. 5.5."
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "Hypoxia-Inducible Factor 1-Alpha (HIF-1\u03b1): An Essential Regulator in Cellular Metabolic Control",
+     "doi": "10.7759/cureus.63852",
+     "sentence": "Targeting HIF-1\u03b1 downstream pathways: The suppression of tumor growth and improvement in treatment outcomes can be achieved by inhibiting HIF-1\u03b1-regulated genes involved in angiogenesis (e.g., vascular endothelial growth factor (VEGF) inhibitors) or glycolysis (e.g., glycolytic enzyme inhibitors) [ ]."
+    },
+    {
+     "year": 2025,
+     "type": "review",
+     "title": "Metabolic Interactions in the Tumor Microenvironment of Classical Hodgkin Lymphoma: Implications for Targeted Therapy",
+     "doi": "10.3390/ijms26157508",
+     "sentence": "Upon dimerizing with HIF-1\u03b2, HIF-1 becomes an active transcription factor, orchestrating cellular adaptation to hypoxia [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Mitochondrial Autophagy Is an HIF-1-dependent Adaptive Metabolic Response to Hypoxia (2008)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2008,
+     "type": null,
+     "title": "Mitochondrial Autophagy Is an HIF-1-dependent Adaptive Metabolic Response to Hypoxia",
+     "doi": "10.1074/jbc.m800102200",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Cellular adaptation to hypoxia through hypoxia inducible factors and beyond",
+     "doi": "10.1038/s41580-020-0227-y",
+     "sentence": "Accordingly, it is highly elevated in severe hypoxic conditions (~0.1-1% O 2 ) in various cell lines and has pro-survival functions by mediating hypoxia-induced autophagy \u2013 ."
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "The interplay between autophagy and cGAS-STING signaling and its implications for cancer",
+     "doi": "10.3389/fimmu.2024.1356369",
+     "sentence": "Autophagy is induced by different forms of cellular stress and is thereby connected to the main stress signaling pathways of the cell: nutrient availability [mTOR ( , )], energy status [AMPK ( , )], hypoxia [HIF ( )] and infection [inflammation ( )]."
+    }
+   ]
+  },
+  {
+   "case": "Acriflavine inhibits HIF-1 dimerization, tumor growth, and vascularization (2009)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2009,
+     "type": null,
+     "title": "RETRACTED: Acriflavine inhibits HIF-1 dimerization, tumor growth, and vascularization",
+     "doi": "10.1073/pnas.0909353106",
+     "sentence": null
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Cancer Cell Metabolism in Hypoxia: Role of HIF-1 as Key Regulator and Therapeutic Target",
+     "doi": "10.3390/ijms22115703",
+     "sentence": "Acriflavine, belonging to a different class of compounds, can also block binding of PAS-B domain of HIF-1\u03b1 and HIF-2\u03b1 to HIF-1\u03b2 [ ]."
+    },
+    {
+     "year": 2025,
+     "type": "review",
+     "title": "Spatiotemporal Heterogeneity of Tumor Glucose Metabolism Reprogramming: From Single-Cell Mechanisms to Precision Interventions",
+     "doi": "10.3390/ijms26146901",
+     "sentence": "Under hypoxia, stabilized HIF-1\u03b1 dimerizes with HIF-1\u03b2 to transactivate genes governing glycolysis ( GLUT1/3 , HK2 , LDHA ), angiogenesis ( VEGF ), and pH regulation ( Carbonic Anhydrase IX ( CAIX ), MCT4 ), simultaneously suppressing oxidative metabolism through pyruvate dehydrogenase kinase 1 (PDK1)-mediated inhibition of pyruvate dehydrogenase [ , , ]."
+    }
+   ]
+  },
+  {
+   "case": "Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality (2018)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2018,
+     "type": null,
+     "title": "RETRACTED: Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality",
+     "doi": "10.1056/nejmoa1712231",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Verification, analytical validation, and clinical validation (V3): the foundation of determining fit-for-purpose for Biometric Monitoring Technologies (BioMeTs)",
+     "doi": "10.1038/s41746-020-0260-4",
+     "sentence": "For example, a clinical validation could be determined in a study assessing the relationship between ambulatory BP monitoring and all-cause and cardiovascular mortality ."
+    },
+    {
+     "year": 2022,
+     "type": "review",
+     "title": "Emerging Role of Translational Digital Biomarkers Within Home Cage Monitoring Technologies in Preclinical Drug Discovery and Development",
+     "doi": "10.3389/fnbeh.2021.758274",
+     "sentence": "Clinical validation: accomplished by demonstrating that technology adequately identifies, measures, or predicts a meaningful clinical, biological, physical, functional state or experience in the specified (1) animal cohort and (2) context of use ( )."
+    }
+   ]
+  },
+  {
+   "case": "Betatrophin: A Hormone that Controls Pancreatic \u03b2 Cell Proliferation (2013)",
+   "retracted": 2017,
+   "steps": [
+    {
+     "year": 2013,
+     "type": null,
+     "title": "RETRACTED: Betatrophin: A Hormone that Controls Pancreatic \u03b2 Cell Proliferation",
+     "doi": "10.1016/j.cell.2013.04.008",
+     "sentence": null
+    },
+    {
+     "year": 2014,
+     "type": "review",
+     "title": "Emerging Regulation and Function of Betatrophin",
+     "doi": "10.3390/ijms151223640",
+     "sentence": "[ ], demonstrated that murine pancreatic cell proliferation is potently activated by \u03b2-cell agonists through stimulation of hepatic betatrophin expression."
+    },
+    {
+     "year": 2025,
+     "type": "article",
+     "title": "Irisin and betatrophin responses to 9 h of passive heat exposure: Influence of age, hypertension, and type 2 diabetes",
+     "doi": "10.14814/phy2.70411",
+     "sentence": "Betatrophin, primarily secreted by the liver, modulates lipid metabolism and glucose balance, and has also been implicated in pancreatic \u03b2\u2010cell proliferation (Enteshary et al., ; Fu, Berhane, et al., ; Rejeki et al., ; Tseng et al., )."
+    }
+   ]
+  },
+  {
+   "case": "Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction (2018)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2018,
+     "type": null,
+     "title": "RETRACTED: Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction",
+     "doi": "10.1001/jamainternmed.2018.3713",
+     "sentence": null
+    },
+    {
+     "year": 2023,
+     "type": "review",
+     "title": "Physician\u2019s Burnout during the COVID-19 Pandemic: A Systematic Review and Meta-Analysis",
+     "doi": "10.3390/ijerph20054598",
+     "sentence": "Burnout is an emotional and passive reaction to chronic job stress, the core of which is the gradual depletion of one\u2019s internal energy resources, which includes emotional exhaustion, depersonalization, and a reduced sense of professional accomplishment [ ] Professional burnout, emotional exhaustion, and loss of satisfaction with patient care affect doctors at all stages of their career, from residency trainees to certified specialists [ ]."
+    },
+    {
+     "year": 2025,
+     "type": "article",
+     "title": "Burnout, wellbeing and defensive medical practice in obstetricians and gynecologists in the UK before and after the COVID pandemic: A repeated cross\u2010sectional survey study",
+     "doi": "10.1111/aogs.70006",
+     "sentence": "Our study does report higher rates of burnout than pooled rates in systematic reviews assessing physician burnout during the pandemic, , however, there is significant variation within the rates of burnout reported by individual studies."
+    }
+   ]
+  },
+  {
+   "case": "A Ligand-Gated Association between Cytoplasmic Domains of UNC5 and DCC Family Receptors Converts Netrin-Induced Growth Cone Attraction to Repulsion (1999)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 1999,
+     "type": null,
+     "title": "RETRACTED: A Ligand-Gated Association between Cytoplasmic Domains of UNC5 and DCC Family Receptors Converts Netrin-Induced Growth Cone Attraction to Repulsion",
+     "doi": "10.1016/s0092-8674(00)80804-1",
+     "sentence": null
+    },
+    {
+     "year": 2015,
+     "type": "review",
+     "title": "Signaling mechanism of the netrin-1 receptor DCC in axon guidance",
+     "doi": "10.1016/j.pbiomolbio.2015.04.001",
+     "sentence": "However, convincing evidence indicates that UNC5 dependent repulsion requires the presence of DCC to be expressed on the individual growth cone ( )."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Netrin-1: A Modulator of Macrophage Driven Acute and Chronic Inflammation",
+     "doi": "10.3390/ijms23010275",
+     "sentence": "Netrin-1 and its receptor DCC play an important role in different cellular processes such as cell adhesion, mortality, proliferation, cell survival, tissue organization, and cancer [ ]."
+    },
+    {
+     "year": 2025,
+     "type": "article",
+     "title": "Single-Cell Atlas of Spleen Remodeling Reveals Macrophage Subset-Driven ASFV Pathogenesis",
+     "doi": "10.3390/biology14070882",
+     "sentence": "Netrin-1 (NTN1) and its receptors (e.g., DCC, UNC5B, NEO1) are traditionally associated with neuronal development but are now recognized as critical regulators of macrophage behavior [ , ]."
+    }
+   ]
+  },
+  {
+   "case": "Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19 (2020)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2020,
+     "type": null,
+     "title": "RETRACTED: Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19",
+     "doi": "10.1056/nejmoa2007621",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Thrombocytopathy and endotheliopathy: crucial contributors to COVID-19 thromboinflammation",
+     "doi": "10.1038/s41569-020-00469-1",
+     "sentence": "Substantial evidence indicates that COVID-19 morbidity is increased in patients with underlying cardiovascular conditions (such as hypertension, diabetes mellitus and pre-existing cardiovascular disease) and can provoke myocardial injury leading to complications such as heart failure, myocarditis and cardiac arrhythmias \u2013 ."
+    },
+    {
+     "year": 2021,
+     "type": "article",
+     "title": "Circulating MR-proADM levels, as an indicator of endothelial dysfunction, for early risk stratification of mid-term mortality in COVID-19 patients",
+     "doi": "10.1016/j.ijid.2021.08.058",
+     "sentence": "Discussion Recent research into the underlying mechanisms of coronavirus-mediated diseases suggests that a complex interaction between coagulopathy, thrombocytopathy, and endotheliopathy contribute to COVID-19-associated thromboinflammation, a significant cause of morbidity and mortality in infected patients by SARS-CoV-2 ( )."
+    }
+   ]
+  },
+  {
+   "case": "Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19 (2020)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2020,
+     "type": null,
+     "title": "RETRACTED: Cardiovascular Disease, Drug Therapy, and Mortality in Covid-19",
+     "doi": "10.1056/nejmoa2007621",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Thrombocytopathy and endotheliopathy: crucial contributors to COVID-19 thromboinflammation",
+     "doi": "10.1038/s41569-020-00469-1",
+     "sentence": "Substantial evidence indicates that COVID-19 morbidity is increased in patients with underlying cardiovascular conditions (such as hypertension, diabetes mellitus and pre-existing cardiovascular disease) and can provoke myocardial injury leading to complications such as heart failure, myocarditis and cardiac arrhythmias \u2013 ."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Obesity and severe coronavirus disease 2019: molecular mechanisms, paths forward, and therapeutic opportunities",
+     "doi": "10.7150/thno.59293",
+     "sentence": "The prothrombotic state in patients with obesity confer susceptibility to severe COVID-19 and poor prognosis Universal studies have consistently found that thrombotic microangiopathy, arterial thrombosis, and venous thrombosis are important causes of COVID-19 progression and increase mortality ."
+    }
+   ]
+  },
+  {
+   "case": "Hierarchical Organization of Guidance Receptors: Silencing of Netrin Attraction by Slit Through a Robo/DCC Receptor Complex (2001)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2001,
+     "type": null,
+     "title": "RETRACTED: Hierarchical Organization of Guidance Receptors: Silencing of Netrin Attraction by Slit Through a Robo/DCC Receptor Complex",
+     "doi": "10.1126/science.1058445",
+     "sentence": null
+    },
+    {
+     "year": 2014,
+     "type": "review",
+     "title": "Slit/Robo pathway: a promising therapeutic target for cancer",
+     "doi": "10.1016/j.drudis.2014.09.008",
+     "sentence": "Activated Robo4 physically interacts and suppresses the expression of netrin-1, another axon guidance protein [ ]."
+    },
+    {
+     "year": 2026,
+     "type": "article",
+     "title": "PVT1 lincRNA signals an androgen\u2010dependent transcriptional activation program of oncogenes in prostate cancer cells",
+     "doi": "10.1002/ijc.70417",
+     "sentence": "Slit/Robo signaling exhibits a complex, context\u2010dependent role in cancer, and knowledge of its role in PCa remains limited, requiring further exploration."
+    }
+   ]
+  },
+  {
+   "case": "Characterization of enhanced antibacterial effects of novel silver nanoparticles (2007)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2007,
+     "type": null,
+     "title": "Retracted: Characterization of enhanced antibacterial effects of novel silver nanoparticles",
+     "doi": "10.1088/0957-4484/18/22/225103",
+     "sentence": null
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "Similarities and Differences between Silver Ions and Silver in Nanoforms as Antibacterial Agents",
+     "doi": "10.3390/ijms19020444",
+     "sentence": "At present, more and more publications concerning the synthesis and antibacterial activity of silver nanoforms are being published [ , , , , , , , , , , , , , , , , , , , , , , ]."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Silver Nanoparticles and Their Antibacterial Applications",
+     "doi": "10.3390/ijms22137202",
+     "sentence": "Because of the knowledge and evidence existing of the antibacterial activity of silver [ ], with the emergence of nanotechnology, the exploration of the antibacterial capacity of AgNPs was an evident path."
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "Silver Nanoparticles: A Comprehensive Review of Synthesis Methods and Chemical and Physical Properties",
+     "doi": "10.3390/nano14181527",
+     "sentence": "This avoids premature disintegration and enhances the antibacterial activity of the NPs [ ]."
+    },
+    {
+     "year": 2026,
+     "type": "article",
+     "title": "Sonochemical cavitation\u2013driven interfacial-selective nucleation of silver nanoparticles via silver carboxylate precursors for Ag/Si nanocomposites",
+     "doi": "10.1016/j.ultsonch.2026.107942",
+     "sentence": "Physical grinding and chemical reduction methods , are widely used to produce silver nanoparticles, but they present challenges such as broad particle size distribution, the need for high-temperature conditions, and complex counterion and dispersant removal processes , ."
+    }
+   ]
+  },
+  {
+   "case": "The economic commitment of climate change (2024)",
+   "retracted": 2025,
+   "steps": [
+    {
+     "year": 2024,
+     "type": null,
+     "title": "RETRACTED ARTICLE: The economic commitment of climate change",
+     "doi": "10.1038/s41586-024-07219-0",
+     "sentence": null
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "The 2024 report of the Lancet Countdown on health and climate change: facing record-breaking threats from delayed action",
+     "doi": "10.1016/s0140-6736(24)01822-1",
+     "sentence": "The health impacts of climate change contribute to economic losses, increase health system costs, limit labour productivity, and threaten important economic sectors, including tourism."
+    },
+    {
+     "year": 2025,
+     "type": "review",
+     "title": "Effects of Climate Change on Health and Health Systems: A Systematic Review of Preparedness, Resilience, and Challenges",
+     "doi": "10.3390/ijerph22020232",
+     "sentence": "First and foremost, political will is required and putting health at the center through cross-sectoral collaboration in all climate change policies at international, national, and local levels [ ]."
+    },
+    {
+     "year": 2026,
+     "type": "article",
+     "title": "Increasing the ecological footprint significantly reduces life expectancy and increases infant mortality rates in Ethiopia",
+     "doi": "10.1038/s41598-026-53595-0",
+     "sentence": "Furthermore, the persistent threat posed by these environmental stressors, particularly climate change, significantly impacts human well-being ."
+    }
+   ]
+  },
+  {
+   "case": "Pluripotency of mesenchymal stem cells derived from adult marrow (2002)",
+   "retracted": 2024,
+   "steps": [
+    {
+     "year": 2002,
+     "type": null,
+     "title": "RETRACTED ARTICLE: Pluripotency of mesenchymal stem cells derived from adult marrow",
+     "doi": "10.1038/nature00870",
+     "sentence": null
+    },
+    {
+     "year": 2008,
+     "type": "review",
+     "title": "Role of paracrine factors in stem and progenitor cell mediated cardiac repair and tissue fibrosis",
+     "doi": "10.1186/1755-1536-1-4",
+     "sentence": "Bone marrow contains a complex assortment of progenitor cells, including hematopoietic stem cells (HSCs), so-called 'side population cells' (SP cells; defined by the expression of the Abcg2 transporter, which enables export of a Hoechst dye) [ ], mesenchymal stem cells (MSCs) or stromal cells [ ], and multipotential adult progenitor cells (MAPCs), a subset of MSCs [ ], (see Table )."
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "Mechanisms of Cardiac Repair and Regeneration",
+     "doi": "10.1161/circresaha.117.312586",
+     "sentence": "Surely, paracrine mechanisms augment pro-angiogenic activity of EPCs as well as other progenitor and inflammatory cells such as adipose tissue-derived hematopoietic progenitor cells, bone marrow- and tissue-derived mesenchymal cells, monocytes and T-cell subpopulations (reviewed in )."
+    },
+    {
+     "year": 2025,
+     "type": "review",
+     "title": "Decoding congenital heart disease: a multi-omic framework for cardiac lineage and regulatory dysfunction",
+     "doi": "10.3389/fcell.2025.1659884",
+     "sentence": "After nearly 2 decades of clinical trials using various cell types (from bone marrow-derived cells to putative cardiac stem cells), the overall clinical benefit of cardiac cell therapy has been disappointingly modest ( ; ; )."
+    }
+   ]
+  },
+  {
+   "case": "Concentration-dependent toxicity of iron oxide nanoparticles mediated by increased oxidative stress (2010)",
+   "retracted": 2022,
+   "steps": [
+    {
+     "year": 2010,
+     "type": null,
+     "title": "Concentration-dependent toxicity of iron oxide nanoparticles mediated by increased oxidative stress",
+     "doi": "10.2147/ijn.s13244",
+     "sentence": null
+    },
+    {
+     "year": 2022,
+     "type": "review",
+     "title": "Metal Oxide Nanoparticles: Review of Synthesis, Characterization and Biological Effects",
+     "doi": "10.3390/jfb13040274",
+     "sentence": "Moreover, the toxicity of Fe 2 O 3 NPs has been demonstrated to be strongly dose-dependent, with concentrations higher than 300 \u00b5g/mL usually inducing cytotoxic effects after a prolonged exposure time [ , ]; Dwivedi et al."
+    },
+    {
+     "year": 2024,
+     "type": "article",
+     "title": "Piper chaba Stem Extract Facilitated the Synthesis of Iron Oxide Nanoparticles as an Adsorbent to Remove Congo Red Dye",
+     "doi": "10.1021/acsomega.3c09557",
+     "sentence": ", \u2212 Particularly, iron oxide nanoparticles (IONPs) have drawn a lot of interest because of a variety of distinctive magnetic properties, such as superparamagnetic properties, high coercivity, low Curie temperature, high magnetic susceptibility, etc."
+    }
+   ]
+  },
+  {
+   "case": "Hierarchical Organization of Guidance Receptors: Silencing of Netrin Attraction by Slit Through a Robo/DCC Receptor Complex (2001)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2001,
+     "type": null,
+     "title": "RETRACTED: Hierarchical Organization of Guidance Receptors: Silencing of Netrin Attraction by Slit Through a Robo/DCC Receptor Complex",
+     "doi": "10.1126/science.1058445",
+     "sentence": null
+    },
+    {
+     "year": 2010,
+     "type": "review",
+     "title": "Axon guidance at the midline: of mice and flies",
+     "doi": "10.1016/j.conb.2009.12.006",
+     "sentence": "In addition to its chemorepellent activity, experiments in cultured xenopus spinal neurons have shown that Robo can also directly antagonize and silence the output of the attractive Netrin receptor DCC, thereby coupling repulsion to the down-regulation of attraction and providing a possible molecular explanation for how post-crossing commissural axons lose sensitivity to Netrin [ ]."
+    },
+    {
+     "year": 2025,
+     "type": "article",
+     "title": "Capicua Refines Mossy Fiber\u2013CA3 Axon Targeting in the Late Postnatal Hippocampus",
+     "doi": "10.1096/fj.202403229r",
+     "sentence": "Some, like Robo1 , Ephb1 , Dcc , and Nrp1 , are well\u2010known for their roles in axon guidance [ , , , , , , ]."
+    }
+   ]
+  },
+  {
+   "case": "Structure of MsbA from E. coli: A Homolog of the Multidrug Resistance ATP Binding Cassette (ABC) Transporters (2001)",
+   "retracted": 2006,
+   "steps": [
+    {
+     "year": 2001,
+     "type": null,
+     "title": "Structure of MsbA from E. coli: A Homolog of the Multidrug Resistance ATP Binding Cassette (ABC) Transporters",
+     "doi": "10.1126/science.293.5536.1793",
+     "sentence": null
+    },
+    {
+     "year": 2019,
+     "type": "review",
+     "title": "Insect ATP-Binding Cassette (ABC) Transporters: Roles in Xenobiotic Detoxification and Bt Insecticidal Activity",
+     "doi": "10.3390/ijms20112829",
+     "sentence": "Structure and Mechanism of ABC Transporters Structural models of ABC transporters are based on the crystal structure of different bacterial proteins that act as importers such as vitamin B12 transporter BtuCDF from E. coli and exporters such as the multidrug exporter Sav1866 from Staphylococcus aureus or related flippases such as MsbA lipid flippase from E. coli [ , , ]."
+    },
+    {
+     "year": 2023,
+     "type": "article",
+     "title": "A draft Diabrotica virgifera virgifera genome: insights into control and host plant adaption by a major maize pest insect",
+     "doi": "10.1186/s12864-022-08990-y",
+     "sentence": "ATP-binding cassette transporters comprise one of the largest gene families wherein subfamilies A-H in arthropods function in a variety of transmembrane transport activities [ ], including involvement in development [ ] and detoxification [ ], and potentially in Bt resistance mechanisms."
+    }
+   ]
+  },
+  {
+   "case": "Concentration-dependent toxicity of iron oxide nanoparticles mediated by increased oxidative stress (2010)",
+   "retracted": 2022,
+   "steps": [
+    {
+     "year": 2010,
+     "type": null,
+     "title": "Concentration-dependent toxicity of iron oxide nanoparticles mediated by increased oxidative stress",
+     "doi": "10.2147/ijn.s13244",
+     "sentence": null
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "Nano-engineered delivery systems for cancer imaging and therapy: Recent advances, future direction and patent evaluation",
+     "doi": "10.1016/j.drudis.2018.08.009",
+     "sentence": "An in vitro study in murine macrophage cells was carried about the safety of superparamagnetic iron oxide nanoparticles (SPIONs) at high concentrations, concluding that it is imperative to use SPIONs at low levels to avoid cell death associated with induction of oxidative stress [ ]."
+    },
+    {
+     "year": 2023,
+     "type": "article",
+     "title": "Iodine loaded nanoparticles with commercial applicability increase survival in mice cancer models with low degree of side effects",
+     "doi": "10.1002/cnr2.1843",
+     "sentence": "Some of the promising features for cancer treatment with nanoparticles (NPs) include their ultra\u2010small size below 100 nm, tumour tissue selectivity and being harmless to coexisting healthy tissue while presenting improvement in their toxicity profile."
+    }
+   ]
+  },
+  {
+   "case": "Design of curcumin-loaded PLGA nanoparticles formulation with enhanced cellular uptake, and increased bioactivity in vitro and superior bioavailability in vivo (2009)",
+   "retracted": 2016,
+   "steps": [
+    {
+     "year": 2009,
+     "type": null,
+     "title": "RETRACTED: Design of curcumin-loaded PLGA nanoparticles formulation with enhanced cellular uptake, and increased bioactivity in vitro and superior bioavailability in vivo",
+     "doi": "10.1016/j.bcp.2009.09.003",
+     "sentence": null
+    },
+    {
+     "year": 2010,
+     "type": "review",
+     "title": "Delivery of antiinflammatory nutraceuticals by nanoparticles for the prevention and treatment of cancer",
+     "doi": "10.1016/j.bcp.2010.07.021",
+     "sentence": "Our previous study also showed that curcumin-loaded PLGA nanoparticles prepared by nanoprecipitation enhanced cellular uptake and increased bioactivity in vitro and superior bioavailability in vivo over free curcumin [ ]."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Nanotechnological approach to delivering nutraceuticals as promising drug candidates for the treatment of atherosclerosis",
+     "doi": "10.1080/10717544.2021.1892241",
+     "sentence": "Nano-formulations of these compounds contributed to their enhanced bioavailability and superior therapeutic efficacy (Nair et al., )."
+    }
+   ]
+  },
+  {
+   "case": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation (2012)",
+   "retracted": 2019,
+   "steps": [
+    {
+     "year": 2012,
+     "type": null,
+     "title": "Flexible and Microporous Chitosan Hydrogel/Nano ZnO Composite Bandages for Wound Dressing: In Vitro and In Vivo Evaluation",
+     "doi": "10.1021/am300292v",
+     "sentence": null
+    },
+    {
+     "year": 2022,
+     "type": "review",
+     "title": "ZnO nanostructured materials and their potential applications: progress, challenges and perspectives",
+     "doi": "10.1039/d1na00880c",
+     "sentence": "The nanocomposite bandage characterized by biodegradability, microporosity and biocompatibility produced elevated wound healing in Sprague-Dawley rats and boosted re-epithelialization and collagen deposition at a remarkable pace."
+    },
+    {
+     "year": 2025,
+     "type": "review",
+     "title": "Nanomaterial ZnO Synthesis and Its Photocatalytic Applications: A Review",
+     "doi": "10.3390/nano15090682",
+     "sentence": "More importantly, the physical and chemical behavior of ZnO nanoparticles can be effectively tailored by adjusting their nanostructure through the use of different synthesis methods and precursor materials [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction (2018)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2018,
+     "type": null,
+     "title": "RETRACTED: Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction",
+     "doi": "10.1001/jamainternmed.2018.3713",
+     "sentence": null
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Effect of burnout among physicians on observed adverse patient outcomes: a literature review",
+     "doi": "10.1186/s12913-021-06371-x",
+     "sentence": "Recent reviews suggest a link between physician burnout and negative impact on patient care, including increased medical errors [ \u2013 ]."
+    },
+    {
+     "year": 2023,
+     "type": "article",
+     "title": "The Impact of COVID-19 on Multidisciplinary Care Delivery to Children with Cerebral Palsy and Other Neuromuscular Complex Chronic Conditions",
+     "doi": "10.3390/children10091555",
+     "sentence": "Provider burnout, which was amplified during the pandemic, impacts both occupational workers and patients, with recent reviews suggesting a link between physician burnout and negative outcomes for patient care, such as increased medical errors [ ]."
+    }
+   ]
+  },
+  {
+   "case": "Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction (2018)",
+   "retracted": 2020,
+   "steps": [
+    {
+     "year": 2018,
+     "type": null,
+     "title": "RETRACTED: Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction",
+     "doi": "10.1001/jamainternmed.2018.3713",
+     "sentence": null
+    },
+    {
+     "year": 2020,
+     "type": "review",
+     "title": "Interventions to reduce burnout of physicians and nurses: An overview of systematic reviews and meta-analyses",
+     "doi": "10.1097/md.0000000000020992",
+     "sentence": "[ \u2013 ] Reducing burnout has been recognized as a fundamental health care policy goal across the globe, and health care organizations are encouraged to invest efforts to improve physicians\u2019 and nurses\u2019 wellness, particularly for early-career physicians and nurses."
+    },
+    {
+     "year": 2024,
+     "type": "article",
+     "title": "Motivation to work and attitudes towards retirement among physicians",
+     "doi": "10.1186/s12913-024-11296-2",
+     "sentence": "For instance, it may be interesting to investigate how interventions that aim to improve job satisfaction and/or reduce burnout in physicians may also lead to physicians changing their minds about early retirement [ ]."
+    }
+   ]
+  },
+  {
+   "case": "The Role of CXCR7/RDC1 as a Chemokine Receptor for CXCL12/SDF-1 in Prostate Cancer (2007)",
+   "retracted": 2022,
+   "steps": [
+    {
+     "year": 2007,
+     "type": null,
+     "title": "The Role of CXCR7/RDC1 as a Chemokine Receptor for CXCL12/SDF-1 in Prostate Cancer",
+     "doi": "10.1074/jbc.m707465200",
+     "sentence": null
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "CXCR7 Targeting and Its Major Disease Relevance",
+     "doi": "10.3389/fphar.2018.00641",
+     "sentence": "Major Disease Relevance for CXCR7 Cancers The expression levels of CXCL12 and its receptors were described in several types of solid tumors and tumor cells, including lung, prostate, breast, and pancreatic cancers ( ; ; ; )."
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "The role of CXCL12/CXCR4/CXCR7 axis in cognitive impairment associated with neurodegenerative diseases",
+     "doi": "10.1016/j.bbih.2024.100932",
+     "sentence": "Meanwhile, based on Kalatskaya et al. studies, AMD3100 may be an allosteric ligand for CXCR7; thus, it can recruit CXCL12/CXCR7 activation( ) . 3.2.4 Genetic considerations in PD Single Nucleotide Polymorphisms (SNP) in the human leukocyte antigen (HLA-DRA) gene has a crucial role in microglia activation and following chemokine release ( ) ."
+    }
+   ]
+  },
+  {
+   "case": "Characterization of enhanced antibacterial effects of novel silver nanoparticles (2007)",
+   "retracted": 2023,
+   "steps": [
+    {
+     "year": 2007,
+     "type": null,
+     "title": "Retracted: Characterization of enhanced antibacterial effects of novel silver nanoparticles",
+     "doi": "10.1088/0957-4484/18/22/225103",
+     "sentence": null
+    },
+    {
+     "year": 2018,
+     "type": "review",
+     "title": "Similarities and Differences between Silver Ions and Silver in Nanoforms as Antibacterial Agents",
+     "doi": "10.3390/ijms19020444",
+     "sentence": "At present, more and more publications concerning the synthesis and antibacterial activity of silver nanoforms are being published [ , , , , , , , , , , , , , , , , , , , , , , ]."
+    },
+    {
+     "year": 2021,
+     "type": "review",
+     "title": "Silver Nanoparticles and Their Antibacterial Applications",
+     "doi": "10.3390/ijms22137202",
+     "sentence": "Because of the knowledge and evidence existing of the antibacterial activity of silver [ ], with the emergence of nanotechnology, the exploration of the antibacterial capacity of AgNPs was an evident path."
+    },
+    {
+     "year": 2024,
+     "type": "review",
+     "title": "A Comprehensive Review of Nanoparticles: From Classification to Application and Toxicity",
+     "doi": "10.3390/molecules29153482",
+     "sentence": "Various studies in the current literature delve into the antibacterial mechanisms of silver NPs in detail [ , ]."
+    }
+   ]
+  }
+ ]
+}

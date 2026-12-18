@@ -49,7 +49,7 @@ def pmc_citers(oid, cap):
     while cur and len(out) < cap:
         d = get("https://api.openalex.org/works", filter=f"cites:{oid.split('/')[-1]},has_pmcid:true",
                 sort="cited_by_count:desc", per_page=200, cursor=cur,
-                select="id,doi,ids,title,publication_year,cited_by_count,is_retracted", api_key=KEY)
+                select="id,doi,ids,title,publication_year,cited_by_count,is_retracted,type", api_key=KEY)
         out += d["results"]; cur = d["meta"].get("next_cursor") if d["results"] else None
     return out[:cap]
 
@@ -122,18 +122,22 @@ def rids_for(doc, key):
     return {rid for rid, (rd, rp) in doc["refs"].items() if (d and rd == d) or (pm and rp == pm)}
 
 
-def main(case):
-    C = CASES[case]; store = Store(case)
+def main(case, C=None, store=None, out_dir=None):
+    C = C or CASES[case]; store = store or Store(case)
     A = work(C["A"]) if C["A"] else work(doi=C["doi"])
     akey = keys_of(A)
-    pats = [re.compile(g, re.I) for g in C["groups"]]
-    claim = lambda s: all(p.search(s) for p in pats)
+    if "groups" in C:
+        pats = [re.compile(g, re.I) for g in C["groups"]]
+        claim = lambda s: all(p.search(s) for p in pats)
+    else:
+        pats = [re.compile(r"\b" + re.escape(t[:7]), re.I) for t in C["terms"]]
+        claim = lambda s: sum(bool(p.search(s)) for p in pats) >= C["min_match"]
     level = {A["id"]: (0, None, None)}          # id -> (hop, parent id, sentence)
     meta = {A["id"]: A}
     frontier = [A]
     for hop in range(1, 5):
         nxt = []
-        expand = frontier if hop == 1 else sorted(frontier, key=lambda w: -w["cited_by_count"])[:CAP_EXPAND[hop]]
+        expand = frontier if hop == 1 else sorted(frontier, key=lambda w: (w.get("type") != "review", -w["cited_by_count"]))[:CAP_EXPAND[hop]]
         for Y in expand:
             ykey = keys_of(Y)
             cit = [w for w in pmc_citers(Y["id"], CAP_CITERS[hop]) if w["id"] not in level]
@@ -156,7 +160,7 @@ def main(case):
         w = meta[i]
         nodes.append({"id": i.split("/")[-1], "hop": h, "parent": par.split("/")[-1] if par else None, "sentence": s,
                       "title": w.get("title"), "year": w.get("publication_year"), "doi": (w.get("doi") or "").replace("https://doi.org/", ""),
-                      "pmcid": "PMC" + pmcid(w) if pmcid(w) else None,
+                      "pmcid": "PMC" + pmcid(w) if pmcid(w) else None, "type": w.get("type"),
                       "critical": bool(s and CRIT.search(s)), "after_retraction": (w.get("publication_year") or 0) > C["retracted"]})
     by = {n["id"]: n for n in nodes}
     chains = []
@@ -172,9 +176,30 @@ def main(case):
             "hop2plus_critical": sum(1 for n in nodes if n["hop"] >= 2 and n["critical"]),
             "hop2plus_total": sum(1 for n in nodes if n["hop"] >= 2)}
     json.dump({"summary": summ, "nodes": nodes, "chains": chains},
-              open(os.path.join(HERE, "results", f"long_chains_{case}.json"), "w"), indent=1)
+              open(os.path.join(out_dir or os.path.join(HERE, "results"), f"long_chains_{case}.json"), "w"), indent=1)
     print(json.dumps(summ, indent=1))
 
 
+def batch(shard, nshards):
+    """Batch mode over data/chains_cases.json (from select_retracted.py), shared full-text cache."""
+    global CAP_CITERS, CAP_EXPAND
+    CAP_CITERS = {1: 500, 2: 100, 3: 80, 4: 60}
+    CAP_EXPAND = {2: 12, 3: 10, 4: 6}
+    cases = json.load(open(os.path.join(HERE, "data", "chains_cases.json")))
+    out = os.path.join(HERE, "data", "chains_batch"); os.makedirs(out, exist_ok=True)
+    store = Store("_shared")
+    for k, (cid, C) in enumerate(sorted(cases.items())):
+        if k % nshards != shard or "Retract and Replace" in C["reason"]: continue
+        if os.path.exists(os.path.join(out, f"long_chains_{cid}.json")): continue
+        print("==", cid, C["label"][:70], flush=True)
+        try:
+            main(cid, C, store, out)
+        except Exception as e:
+            print("failed", cid, e, flush=True)
+
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if sys.argv[1] == "batch":
+        batch(int(sys.argv[2]), int(sys.argv[3]))
+    else:
+        main(sys.argv[1])
